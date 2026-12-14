@@ -1,0 +1,11 @@
+condition,model,model_tag,psnr,ssim,lpips,map50_95,map50,gap_closed_map
+linear_mid,none (blurred),none,23.92,0.6722,0.4127,0.2173,0.3189,
+linear_mid,pretrained,pretrained_mobilenet,25.73,0.7453,0.2681,0.3386,0.4826,68.9%
+linear_mid,ft adv=0,ft_adv0,25.07,0.7311,0.1866,0.3378,0.4839,68.5%
+linear_mid,ft adv=0.01,ft_adv0.01,25.08,0.7289,0.1779,0.3396,0.4844,69.5%
+linear_mid,ft adv=0.1,ft_adv0.1,24.32,0.6961,0.1799,0.3218,0.4634,59.4%
+linear_strong,none (blurred),none,21.72,0.5758,0.5244,0.0871,0.1396,
+linear_strong,pretrained,pretrained_mobilenet,23.57,0.6548,0.3571,0.2515,0.3720,53.7%
+linear_strong,ft adv=0,ft_adv0,22.93,0.6363,0.2595,0.2681,0.3967,59.1%
+linear_strong,ft adv=0.01,ft_adv0.01,22.93,0.6344,0.2529,0.2671,0.3937,58.8%
+linear_strong,ft adv=0.1,ft_adv0.1,22.40,0.5983,0.2468,0.2405,0.3566,50.1%

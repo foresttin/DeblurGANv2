@@ -14,11 +14,17 @@ from models.networks import get_generator
 
 
 class Predictor:
-    def __init__(self, weights_path: str, model_name: str = ''):
-        with open('config/config.yaml',encoding='utf-8') as cfg:
+    def __init__(self, weights_path: str, model_name: str = '', config_path: str = 'config/config.yaml'):
+        with open(config_path, encoding='utf-8') as cfg:
             config = yaml.load(cfg, Loader=yaml.FullLoader)
-        model = get_generator(model_name or config['model'])
-        model.load_state_dict(torch.load(weights_path)['model'])
+        model_config = dict(config['model'])
+        if model_name:  # override config's g_name (original code passed the str itself to get_generator)
+            model_config['g_name'] = model_name
+        # The checkpoint already contains the backbone weights, so skip the ImageNet backbone init
+        # (it would otherwise need mobilenetv2.pth.tar in cwd / a download for inception).
+        model_config['pretrained'] = False
+        model = get_generator(model_config)
+        model.load_state_dict(torch.load(weights_path, map_location='cpu')['model'])
         self.model = model.cuda()
         self.model.train(True)
         # GAN inference should be in train mode to use actual stats in norm layers,
@@ -90,7 +96,8 @@ def process_video(pairs, predictor, output_dir):
 
 def main(img_pattern: str,
          mask_pattern: Optional[str] = None,
-         weights_path='fpn_inception.h5',
+         weights_path='weights/fpn_mobilenet.h5',
+         model_name: str = '',
          out_dir='submit/',
          side_by_side: bool = False,
          video: bool = False):
@@ -101,13 +108,14 @@ def main(img_pattern: str,
     masks = sorted_glob(mask_pattern) if mask_pattern is not None else [None for _ in imgs]
     pairs = zip(imgs, masks)
     names = sorted([os.path.basename(x) for x in glob(img_pattern)])
-    predictor = Predictor(weights_path=weights_path)
+    predictor = Predictor(weights_path=weights_path, model_name=model_name)
 
     os.makedirs(out_dir, exist_ok=True)
     if not video:
         for name, pair in tqdm(zip(names, pairs), total=len(names)):
             f_img, f_mask = pair
-            img, mask = map(cv2.imread, (f_img, f_mask))
+            img = cv2.imread(f_img)
+            mask = cv2.imread(f_mask) if f_mask is not None else None  # OpenCV 5 warns on imread(None)
             img = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
 
             pred = predictor(img, mask)
@@ -134,9 +142,6 @@ def get_files():
 
 
 if __name__ == '__main__':
-  #  Fire(main)
-#增加批量处理图片：
-    img_path=get_files()
-    for i in img_path:
-        main(i)
-    # main('test_img/tt.mp4')
+    # Restored the original CLI (upstream PR #139 had replaced it with a Windows-path loop over .\dataset1\blur).
+    # Batch processing is already supported via a glob pattern, e.g. python predict.py 'test_img/*.png'
+    Fire(main)

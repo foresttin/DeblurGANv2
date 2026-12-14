@@ -118,9 +118,10 @@ class PairedDataset(Dataset):
     def from_config(config):
         config = deepcopy(config)
         files_a, files_b = map(lambda x: sorted(glob(config[x], recursive=True)), ('files_a', 'files_b'))
-        transform_fn = aug.get_transforms(size=config['size'], scope=config['scope'], crop=config['crop'])
+        transform_fn = aug.get_transforms(size=config['size'], scope=config['scope'], crop=config['crop'],
+                                          seed=config.get('seed'))
         normalize_fn = aug.get_normalize()
-        corrupt_fn = aug.get_corrupt_function(config['corrupt'])
+        corrupt_fn = aug.get_corrupt_function(config.get('corrupt'))
 
         hash_fn = hash_from_paths
         # ToDo: add more hash functions

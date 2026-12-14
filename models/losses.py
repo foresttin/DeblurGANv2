@@ -27,7 +27,7 @@ class PerceptualLoss():
 
     def contentFunc(self):
         conv_3_3_layer = 14
-        cnn = models.vgg19(pretrained=True).features
+        cnn = models.vgg19(weights=models.VGG19_Weights.IMAGENET1K_V1).features
         cnn = cnn.cuda()
         model = nn.Sequential()
         model = model.cuda()
@@ -36,6 +36,9 @@ class PerceptualLoss():
             model.add_module(str(i), layer)
             if i == conv_3_3_layer:
                 break
+        # VGG is a fixed feature extractor: without this its params accumulate .grad every step (never used)
+        for param in model.parameters():
+            param.requires_grad = False
         return model
 
     def initialize(self, loss):
@@ -45,10 +48,10 @@ class PerceptualLoss():
             self.transform = transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])
 
     def get_loss(self, fakeIm, realIm):
-        fakeIm = (fakeIm + 1) / 2.0
-        realIm = (realIm + 1) / 2.0
-        fakeIm[0, :, :, :] = self.transform(fakeIm[0, :, :, :])
-        realIm[0, :, :, :] = self.transform(realIm[0, :, :, :])
+        # Original code normalized only batch element [0] (in place); identical for batch_size=1,
+        # here the ImageNet normalization is applied to the whole batch.
+        fakeIm = self.transform((fakeIm + 1) / 2.0)
+        realIm = self.transform((realIm + 1) / 2.0)
         f_fake = self.contentFunc.forward(fakeIm)
         f_real = self.contentFunc.forward(realIm)
         f_real_no_grad = f_real.detach()
@@ -244,6 +247,10 @@ class DiscLossWGANGP(DiscLossLS):
         return -self.D_fake.mean()
 
     def calc_gradient_penalty(self, netD, real_data, fake_data):
+        with torch.autocast('cuda', enabled=False):  # AMP: compute the double-backward penalty in fp32
+            return self._calc_gradient_penalty(netD, real_data.float(), fake_data.float())
+
+    def _calc_gradient_penalty(self, netD, real_data, fake_data):
         alpha = torch.rand(1, 1)
         alpha = alpha.expand(real_data.size())
         alpha = alpha.cuda()

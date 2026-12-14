@@ -3,3 +3,14 @@
 #fpn_inception.h5
 #fpn_mobilenet.h5
 *.h5
+# experiment branch: downloaded checkpoints (Google Drive, see CHANGES.md)
+weights/
+
+# experiment data (COCO + generated blur sets; regenerate with scripts/make_datasets.py)
+experiments/data/
+# restored images from evaluation (large; regenerate with scripts/evaluate.py)
+experiments/eval/restored/
+# raw YOLO detections (about 13 MB per condition; regenerate with scripts/evaluate.py)
+experiments/eval/detections/
+# TensorBoard event files (same values are in train_*_log.csv)
+events.out.tfevents.*

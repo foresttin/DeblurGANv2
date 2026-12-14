@@ -1,0 +1,5 @@
+level,blur,n,param,psnr_mean,psnr_std,psnr_median,kernel_extent_mean_px
+mid,linear,1000,L=11px,23.921,3.573,23.658,10.63
+mid,traj,1000,max_len=22.6px,23.946,3.783,23.607,10.16
+strong,linear,1000,L=21px,21.718,3.204,21.43,19.78
+strong,traj,1000,max_len=67.8px,21.7,3.425,21.384,20.46

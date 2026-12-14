@@ -1,0 +1,5 @@
+model,weights,input_hw,padded_hw,params_M,precision,forward_ms_median,forward_ms_mean,e2e_ms_median,e2e_ms_mean,fps_e2e,peak_vram_MiB,gpu,torch,warmup,reps
+fpn_mobilenet,weights/fpn_mobilenet.h5,720x1280,736x1312,3.31,fp32,8.97,9.12,36.72,36.26,27.2,332,NVIDIA GeForce RTX 4090,2.14.1+cu132,10,50
+fpn_mobilenet,weights/fpn_mobilenet.h5,480x640,512x672,3.31,fp32,7.24,7.3,15.28,15.38,65.4,332,NVIDIA GeForce RTX 4090,2.14.1+cu132,10,50
+fpn_inception,weights/fpn_inception.h5,720x1280,736x1312,60.93,fp32,32.91,33.27,61.6,62.04,16.2,851,NVIDIA GeForce RTX 4090,2.14.1+cu132,10,50
+fpn_inception,weights/fpn_inception.h5,480x640,512x672,60.93,fp32,28.68,29.11,37.77,38.23,26.5,851,NVIDIA GeForce RTX 4090,2.14.1+cu132,10,50

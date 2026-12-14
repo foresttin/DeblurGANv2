@@ -1,0 +1,2 @@
+iters_timed,s_per_iter_mean,s_per_iter_median,data_wait_s_mean,peak_vram_allocated_GiB,peak_vram_reserved_GiB,batch_size,iters_per_epoch,val_pass_s,amp,no_gan,adv_lambda,disc_loss,d_name,loss_G_mean,loss_content_mean,loss_D_mean,est_min_20ep,est_min_25ep,est_min_30ep
+90,0.1105,0.114,0.0004,1.76,1.83,8,336,3.3,True,False,0.01,ragan-ls,double_gan,0.40377,0.39266,0.01021,13.5,16.8,20.2

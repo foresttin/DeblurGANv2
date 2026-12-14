@@ -14,6 +14,39 @@ from models.fpn_densenet import FPNDense
 ###############################################################################
 
 
+class PerSampleBatchNorm2d(nn.BatchNorm2d):
+    """BatchNorm2d whose train-mode forward uses each sample's own statistics.
+
+    For a batch of size 1, train-mode BatchNorm2d normalizes over (H, W) of that single image, i.e. it equals
+    instance normalization with the BN affine weight/bias. The released DeblurGAN-v2 weights were trained with
+    batch_size 1 and predict.py runs the generator in train mode with one image, so the MobileNetV2 backbone's
+    BatchNorm layers always see per-image statistics. This class reproduces exactly that for batch_size > 1.
+    Parameters/buffers (and therefore checkpoints) are identical to nn.BatchNorm2d; running stats are not
+    updated (they are never used, since inference also runs in train mode).
+    """
+
+    def forward(self, x):
+        if self.training:
+            return nn.functional.instance_norm(x, None, None, self.weight, self.bias, True, 0.0, self.eps)
+        return super().forward(x)
+
+
+def convert_bn_to_per_sample(module):
+    """Swap every nn.BatchNorm2d in `module` for PerSampleBatchNorm2d (same parameters and buffers)."""
+    n = 0
+    for name, child in module.named_children():
+        if type(child) is nn.BatchNorm2d:
+            new = PerSampleBatchNorm2d(child.num_features, eps=child.eps, momentum=child.momentum,
+                                       affine=child.affine, track_running_stats=child.track_running_stats)
+            new.load_state_dict(child.state_dict())
+            new.to(child.weight.device if child.affine else 'cpu')
+            setattr(module, name, new)
+            n += 1
+        else:
+            n += convert_bn_to_per_sample(child)
+    return n
+
+
 def get_norm_layer(norm_type='instance'):
     if norm_type == 'batch':
         norm_layer = functools.partial(nn.BatchNorm2d, affine=True)
@@ -276,9 +309,11 @@ def get_generator(model_config):
                                   n_blocks=model_config['blocks'],
                                   learn_residual=model_config['learn_residual'])
     elif generator_name == 'fpn_mobilenet':
-        model_g = FPNMobileNet(norm_layer=get_norm_layer(norm_type=model_config['norm_layer']))
+        model_g = FPNMobileNet(norm_layer=get_norm_layer(norm_type=model_config['norm_layer']),
+                               pretrained=model_config.get('pretrained', True))
     elif generator_name == 'fpn_inception':
-        model_g = FPNInception(norm_layer=get_norm_layer(norm_type=model_config['norm_layer']))
+        model_g = FPNInception(norm_layer=get_norm_layer(norm_type=model_config['norm_layer']),
+                               pretrained=model_config.get('pretrained', True))
     elif generator_name == 'fpn_inception_simple':
         model_g = FPNInceptionSimple(norm_layer=get_norm_layer(norm_type=model_config['norm_layer']))
     elif generator_name == 'fpn_dense':

@@ -1,0 +1,1 @@
+epoch,lr,train_loss_G,train_loss_content,train_loss_adv_weighted,train_loss_D,train_psnr,train_ssim,val_loss_G,val_loss_content,val_loss_adv_weighted,val_psnr,val_ssim,train_s,val_s

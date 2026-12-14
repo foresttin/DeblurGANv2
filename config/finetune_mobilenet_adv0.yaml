@@ -1,0 +1,65 @@
+---
+# Fine-tuning DeblurGAN-v2 MobileNet on COCO linear-motion-blur pairs (question B).
+# The three configs finetune_mobilenet_adv{0,0.01,0.1}.yaml differ ONLY in adv_lambda and the run name/output dir.
+project: deblur_gan
+experiment_desc: ft_adv0
+output_dir: experiments/train/ft_adv0
+seed: 0
+amp: true          # fp16 autocast + GradScaler
+num_workers: 8
+
+train:
+  files_a: experiments/data/ft3000/blur/*.png
+  files_b: experiments/data/ft3000/sharp/*.png
+  size: 256
+  crop: random
+  preload: true
+  preload_size: 0
+  bounds: [0, .9]    # hash split of the 3000 fine-tuning images: 90% train
+  scope: weak        # horizontal flip only (keeps the training blur purely linear)
+  corrupt: []        # no extra corruption (original list adds motion/median blur, cutout, jpeg, ...)
+  seed: 0
+
+val:
+  files_a: experiments/data/ft3000/blur/*.png
+  files_b: experiments/data/ft3000/sharp/*.png
+  size: 256
+  scope: weak
+  crop: center
+  preload: true
+  preload_size: 0
+  bounds: [.9, 1]    # remaining 10% for validation
+  corrupt: []
+  seed: 1
+
+phase: train
+warmup_num: 0      # backbone is trained from the start (all weights come from the checkpoint)
+model:
+  g_name: fpn_mobilenet
+  pretrained: false                              # no ImageNet backbone init ...
+  pretrained_weights: weights/fpn_mobilenet.h5   # ... the full generator checkpoint is loaded instead
+  bn_per_sample: true        # backbone BatchNorm uses per-image statistics, as in batch_size-1 training
+                             # and in predict.py (train mode, one image); see CHANGES.md step 5-2
+  blocks: 9
+  d_name: double_gan
+  d_layers: 3
+  content_loss: perceptual   # 0.5 * MSE + 0.006 * VGG19 conv3_3 (models/losses.py)
+  adv_lambda: 0
+  disc_loss: ragan-ls        # paper (RaGAN-LS); the original repo config used wgan-gp
+  learn_residual: True
+  norm_layer: instance
+  dropout: True
+
+num_epochs: 25
+train_batches_per_epoch: null   # one epoch = one full pass over the train split
+val_batches_per_epoch: null
+batch_size: 8
+image_size: [256, 256]
+
+optimizer:
+  name: adam
+  lr: 0.0001
+scheduler:
+  name: linear
+  start_epoch: 0
+  min_lr: 0.0000001

@@ -1,0 +1,62 @@
+project: deblur_gan
+experiment_desc: ft_adv0.01
+output_dir: experiments/train/bench_adv0.01_bnps
+seed: 0
+amp: true
+num_workers: 8
+train:
+  files_a: experiments/data/ft3000/blur/*.png
+  files_b: experiments/data/ft3000/sharp/*.png
+  size: 256
+  crop: random
+  preload: true
+  preload_size: 0
+  bounds:
+  - 0
+  - 0.9
+  scope: weak
+  corrupt: []
+  seed: 0
+val:
+  files_a: experiments/data/ft3000/blur/*.png
+  files_b: experiments/data/ft3000/sharp/*.png
+  size: 256
+  scope: weak
+  crop: center
+  preload: true
+  preload_size: 0
+  bounds:
+  - 0.9
+  - 1
+  corrupt: []
+  seed: 1
+phase: train
+warmup_num: 0
+model:
+  g_name: fpn_mobilenet
+  pretrained: false
+  pretrained_weights: weights/fpn_mobilenet.h5
+  bn_per_sample: true
+  blocks: 9
+  d_name: double_gan
+  d_layers: 3
+  content_loss: perceptual
+  adv_lambda: 0.01
+  disc_loss: ragan-ls
+  learn_residual: true
+  norm_layer: instance
+  dropout: true
+num_epochs: 25
+train_batches_per_epoch: null
+val_batches_per_epoch: null
+batch_size: 8
+image_size:
+- 256
+- 256
+optimizer:
+  name: adam
+  lr: 0.0001
+scheduler:
+  name: linear
+  start_epoch: 0
+  min_lr: 1.0e-07

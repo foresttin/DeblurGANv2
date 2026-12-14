@@ -1,0 +1,11 @@
+condition,target_db,blur,n,param,calib_psnr_mean,psnr_mean,psnr_std,psnr_median,kernel_extent_mean_px,kernel_extent_max_px
+linear_28db,28,linear,1000,L=4.714px,27.9987,28.168,4.194,27.889,5.0,5
+traj_28db,28,traj,1000,max_len=6.86px,27.9893,28.099,4.511,27.823,5.12,9
+linear_26db,26,linear,1000,L=6.606px,25.9986,26.126,3.936,25.908,6.96,7
+traj_26db,26,traj,1000,max_len=10.784px,25.9889,26.201,4.187,25.883,6.44,13
+linear_24db,24,linear,1000,L=10.487px,23.9999,24.104,3.604,23.856,10.41,11
+traj_24db,24,traj,1000,max_len=20.654px,24.0014,24.172,3.831,23.801,9.62,23
+linear_22db,22,linear,1000,L=18.645px,21.9999,22.091,3.265,21.792,17.76,19
+traj_22db,22,traj,1000,max_len=55.033px,22.0042,22.043,3.469,21.721,17.94,56
+linear_20db,20,linear,1000,L=36.749px,19.9998,20.095,2.945,19.804,34.04,37
+traj_20db,20,traj,1000,max_len=195.154px,19.9966,20.104,3.17,19.888,39.56,157

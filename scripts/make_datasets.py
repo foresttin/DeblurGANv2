@@ -7,6 +7,10 @@ Stages (run in order; `all` runs every stage):
   calib  : find trajectory max_len per level so that mean blur PSNR matches the linear blur of that level
            (on the separate calib split, never on eval images)
   eval   : eval set with linear_mid / linear_strong / traj_mid / traj_strong (+ sharp copies)
+  calib5 : (direction change, 2026-12-14) five strength levels for BOTH blur types: find the linear length L
+           and the trajectory max_len whose mean blur PSNR on the calib split equals each --targets value (dB)
+  eval5  : eval set with {linear,traj}_<target>db for the five levels (same eval images, same per-image
+           angle / trajectory draws as `eval`; only the size differs)
 
 All randomness comes from --seed and the COCO image id, so every file can be regenerated exactly.
 Within an image, mid and strong use the same angle (linear) / the same trajectory random draws (traj);
@@ -230,9 +234,143 @@ def stage_eval(a):
         print('[eval]', s)
 
 
+# ------------------------------------------------------------------------- calib5 / eval5 (5 levels)
+def _grid(spec):
+    """'a:b:step,b:c:step,...' -> sorted unique sizes (inclusive ends)."""
+    g = []
+    for part in spec.split(','):
+        lo, hi, st = (float(x) for x in part.split(':'))
+        g += np.arange(lo, hi + 1e-9, st).round(4).tolist()
+    return np.array(sorted(set(g)))
+
+
+def _size_for_target(grid, curve, target):
+    """Interpolate the kernel size whose mean PSNR equals target (curve decreases with size; first crossing)."""
+    if not (curve.min() <= target <= curve.max()):
+        raise SystemExit(f'target {target:.2f} dB outside grid range {curve.min():.2f}-{curve.max():.2f}')
+    j = int(np.argmax(curve <= target))
+    if j == 0:
+        return float(grid[0])
+    m0, m1, c0, c1 = grid[j - 1], grid[j], curve[j - 1], curve[j]
+    return float(m0 + (target - c0) * (m1 - m0) / (c1 - c0))
+
+
+def _kernels5(a, i, sizes):
+    """Per image: the same angle / trajectory draws as stage `eval`; only the size changes."""
+    ang = float(np.random.default_rng(img_seed(a.seed, i, 'linear')).uniform(0, 180))
+    s = img_seed(a.seed, i, 'traj')
+    out = {}
+    for t, (L, m) in sizes.items():
+        out[('linear', t)] = (linear_kernel(L, ang), dict(length_px=round(L, 3), angle_deg=round(ang, 3)))
+        k, expl = trajectory_kernel(s, m)
+        out[('traj', t)] = (k, dict(max_len=round(m, 3), expl=expl))
+    return out
+
+
+def _calib5_one(a, id2file, i, lin_grid, traj_grid):
+    cv2.setNumThreads(1)
+    img = read(a, id2file, i)
+    ang = float(np.random.default_rng(img_seed(a.seed, i, 'linear')).uniform(0, 180))
+    s = img_seed(a.seed, i, 'traj')
+    out = dict(image_id=i)
+    for L in lin_grid:
+        out[f'linear_{L:g}'] = psnr(apply_kernel(img, linear_kernel(float(L), ang)), img)
+    for m in traj_grid:
+        out[f'traj_{m:g}'] = psnr(apply_kernel(img, trajectory_kernel(s, float(m))[0]), img)
+    return out
+
+
+def _verify5_one(a, id2file, i, sizes):
+    cv2.setNumThreads(1)
+    img = read(a, id2file, i)
+    return {f'{b}_{t:g}': psnr(apply_kernel(img, k), img) for (b, t), (k, _) in _kernels5(a, i, sizes).items()}
+
+
+def stage_calib5(a):
+    sp, id2file = load_split(a)
+    lin_grid, traj_grid = _grid(a.lin_grid5), _grid(a.traj_grid5)
+    rows = Parallel(n_jobs=a.jobs)(delayed(_calib5_one)(a, id2file, i, lin_grid, traj_grid)
+                                   for i in tqdm(sp['calib'], desc='calib5'))
+    os.makedirs(os.path.join(a.data, 'calibration'), exist_ok=True)
+    write_csv(os.path.join(a.data, 'calibration', 'calib5_per_image.csv'),
+              [{k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()} for r in rows])
+    curves = {b: np.array([np.mean([r[f'{b}_{m:g}'] for r in rows]) for m in g])
+              for b, g in (('linear', lin_grid), ('traj', traj_grid))}
+    for b, c in curves.items():
+        if np.any(np.diff(c) > 0):
+            print(f'[calib5] note: {b} mean-PSNR curve is not strictly decreasing at '
+                  f'{int(np.sum(np.diff(c) > 0))} grid steps; using the first crossing')
+    sizes = {t: (_size_for_target(lin_grid, curves['linear'], t), _size_for_target(traj_grid, curves['traj'], t))
+             for t in a.targets}
+    # check: re-blur the calib images at the interpolated sizes and measure the actual mean PSNR
+    ver = Parallel(n_jobs=a.jobs)(delayed(_verify5_one)(a, id2file, i, sizes) for i in tqdm(sp['calib'], desc='verify'))
+    res = dict(seed=a.seed, n_images=len(rows), psnr_mean_definition='mean over images of per-image PSNR (dB)',
+               targets_db=list(a.targets), linear_grid=lin_grid.tolist(),
+               linear_mean_psnr=curves['linear'].round(4).tolist(), traj_grid=traj_grid.tolist(),
+               traj_mean_psnr=curves['traj'].round(4).tolist(), levels={})
+    for t, (L, m) in sizes.items():
+        lv = float(np.mean([v[f'linear_{t:g}'] for v in ver]))
+        tv = float(np.mean([v[f'traj_{t:g}'] for v in ver]))
+        res['levels'][f'{t:g}'] = dict(target_db=t, linear_length_px=round(L, 3), linear_calib_mean_psnr=round(lv, 4),
+                                       traj_max_len_px=round(m, 3), traj_calib_mean_psnr=round(tv, 4))
+        print(f'[calib5] target {t:g} dB: linear L={L:.3f}px (calib mean {lv:.3f} dB) | '
+              f'traj max_len={m:.3f}px (calib mean {tv:.3f} dB)')
+    json.dump(res, open(os.path.join(a.data, 'calibration', 'calibration_5level.json'), 'w'), indent=1)
+
+
+def _eval5_one(a, id2file, i, sizes):
+    cv2.setNumThreads(1)
+    img = read(a, id2file, i)
+    name = stem(id2file[i]) + '.png'
+    rows, kernels = [], {}
+    for (blur, t), (k, extra) in _kernels5(a, i, sizes).items():
+        cond = f'{blur}_{t:g}db'
+        b = apply_kernel(img, k)
+        cv2.imwrite(os.path.join(a.data, 'eval1000', cond, name), b)
+        kh, kw = kernel_extent(k)
+        rows.append(dict(image_id=i, file=name, h=img.shape[0], w=img.shape[1], condition=cond, blur=blur,
+                         target_db=t, length_px=extra.get('length_px', ''), angle_deg=extra.get('angle_deg', ''),
+                         traj_max_len_px=extra.get('max_len', ''), traj_expl=extra.get('expl', ''),
+                         kernel_extent_h=kh, kernel_extent_w=kw, psnr_blur=round(psnr(b, img), 4)))
+        kernels[cond] = k.astype(np.float16)
+    return rows, (i, kernels)
+
+
+def stage_eval5(a):
+    sp, id2file = load_split(a)
+    cal = json.load(open(os.path.join(a.data, 'calibration', 'calibration_5level.json')))
+    sizes = {lv['target_db']: (lv['linear_length_px'], lv['traj_max_len_px']) for lv in cal['levels'].values()}
+    conds = [f'{b}_{t:g}db' for t in sizes for b in ('linear', 'traj')]
+    for d in conds:
+        os.makedirs(os.path.join(a.data, 'eval1000', d), exist_ok=True)
+    out = Parallel(n_jobs=a.jobs)(delayed(_eval5_one)(a, id2file, i, sizes) for i in tqdm(sp['eval'], desc='eval5'))
+    rows = [r for rs, _ in out for r in rs]
+    write_csv(os.path.join(a.data, 'eval1000', 'meta_5level.csv'), rows)
+    np.savez_compressed(os.path.join(a.data, 'eval1000', 'kernels_5level.npz'),
+                        **{f'{c}/{i}': ks[c] for _, (i, ks) in out for c in conds})
+    summary = []
+    for t in sizes:
+        for blur in ('linear', 'traj'):
+            sel = [r for r in rows if r['blur'] == blur and r['target_db'] == t]
+            p = np.array([r['psnr_blur'] for r in sel])
+            ext = np.array([max(r['kernel_extent_h'], r['kernel_extent_w']) for r in sel])
+            lv = cal['levels'][f'{t:g}']
+            summary.append(dict(condition=f'{blur}_{t:g}db', target_db=t, blur=blur, n=len(sel),
+                                param=(f"L={lv['linear_length_px']}px" if blur == 'linear'
+                                       else f"max_len={lv['traj_max_len_px']}px"),
+                                calib_psnr_mean=lv[f'{blur}_calib_mean_psnr'],
+                                psnr_mean=round(p.mean(), 3), psnr_std=round(p.std(), 3),
+                                psnr_median=round(float(np.median(p)), 3),
+                                kernel_extent_mean_px=round(ext.mean(), 2),
+                                kernel_extent_max_px=int(ext.max())))
+    write_csv(os.path.join(a.data, 'eval1000', 'summary_5level.csv'), summary)
+    for s_ in summary:
+        print('[eval5]', s_)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--stage', default='all', choices=['all', 'split', 'ft', 'calib', 'eval'])
+    ap.add_argument('--stage', default='all', choices=['all', 'split', 'ft', 'calib', 'eval', 'calib5', 'eval5'])
     ap.add_argument('--data', default='experiments/data')
     ap.add_argument('--images', default='experiments/data/coco/val2017')
     ap.add_argument('--ann', default='experiments/data/coco/annotations/instances_val2017.json')
@@ -247,6 +385,12 @@ def main():
     ap.add_argument('--grid_min', type=float, default=4)
     ap.add_argument('--grid_max', type=float, default=100)
     ap.add_argument('--grid_step', type=float, default=2)
+    ap.add_argument('--targets', type=float, nargs='+', default=[28, 26, 24, 22, 20],
+                    help='calib5/eval5: target mean blur PSNR (dB) per level')
+    ap.add_argument('--lin_grid5', default='1:10:0.25,10:30:0.5,30:120:1',
+                    help='calib5: linear length grid, "lo:hi:step,..." (px)')
+    ap.add_argument('--traj_grid5', default='2:40:1,40:100:2,100:200:5,200:600:10',
+                    help='calib5: trajectory max_len grid, "lo:hi:step,..." (px)')
     ap.add_argument('--jobs', type=int, default=os.cpu_count())
     a = ap.parse_args()
     stages = ['split', 'ft', 'calib', 'eval'] if a.stage == 'all' else [a.stage]

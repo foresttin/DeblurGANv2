@@ -1,0 +1,113 @@
+{
+ "date": "2026-12-21 13:50:38",
+ "seconds": 46.2,
+ "main4": [
+  "DSC04038",
+  "DSC04056",
+  "DSC04127",
+  "DSC04128"
+ ],
+ "aux3": [
+  "DSC04052",
+  "DSC04081",
+  "DSC04122"
+ ],
+ "main4_rule": "fixed by the user before any result (clearest blur direction)",
+ "yolo": "weights/yolo11n.pt",
+ "yolo_args": {
+  "imgsz": 640,
+  "conf": 0.25,
+  "iou": 0.7,
+  "max_det": 300
+ },
+ "restoration": "scripts/evaluate.py Deblurrer.pipeline",
+ "conditions": {
+  "none": "input (no restoration)",
+  "standard": "restored as is (blur horizontal to G)",
+  "rot90": "rotate 90, restore, rotate back (blur vertical to G)",
+  "tta": "TTA: mean of the two restorations"
+ },
+ "sizes": [
+  640,
+  1280
+ ],
+ "resize": "long side, cv2.INTER_AREA, EXIF orientation applied first",
+ "gpu": "NVIDIA GeForce RTX 4090",
+ "torch": "2.14.1+cu132",
+ "python": "3.10.22",
+ "note_timing": "GPU shared with other jobs during this run: times are not latency measurements",
+ "mean_pipeline_ms": [
+  {
+   "backbone": "inc",
+   "size": 640,
+   "condition": "rot90",
+   "pipeline_ms": 42.1
+  },
+  {
+   "backbone": "inc",
+   "size": 640,
+   "condition": "standard",
+   "pipeline_ms": 38.2
+  },
+  {
+   "backbone": "inc",
+   "size": 640,
+   "condition": "tta",
+   "pipeline_ms": 73.2
+  },
+  {
+   "backbone": "inc",
+   "size": 1280,
+   "condition": "rot90",
+   "pipeline_ms": 105.4
+  },
+  {
+   "backbone": "inc",
+   "size": 1280,
+   "condition": "standard",
+   "pipeline_ms": 82.4
+  },
+  {
+   "backbone": "inc",
+   "size": 1280,
+   "condition": "tta",
+   "pipeline_ms": 165.7
+  },
+  {
+   "backbone": "mob",
+   "size": 640,
+   "condition": "rot90",
+   "pipeline_ms": 20.3
+  },
+  {
+   "backbone": "mob",
+   "size": 640,
+   "condition": "standard",
+   "pipeline_ms": 35.0
+  },
+  {
+   "backbone": "mob",
+   "size": 640,
+   "condition": "tta",
+   "pipeline_ms": 29.5
+  },
+  {
+   "backbone": "mob",
+   "size": 1280,
+   "condition": "rot90",
+   "pipeline_ms": 65.3
+  },
+  {
+   "backbone": "mob",
+   "size": 1280,
+   "condition": "standard",
+   "pipeline_ms": 46.5
+  },
+  {
+   "backbone": "mob",
+   "size": 1280,
+   "condition": "tta",
+   "pipeline_ms": 96.5
+  }
+ ]
+}

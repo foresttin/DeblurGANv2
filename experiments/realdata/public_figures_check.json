@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-21 14:28:16",
+ "seconds": 353.9,
+ "detections_equal": "196/196",
+ "figures_pixel_identical": "112/112",
+ "public_figures_written": 112,
+ "yunet_detections": 18,
+ "yunet_kept": 11,
+ "manual_regions": 28,
+ "flags": [],
+ "note": "public copy: faces/heads and licence plates pixelated after detection; boxes and confidences are from the unmodified images"
+}

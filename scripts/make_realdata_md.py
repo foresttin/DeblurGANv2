@@ -176,13 +176,25 @@ def main():
              '- 블러가 기차에만 있는 물체 블러라서, 이미지 전체가 번지는 합성 블러(카메라 흔들림과 비슷)와 조건이 다르다.\n'
              '- 이 실험은 독립된 검증 데이터라기보다 "실제 사진에서도 같은 경향이 보이는지" 보는 예시다.\n')
     w.append('## 8. 그림\n')
-    w.append('결과를 고르지 않고 14장 × 백본 2 × 크기 2를 모두 저장했다(`figures/<크기>/<백본>/`). 대표 예시는 직접 고르면 된다.\n'
+    pub = json.load(open(os.path.join(OUT, 'public_figures_check.json')))
+    det_ok, det_n = map(int, pub['detections_equal'].split('/'))
+    fig_ok, fig_n = map(int, pub['figures_pixel_identical'].split('/'))
+    claim(det_ok == det_n and fig_ok == fig_n and not pub['flags'], 'public copies reproduce the experiment')
+    w.append('결과를 고르지 않고 14장 × 백본 2 × 크기 2를 모두 저장했다. 대표 예시는 직접 고르면 된다.\n'
+             '- 원본 그림은 `figures/<크기>/<백본>/`에 있다. 사진, `inputs/`, `figures/`에는 사람을 알아볼 수 있는 얼굴이 '
+             '있어서 공개 저장소에 올리지 않는다.\n'
+             f'- **공개용 사본은 `figures_public/<크기>/<백본>/`에 있다(파일 이름 같음).** 모든 사람의 얼굴·머리와 읽을 수 '
+             f'있는 번호판을 모자이크했다. 모자이크는 탐지가 끝난 뒤에 넣었으므로 상자와 confidence는 원본 이미지의 값 '
+             f'그대로다. 만들 때 복원과 탐지를 다시 계산해 탐지 {det_ok}/{det_n}세트가 `detections.csv`와 같고, 모자이크 '
+             f'없이 합성한 그림 {fig_ok}/{fig_n}장이 `figures/`와 픽셀 단위로 같음을 확인했다. 가린 영역은 얼굴 검출기'
+             f'(YuNet) 결과 {pub["yunet_detections"]}개 중 눈으로 확인한 사람 얼굴 {pub["yunet_kept"]}개와 직접 표시한 '
+             f'{pub["manual_regions"]}곳(작은 행인, 뒤돌아선 사람, 번호판)이다(`face_regions.json`).\n'
              '- `<set>__<사진>_row.png`: [입력 | 그대로 복원 | 회전 복원 | TTA]에 탐지 상자(파랑 = train, 주황 = person, '
              '회색 = 기타)와 confidence를 그린 것\n'
              '- `<set>__<사진>_crop.png`: 같은 그림의 기차 영역 확대. 확대 영역은 그 사진의 모든 조건·백본에서 나온 train 상자를 '
              '합치고 여백 15%를 더한 것이다(`crop_regions.csv`). 결과를 보고 고르지 않았다. 확대는 최근접 보간이라 선명화 효과가 '
              '없다.\n'
-             '- 그림은 실제 추론 출력이고, 선명화나 편집을 하지 않았다.\n')
+             '- 그림은 실제 추론 출력이고, 선명화나 편집을 하지 않았다(공개용 사본의 모자이크만 예외).\n')
     w.append('## 9. 파일\n')
     w.append(table(['파일', '내용'], [
         ['`per_image.csv`', '사진 × 크기 × 백본 × 조건별 train·person 탐지 여부와 confidence, 전체 탐지 수'],
@@ -192,6 +204,8 @@ def main():
         ['`inputs.csv`, `inputs/`', 'EXIF 회전값, 원본·축소 크기, 축소한 입력(PNG)'],
         ['`crop_regions.csv`', '확대 그림의 영역'],
         ['`run_info.json`', '실행 설정'],
+        ['`figures/`, `figures_public/`', '비교 그림 원본(로컬 전용)과 얼굴·번호판을 모자이크한 공개용 사본'],
+        ['`face_regions.json`, `public_figures_check.json`', '모자이크 영역(좌표, 채택·제외 사유)과 재현 검증 결과'],
     ]) + '\n')
     open(os.path.join(OUT, 'REALDATA_RESULTS.md'), 'w').write('\n'.join(w))
     print('wrote', os.path.join(OUT, 'REALDATA_RESULTS.md'))

@@ -1,0 +1,29 @@
+photo,set,size,x1,y1,x2,y2,rule
+DSC04038,blur,640,0,0,640,480,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04038,blur,1280,0,0,1280,961,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04052,blur,640,42,0,480,594,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04052,blur,1280,64,0,961,1173,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04056,blur,640,0,17,480,544,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04056,blur,1280,0,33,961,1093,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04081,blur,640,375,53,640,480,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04081,blur,1280,751,104,1280,961,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04122,blur,640,35,246,480,502,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04122,blur,1280,68,493,961,1006,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04127,blur,640,1,35,640,366,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04127,blur,1280,4,68,1280,731,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04128,blur,640,0,62,640,365,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04128,blur,1280,0,128,1280,724,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC01087,sharp,640,0,0,640,480,no train detected in any condition: full image
+DSC01087,sharp,1280,0,0,1280,961,no train detected in any condition: full image
+DSC01089,sharp,640,0,0,640,480,no train detected in any condition: full image
+DSC01089,sharp,1280,0,0,1280,961,no train detected in any condition: full image
+DSC04013,sharp,640,0,243,371,454,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04013,sharp,1280,0,486,742,909,"union of train boxes (all conditions, both backbones) + 15% margin"
+DSC04036,sharp,640,0,0,640,480,no train detected in any condition: full image
+DSC04036,sharp,1280,0,0,1280,961,no train detected in any condition: full image
+DSC04041,sharp,640,0,0,640,480,no train detected in any condition: full image
+DSC04041,sharp,1280,0,0,1280,961,no train detected in any condition: full image
+iPhone_IMG_4156,sharp,640,0,0,480,640,no train detected in any condition: full image
+iPhone_IMG_4156,sharp,1280,0,0,960,1280,no train detected in any condition: full image
+iPhone_IMG_8082,sharp,640,0,0,480,640,no train detected in any condition: full image
+iPhone_IMG_8082,sharp,1280,0,0,960,1280,no train detected in any condition: full image

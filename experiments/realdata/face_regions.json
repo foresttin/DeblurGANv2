@@ -1,0 +1,985 @@
+{
+ "purpose": "regions pixelated in the public copies of the real-photo figures (faces/heads of every visible person, licence plates); the experiment itself used the unmodified images",
+ "reference": "experiments/realdata/inputs/1280; xyxy_frac = fraction of width/height, applied to every size",
+ "face_detector": {
+  "model": "weights/face/face_detection_yunet_2023mar.onnx (OpenCV zoo)",
+  "score_threshold": 0.5,
+  "nms_threshold": 0.3,
+  "top_k": 5000
+ },
+ "auto_margin": {
+  "x": 0.3,
+  "top": 0.35,
+  "bottom": 0.2
+ },
+ "manual": "marked by hand after viewing every photo",
+ "flags": [],
+ "photos": {
+  "blur__DSC04038": {
+   "w": 1280,
+   "h": 961,
+   "yunet": [
+    {
+     "xywh": [
+      541.1,
+      122.7,
+      193.5,
+      216.9
+     ],
+     "score": 0.922,
+     "keep": true,
+     "note": "photographed person"
+    }
+   ],
+   "regions": [
+    {
+     "source": "auto",
+     "kind": "face",
+     "note": "photographed person",
+     "xyxy_1280": [
+      483.0,
+      46.8,
+      792.6,
+      383.0
+     ],
+     "xyxy_frac": [
+      0.37734,
+      0.04867,
+      0.61926,
+      0.39858
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "person",
+     "note": "person seen through the train window (motion-blurred)",
+     "xyxy_1280": [
+      158,
+      300,
+      262,
+      392
+     ],
+     "xyxy_frac": [
+      0.12344,
+      0.31217,
+      0.20469,
+      0.40791
+     ]
+    }
+   ]
+  },
+  "blur__DSC04052": {
+   "w": 961,
+   "h": 1280,
+   "yunet": [
+    {
+     "xywh": [
+      141.2,
+      698.1,
+      19.8,
+      25.1
+     ],
+     "score": 0.894,
+     "keep": true,
+     "note": "bystander, left"
+    },
+    {
+     "xywh": [
+      485.6,
+      556.0,
+      94.8,
+      134.0
+     ],
+     "score": 0.824,
+     "keep": true,
+     "note": "photographed person (profile)"
+    },
+    {
+     "xywh": [
+      498.3,
+      884.2,
+      158.1,
+      175.7
+     ],
+     "score": 0.596,
+     "keep": false,
+     "note": "crossed arms, not a face"
+    },
+    {
+     "xywh": [
+      23.0,
+      5.6,
+      202.2,
+      214.1
+     ],
+     "score": 0.504,
+     "keep": false,
+     "note": "level-crossing signal lights, not a face"
+    }
+   ],
+   "regions": [
+    {
+     "source": "auto",
+     "kind": "face",
+     "note": "bystander, left",
+     "xyxy_1280": [
+      135.2,
+      689.3,
+      166.9,
+      728.3
+     ],
+     "xyxy_frac": [
+      0.14072,
+      0.5385,
+      0.17372,
+      0.56896
+     ]
+    },
+    {
+     "source": "auto",
+     "kind": "face",
+     "note": "photographed person (profile)",
+     "xyxy_1280": [
+      457.2,
+      509.0,
+      608.8,
+      716.8
+     ],
+     "xyxy_frac": [
+      0.47571,
+      0.3977,
+      0.63347,
+      0.55999
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "two pedestrians at the left edge",
+     "xyxy_1280": [
+      0,
+      740,
+      42,
+      802
+     ],
+     "xyxy_frac": [
+      0.0,
+      0.57812,
+      0.0437,
+      0.62656
+     ]
+    }
+   ]
+  },
+  "blur__DSC04056": {
+   "w": 961,
+   "h": 1280,
+   "yunet": [
+    {
+     "xywh": [
+      475.1,
+      605.7,
+      62.6,
+      111.0
+     ],
+     "score": 0.843,
+     "keep": true,
+     "note": "photographed person (profile)"
+    },
+    {
+     "xywh": [
+      483.4,
+      872.1,
+      74.6,
+      102.5
+     ],
+     "score": 0.555,
+     "keep": false,
+     "note": "crossed arms, not a face"
+    }
+   ],
+   "regions": [
+    {
+     "source": "auto",
+     "kind": "face",
+     "note": "photographed person (profile)",
+     "xyxy_1280": [
+      456.3,
+      566.8,
+      556.5,
+      738.9
+     ],
+     "xyxy_frac": [
+      0.47482,
+      0.44283,
+      0.57904,
+      0.5773
+     ]
+    }
+   ]
+  },
+  "blur__DSC04081": {
+   "w": 1280,
+   "h": 961,
+   "yunet": [],
+   "regions": [
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "level-crossing worker (head turned away, partly hidden)",
+     "xyxy_1280": [
+      458,
+      468,
+      550,
+      576
+     ],
+     "xyxy_frac": [
+      0.35781,
+      0.48699,
+      0.42969,
+      0.59938
+     ]
+    }
+   ]
+  },
+  "blur__DSC04122": {
+   "w": 961,
+   "h": 1280,
+   "yunet": [
+    {
+     "xywh": [
+      368.1,
+      534.5,
+      142.8,
+      185.1
+     ],
+     "score": 0.949,
+     "keep": true,
+     "note": "photographed person"
+    }
+   ],
+   "regions": [
+    {
+     "source": "auto",
+     "kind": "face",
+     "note": "photographed person",
+     "xyxy_1280": [
+      325.3,
+      469.7,
+      553.7,
+      756.6
+     ],
+     "xyxy_frac": [
+      0.33845,
+      0.36698,
+      0.5762,
+      0.59108
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "level-crossing worker behind the signal post",
+     "xyxy_1280": [
+      156,
+      724,
+      196,
+      792
+     ],
+     "xyxy_frac": [
+      0.16233,
+      0.56563,
+      0.20395,
+      0.61875
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "distant pedestrian, right",
+     "xyxy_1280": [
+      913,
+      806,
+      950,
+      842
+     ],
+     "xyxy_frac": [
+      0.95005,
+      0.62969,
+      0.98855,
+      0.65781
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "possible distant pedestrian, right edge",
+     "xyxy_1280": [
+      933,
+      774,
+      961,
+      802
+     ],
+     "xyxy_frac": [
+      0.97086,
+      0.60469,
+      1.0,
+      0.62656
+     ]
+    }
+   ]
+  },
+  "blur__DSC04127": {
+   "w": 1280,
+   "h": 961,
+   "yunet": [
+    {
+     "xywh": [
+      559.0,
+      199.0,
+      138.1,
+      171.3
+     ],
+     "score": 0.938,
+     "keep": true,
+     "note": "photographed person"
+    }
+   ],
+   "regions": [
+    {
+     "source": "auto",
+     "kind": "face",
+     "note": "photographed person",
+     "xyxy_1280": [
+      517.6,
+      139.1,
+      738.6,
+      404.6
+     ],
+     "xyxy_frac": [
+      0.40437,
+      0.14475,
+      0.57704,
+      0.421
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "person behind the sign post (mostly hidden)",
+     "xyxy_1280": [
+      178,
+      434,
+      218,
+      494
+     ],
+     "xyxy_frac": [
+      0.13906,
+      0.45161,
+      0.17031,
+      0.51405
+     ]
+    }
+   ]
+  },
+  "blur__DSC04128": {
+   "w": 1280,
+   "h": 961,
+   "yunet": [
+    {
+     "xywh": [
+      538.9,
+      204.9,
+      130.5,
+      171.4
+     ],
+     "score": 0.935,
+     "keep": true,
+     "note": "photographed person"
+    }
+   ],
+   "regions": [
+    {
+     "source": "auto",
+     "kind": "face",
+     "note": "photographed person",
+     "xyxy_1280": [
+      499.7,
+      144.9,
+      708.5,
+      410.5
+     ],
+     "xyxy_frac": [
+      0.39042,
+      0.15074,
+      0.55354,
+      0.42719
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "person behind the sign post (mostly hidden)",
+     "xyxy_1280": [
+      163,
+      440,
+      208,
+      498
+     ],
+     "xyxy_frac": [
+      0.12734,
+      0.45786,
+      0.1625,
+      0.51821
+     ]
+    }
+   ]
+  },
+  "sharp__DSC01087": {
+   "w": 1280,
+   "h": 961,
+   "yunet": [
+    {
+     "xywh": [
+      839.8,
+      359.6,
+      199.2,
+      214.1
+     ],
+     "score": 0.804,
+     "keep": false,
+     "note": "dog, not a person"
+    }
+   ],
+   "regions": []
+  },
+  "sharp__DSC01089": {
+   "w": 1280,
+   "h": 961,
+   "yunet": [],
+   "regions": []
+  },
+  "sharp__DSC04013": {
+   "w": 961,
+   "h": 1280,
+   "yunet": [
+    {
+     "xywh": [
+      491.0,
+      306.9,
+      38.1,
+      46.2
+     ],
+     "score": 0.659,
+     "keep": false,
+     "note": "height-limit sign, not a face"
+    },
+    {
+     "xywh": [
+      665.0,
+      203.8,
+      37.7,
+      44.2
+     ],
+     "score": 0.627,
+     "keep": false,
+     "note": "signal light, not a face"
+    }
+   ],
+   "regions": [
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "pedestrian, back to the camera",
+     "xyxy_1280": [
+      90,
+      710,
+      142,
+      762
+     ],
+     "xyxy_frac": [
+      0.09365,
+      0.55469,
+      0.14776,
+      0.59531
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "pedestrian and level-crossing worker",
+     "xyxy_1280": [
+      130,
+      693,
+      186,
+      740
+     ],
+     "xyxy_frac": [
+      0.13528,
+      0.54141,
+      0.19355,
+      0.57812
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "pedestrian, back to the camera",
+     "xyxy_1280": [
+      819,
+      708,
+      871,
+      761
+     ],
+     "xyxy_frac": [
+      0.85224,
+      0.55312,
+      0.90635,
+      0.59453
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "pedestrian",
+     "xyxy_1280": [
+      854,
+      737,
+      895,
+      784
+     ],
+     "xyxy_frac": [
+      0.88866,
+      0.57578,
+      0.93132,
+      0.6125
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "plate",
+     "note": "licence plate",
+     "xyxy_1280": [
+      503,
+      839,
+      599,
+      873
+     ],
+     "xyxy_frac": [
+      0.52341,
+      0.65547,
+      0.62331,
+      0.68203
+     ]
+    }
+   ]
+  },
+  "sharp__DSC04036": {
+   "w": 1280,
+   "h": 961,
+   "yunet": [
+    {
+     "xywh": [
+      1039.8,
+      539.3,
+      11.2,
+      13.6
+     ],
+     "score": 0.618,
+     "keep": true,
+     "note": "pedestrian"
+    },
+    {
+     "xywh": [
+      627.6,
+      493.1,
+      20.6,
+      27.4
+     ],
+     "score": 0.574,
+     "keep": true,
+     "note": "level-crossing worker"
+    },
+    {
+     "xywh": [
+      1050.2,
+      545.0,
+      11.1,
+      13.5
+     ],
+     "score": 0.52,
+     "keep": true,
+     "note": "pedestrian"
+    }
+   ],
+   "regions": [
+    {
+     "source": "auto",
+     "kind": "face",
+     "note": "pedestrian",
+     "xyxy_1280": [
+      1036.5,
+      534.6,
+      1054.4,
+      555.7
+     ],
+     "xyxy_frac": [
+      0.80976,
+      0.55628,
+      0.82375,
+      0.57823
+     ]
+    },
+    {
+     "source": "auto",
+     "kind": "face",
+     "note": "level-crossing worker",
+     "xyxy_1280": [
+      621.4,
+      483.6,
+      654.4,
+      526.0
+     ],
+     "xyxy_frac": [
+      0.48544,
+      0.50319,
+      0.51123,
+      0.54732
+     ]
+    },
+    {
+     "source": "auto",
+     "kind": "face",
+     "note": "pedestrian",
+     "xyxy_1280": [
+      1046.8,
+      540.3,
+      1064.6,
+      561.2
+     ],
+     "xyxy_frac": [
+      0.81785,
+      0.5622,
+      0.83168,
+      0.58402
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "level-crossing worker",
+     "xyxy_1280": [
+      602,
+      460,
+      672,
+      534
+     ],
+     "xyxy_frac": [
+      0.47031,
+      0.47867,
+      0.525,
+      0.55567
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "distant pedestrian",
+     "xyxy_1280": [
+      832,
+      466,
+      862,
+      498
+     ],
+     "xyxy_frac": [
+      0.65,
+      0.48491,
+      0.67344,
+      0.51821
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "distant pedestrians",
+     "xyxy_1280": [
+      870,
+      464,
+      906,
+      494
+     ],
+     "xyxy_frac": [
+      0.67969,
+      0.48283,
+      0.70781,
+      0.51405
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "distant pedestrian",
+     "xyxy_1280": [
+      858,
+      500,
+      884,
+      526
+     ],
+     "xyxy_frac": [
+      0.67031,
+      0.52029,
+      0.69063,
+      0.54735
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "distant pedestrian",
+     "xyxy_1280": [
+      863,
+      520,
+      886,
+      544
+     ],
+     "xyxy_frac": [
+      0.67422,
+      0.5411,
+      0.69219,
+      0.56608
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "distant pedestrian",
+     "xyxy_1280": [
+      916,
+      524,
+      938,
+      546
+     ],
+     "xyxy_frac": [
+      0.71562,
+      0.54527,
+      0.73281,
+      0.56816
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "distant motorcyclist",
+     "xyxy_1280": [
+      990,
+      450,
+      1019,
+      480
+     ],
+     "xyxy_frac": [
+      0.77344,
+      0.46826,
+      0.79609,
+      0.49948
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "distant pedestrian",
+     "xyxy_1280": [
+      1011,
+      457,
+      1031,
+      486
+     ],
+     "xyxy_frac": [
+      0.78984,
+      0.47555,
+      0.80547,
+      0.50572
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "pedestrian, back to the camera",
+     "xyxy_1280": [
+      967,
+      525,
+      996,
+      554
+     ],
+     "xyxy_frac": [
+      0.75547,
+      0.54631,
+      0.77812,
+      0.57648
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "two pedestrians",
+     "xyxy_1280": [
+      1016,
+      520,
+      1070,
+      568
+     ],
+     "xyxy_frac": [
+      0.79375,
+      0.5411,
+      0.83594,
+      0.59105
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "pedestrian",
+     "xyxy_1280": [
+      1053,
+      533,
+      1084,
+      590
+     ],
+     "xyxy_frac": [
+      0.82266,
+      0.55463,
+      0.84688,
+      0.61394
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "pedestrian, back to the camera",
+     "xyxy_1280": [
+      1088,
+      553,
+      1139,
+      603
+     ],
+     "xyxy_frac": [
+      0.85,
+      0.57544,
+      0.88984,
+      0.62747
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "head",
+     "note": "pedestrian, back to the camera",
+     "xyxy_1280": [
+      1236,
+      564,
+      1280,
+      610
+     ],
+     "xyxy_frac": [
+      0.96562,
+      0.58689,
+      1.0,
+      0.63476
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "plate",
+     "note": "licence plate",
+     "xyxy_1280": [
+      754,
+      674,
+      839,
+      703
+     ],
+     "xyxy_frac": [
+      0.58906,
+      0.70135,
+      0.65547,
+      0.73153
+     ]
+    },
+    {
+     "source": "manual",
+     "kind": "plate",
+     "note": "licence plate of a distant car",
+     "xyxy_1280": [
+      918,
+      476,
+      950,
+      496
+     ],
+     "xyxy_frac": [
+      0.71719,
+      0.49532,
+      0.74219,
+      0.51613
+     ]
+    }
+   ]
+  },
+  "sharp__DSC04041": {
+   "w": 1280,
+   "h": 961,
+   "yunet": [],
+   "regions": []
+  },
+  "sharp__iPhone_IMG_4156": {
+   "w": 960,
+   "h": 1280,
+   "yunet": [
+    {
+     "xywh": [
+      262.8,
+      307.4,
+      305.9,
+      343.8
+     ],
+     "score": 0.606,
+     "keep": false,
+     "note": "cat, not a person"
+    }
+   ],
+   "regions": []
+  },
+  "sharp__iPhone_IMG_8082": {
+   "w": 960,
+   "h": 1280,
+   "yunet": [
+    {
+     "xywh": [
+      466.6,
+      371.3,
+      115.2,
+      152.4
+     ],
+     "score": 0.917,
+     "keep": true,
+     "note": "photographed person"
+    }
+   ],
+   "regions": [
+    {
+     "source": "auto",
+     "kind": "face",
+     "note": "photographed person",
+     "xyxy_1280": [
+      432.0,
+      318.0,
+      616.3,
+      554.2
+     ],
+     "xyxy_frac": [
+      0.45002,
+      0.24842,
+      0.64197,
+      0.43295
+     ]
+    }
+   ]
+  }
+ }
+}

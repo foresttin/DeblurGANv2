@@ -899,3 +899,13 @@ README에 걸린 Google Drive에서 `gdown`(6.5.2)으로 받았다. 할당량 �
   - 복원 없이도 7장 중 6장에서 기차가 탐지됐고, 그대로 복원은 평균 conf를 오히려 조금 낮췄다.
   - 선명 대조군: 27개 탐지 중 조건마다 1~2개 사라짐, 짝지은 탐지의 conf 변화 ±0.01 미만, 입력 대비 PSNR 42.7~46.2 dB.
 - 그림 112장(14장 × 백본 2 × 크기 2 × 전체/확대)을 고르지 않고 모두 저장했다(`experiments/realdata/figures/`, 약 446 MB).
+
+### 공개 저장소용 그림: 얼굴·번호판 모자이크 (2026-12-21)
+GitHub 저장소가 공개라서, 사람을 알아볼 수 있는 실제 사진 그림은 올리지 않고 모자이크한 사본을 따로 만들었다. 실험 결과(CSV, `inputs/`, `figures/`)는 바꾸지 않았다.
+- `scripts/realdata_public_figures.py`(신규): 가릴 영역 기록 → 재현 검증 → 모자이크 사본 생성. 검증이 하나라도 어긋나면 사본을 쓰지 않고 멈춘다.
+  - 영역: YuNet 얼굴 검출(`weights/face/face_detection_yunet_2023mar.onnx`, OpenCV Zoo에서 새로 내려받음, git 제외) 18개를 눈으로 확인해 사람 얼굴 11개를 채택하고 7개(신호등, 표지판, 팔짱 낀 팔, 개, 고양이)를 제외했다. 검출기가 놓친 작은 행인·뒤돌아선 사람의 머리와 번호판 등 28곳은 직접 표시했다. 좌표와 사유는 `experiments/realdata/face_regions.json`에 있다.
+  - 재현 검증: 복원과 탐지를 다시 계산해 탐지 196/196세트가 `detections.csv`와 같고, 모자이크 없이 합성한 그림 112/112장이 기존 `figures/`와 픽셀 단위로 같다(`public_figures_check.json`).
+  - 모자이크는 탐지 후, 상자를 그리기 전에 넣었다. 상자와 confidence는 원본 이미지의 값이다. 그림 제목 아래에 이 사실을 적었다.
+  - 출력: `experiments/realdata/figures_public/<크기>/<백본>/` 112장, 실행 354초.
+- `scripts/make_realdata_md.py`: 8절(그림)과 9절(파일)에 공개용 사본 설명을 추가했다. 결과 숫자와 해석은 그대로다.
+- `.gitignore`: `realdata/`를 `/realdata/`로 고쳤다(이전 패턴은 `experiments/realdata/` 결과 파일까지 제외했다). 용량이 큰 `figures_public/1280/`(265 MB)은 제외하고 640 px 사본(72 MB)만 올린다.

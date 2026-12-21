@@ -19,6 +19,16 @@ COCO 이미지 1,000장에 모션 블러를 합성하고 같은 물체를 복원
 | **RQ3** · 물체의 형태와 블러 방향은 어떤 관계가 있을까? | 21 px 블러에서 가로로 긴 물체는 수직 블러에 더 취약했다. 전체 물체의 수평·수직 탐지율 격차는 복원 전 **0.4%p**에서 MobileNet 복원 후 **8.8%p**로 커졌다. |
 | **RQ4** · 입력을 돌려 복원하면 격차를 줄일 수 있을까? | MobileNet에서 회전 TTA는 격차를 **1.3%p**로 줄였다. 회전 순차 복원이 단순 반복 복원보다 평균 탐지율을 높인다는 근거는 부족했다. |
 
+### 블러 강도와 노이즈에 따른 탐지 성능
+
+직선 블러와 궤적 블러에서 복원 방법별 mAP50–95를 비교했다. 가로축은 블러 강도를 맞추는 데 사용한 목표 PSNR이다. 값이 작을수록 블러가 강하다.
+
+![직선 블러와 궤적 블러의 다섯 강도에서 복원 방법별 YOLO11n mAP50–95 비교](experiments/eval/summary_q12/q1_map.png)
+
+![소금·후추 잡음과 가우시안 잡음의 강도에 따른 전처리 및 복원 방법별 mAP50–95 비교](experiments/eval/summary_q12/q2_map.png)
+
+[손실된 mAP 회복률](experiments/eval/summary_q12/q1_gap.png) · [화질 지표와 탐지 성능의 관계](experiments/eval/summary_q12/scatter_restoration_vs_map.png)
+
 <details>
 <summary><strong>발표 슬라이드 보기</strong> · 블러 강도, 노이즈 전처리, 방향 편향</summary>
 
@@ -47,6 +57,12 @@ COCO 이미지 1,000장에 모션 블러를 합성하고 같은 물체를 복원
 
 </details>
 
+### 객체 형태와 블러 방향
+
+가로로 긴 물체와 세로로 긴 물체를 나눠 보면, 21 px 블러에서 수평·수직 재현율 차이는 각각 +3.5%p와 −1.3%p였다. 아래 그림은 같은 물체를 복원 전후에 비교한 결과다.
+
+![21 px 블러에서 정답 박스의 종횡비와 블러 방향에 따른 복원 전후 재현율 비교](experiments/rq3/figures/fig2_heatmap_L21.png)
+
 ## 회전 TTA와 순차 복원
 
 블러 이미지를 90° 돌려 복원한 뒤 원래 방향으로 되돌리자, MobileNet의 수평·수직 재현율 차이가 **+8.8%p에서 −8.0%p**로 뒤집혔다. 이를 바탕으로 두 가지 복원 방법을 비교했다.
@@ -67,6 +83,10 @@ MobileNet으로 21 px 직선 블러를 복원한 결과다. 평균은 네 방향
 | D · 단순 반복 | **30.76%** | 24.5% | 8.7%p | 31.0 ms |
 | E · 회전 순차 | 30.74% | 24.9% | 8.0%p | 34.9 ms |
 
+![MobileNet과 Inception에서 21 px 블러의 네 방향별 재현율과 복원 방법 비교](experiments/rq4/figures/fig2_direction_recall_L21.png)
+
+[수평·수직 재현율 격차](experiments/rq4/figures/fig3_abs_gap_L21.png) · [평균 재현율과 방향 격차](experiments/rq4/figures/fig4_mean_vs_gap_L21.png) · [탐지 성능과 추론 시간](experiments/rq4/figures/fig10_accuracy_vs_cost.png)
+
 회전 TTA는 수직 블러에서 재현율을 높인 대신 수평 블러에서 일부 성능을 잃었다. 평균 재현율의 변화는 **+0.25%p**였고, 복원 시간은 약 1.9배로 늘었다. 시간은 RTX 4090에서 배치 크기 1로 측정했으며 YOLO 추론 시간은 제외했다.
 
 **두 번째 복원에서 회전이 도움이 되는지** 알아보기 위해 E와 D를 비교했다. 평균 재현율 차이는 −0.02%p였고 95% 신뢰구간은 −0.18~+0.14%p로 0을 포함했다.
@@ -85,6 +105,44 @@ MobileNet으로 21 px 직선 블러를 복원한 결과다. 평균은 네 방향
 RQ3 결과를 바탕으로 RQ4를 설계해, 별도로 남겨 둔 **791장**에서 주요 검정을 반복했다. MobileNet은 회전 TTA로 방향 격차가 8.4%p에서 0.4%p로 줄었다(Holm 보정 p = 0.008). Inception은 2.5%p에서 1.1%p로 줄었지만 통계적으로 유의하지 않았다(Holm 보정 p = 0.736).
 
 이 결과는 COCO 이미지에 합성한 모션 블러와 YOLO11n에 한정된다. 실제 카메라 흔들림이나 다른 탐지기에서도 같은 현상이 나타나는지는 추가 검증이 필요하다.
+
+## DeblurGAN-v2 원 논문의 성능 비교
+
+아래는 [Kupyn 외, ICCV 2019](https://arxiv.org/abs/1908.03826)의 [원본 저장소 자료](README.upstream.md)다. 위에서 측정한 COCO 객체 탐지 결과와 구분해, 복원 모델 자체의 화질과 연산량을 비교할 수 있도록 정리했다.
+
+### 복원 화질과 연산량
+
+가로축은 연산량(FLOPs), 세로축은 원본과 복원 이미지의 구조적 유사도(SSIM)다. 왼쪽에 있을수록 연산량이 적고 위에 있을수록 구조적 유사도가 높다.
+
+![DeblurGAN-v2의 세 백본과 DeblurGAN, SRN, DeepDeblur의 SSIM 및 연산량 비교](doc_images/ssim_flops_plot.png)
+
+### 데이터셋별 성능 비교표
+
+**GoPro**
+
+![GoPro 데이터셋에서 복원 모델별 성능 비교](doc_images/gopro_table.png)
+
+**Lai**
+
+![Lai 데이터셋에서 복원 모델별 성능 비교](doc_images/lai_table.png)
+
+[DVD 비교표](doc_images/dvd_table.png) · [Köhler 비교표](doc_images/kohler_table.png)
+
+### 모델별 복원 결과
+
+**Köhler 데이터셋**
+
+![Köhler 데이터셋의 동일 장면에 여러 복원 모델을 적용한 결과](doc_images/kohler_visual.png)
+
+**Restore 데이터셋**
+
+![Restore 데이터셋에서 다양한 복원 모델의 출력 비교](doc_images/restore_visual.png)
+
+### 원본 모델 구조와 학습 기록
+
+![DeblurGAN-v2 원 논문의 모델 구조](doc_images/pipeline.jpg)
+
+![원본 저장소에 공개된 TensorBoard 학습 기록](doc_images/tensorboard2.png)
 
 ## 코드와 실험 기록
 

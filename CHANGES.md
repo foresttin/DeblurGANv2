@@ -909,3 +909,4 @@ GitHub 저장소가 공개라서, 사람을 알아볼 수 있는 실제 사진 �
   - 출력: `experiments/realdata/figures_public/<크기>/<백본>/` 112장, 실행 354초.
 - `scripts/make_realdata_md.py`: 8절(그림)과 9절(파일)에 공개용 사본 설명을 추가했다. 결과 숫자와 해석은 그대로다.
 - `.gitignore`: `realdata/`를 `/realdata/`로 고쳤다(이전 패턴은 `experiments/realdata/` 결과 파일까지 제외했다). 용량이 큰 `figures_public/1280/`(265 MB)은 제외하고 640 px 사본(72 MB)만 올린다.
+- 실내 인물 사진 `iPhone_IMG_8082`의 그림 4장은 모자이크한 사본도 공개 저장소에서 뺐다(`.gitignore`에 추가). 로컬 파일과 결과 수치(표, CSV)는 그대로다.

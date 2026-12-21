@@ -189,6 +189,8 @@ def main():
              f'없이 합성한 그림 {fig_ok}/{fig_n}장이 `figures/`와 픽셀 단위로 같음을 확인했다. 가린 영역은 얼굴 검출기'
              f'(YuNet) 결과 {pub["yunet_detections"]}개 중 눈으로 확인한 사람 얼굴 {pub["yunet_kept"]}개와 직접 표시한 '
              f'{pub["manual_regions"]}곳(작은 행인, 뒤돌아선 사람, 번호판)이다(`face_regions.json`).\n'
+             '- 실내 인물 사진 `iPhone_IMG_8082`의 그림은 모자이크한 사본도 공개 저장소에 올리지 않는다. 수치는 그대로 표와 '
+             'CSV에 포함돼 있다.\n'
              '- `<set>__<사진>_row.png`: [입력 | 그대로 복원 | 회전 복원 | TTA]에 탐지 상자(파랑 = train, 주황 = person, '
              '회색 = 기타)와 confidence를 그린 것\n'
              '- `<set>__<사진>_crop.png`: 같은 그림의 기차 영역 확대. 확대 영역은 그 사진의 모든 조건·백본에서 나온 train 상자를 '

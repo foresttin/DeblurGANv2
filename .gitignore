@@ -23,3 +23,9 @@ experiments/rq4/data/holdout791/
 presentation_assets/
 presentation_assets.zip
 __pycache__/
+
+# real photos (personal, identifiable people) and images made from them
+realdata/
+experiments/realdata/inputs/
+experiments/realdata/figures/
+experiments/realdata/testset_list.csv

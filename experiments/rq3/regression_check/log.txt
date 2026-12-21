@@ -1,0 +1,56 @@
+/root/envs/deblurgan/lib/python3.10/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/root/envs/deblurgan/lib/python3.10/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+=== none__linear_24db
+none__linear_24db:   0%|          | 0/20 [00:00<?, ?it/s]none__linear_24db:  10%|█         | 2/20 [00:00<00:01, 15.43it/s]none__linear_24db:  25%|██▌       | 5/20 [00:00<00:00, 22.28it/s]none__linear_24db:  45%|████▌     | 9/20 [00:00<00:00, 27.13it/s]none__linear_24db:  65%|██████▌   | 13/20 [00:00<00:00, 28.89it/s]none__linear_24db:  80%|████████  | 16/20 [00:00<00:00, 27.49it/s]none__linear_24db: 100%|██████████| 20/20 [00:00<00:00, 29.57it/s]none__linear_24db: 100%|██████████| 20/20 [00:00<00:00, 27.57it/s]
+{'model_tag': 'none', 'condition': 'linear_24db', 'psnr': 24.2993, 'ssim': 0.7022, 'lpips': 0.382, 'map50_95': 0.275, 'map50': 0.4288, 'precision_c025': 0.6, 'recall_c025': 0.311, 'deblur_e2e_ms_mean': ''}
+=== none__traj_24db+g10
+none__traj_24db+g10:   0%|          | 0/20 [00:00<?, ?it/s]none__traj_24db+g10:  10%|█         | 2/20 [00:00<00:01, 16.05it/s]none__traj_24db+g10:  20%|██        | 4/20 [00:00<00:01, 14.57it/s]none__traj_24db+g10:  30%|███       | 6/20 [00:00<00:00, 14.97it/s]none__traj_24db+g10:  40%|████      | 8/20 [00:00<00:00, 14.45it/s]none__traj_24db+g10:  50%|█████     | 10/20 [00:00<00:00, 15.46it/s]none__traj_24db+g10:  60%|██████    | 12/20 [00:00<00:00, 15.40it/s]none__traj_24db+g10:  70%|███████   | 14/20 [00:00<00:00, 14.04it/s]none__traj_24db+g10:  80%|████████  | 16/20 [00:01<00:00, 13.59it/s]none__traj_24db+g10:  90%|█████████ | 18/20 [00:01<00:00, 13.76it/s]none__traj_24db+g10: 100%|██████████| 20/20 [00:01<00:00, 14.36it/s]none__traj_24db+g10: 100%|██████████| 20/20 [00:01<00:00, 14.46it/s]
+{'model_tag': 'none', 'condition': 'traj_24db+g10', 'psnr': 22.635, 'ssim': 0.3991, 'lpips': 0.4866, 'map50_95': 0.263, 'map50': 0.3951, 'precision_c025': 0.5824, 'recall_c025': 0.3232, 'deblur_e2e_ms_mean': ''}
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/envs/deblurgan/lib/python3.10/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/root/envs/deblurgan/lib/python3.10/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+=== v2_mobilenet__linear_24db
+v2_mobilenet__linear_24db:   0%|          | 0/20 [00:00<?, ?it/s]v2_mobilenet__linear_24db:   5%|▌         | 1/20 [00:00<00:02,  9.50it/s]v2_mobilenet__linear_24db:  15%|█▌        | 3/20 [00:00<00:01, 13.39it/s]v2_mobilenet__linear_24db:  25%|██▌       | 5/20 [00:00<00:01, 14.96it/s]v2_mobilenet__linear_24db:  35%|███▌      | 7/20 [00:00<00:00, 15.79it/s]v2_mobilenet__linear_24db:  50%|█████     | 10/20 [00:00<00:00, 17.28it/s]v2_mobilenet__linear_24db:  65%|██████▌   | 13/20 [00:00<00:00, 18.13it/s]v2_mobilenet__linear_24db:  75%|███████▌  | 15/20 [00:00<00:00, 17.44it/s]v2_mobilenet__linear_24db:  90%|█████████ | 18/20 [00:01<00:00, 18.53it/s]v2_mobilenet__linear_24db: 100%|██████████| 20/20 [00:01<00:00, 17.51it/s]
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+{'model_tag': 'v2_mobilenet', 'condition': 'linear_24db', 'psnr': 26.1467, 'ssim': 0.7706, 'lpips': 0.24, 'map50_95': 0.3555, 'map50': 0.535, 'precision_c025': 0.6983, 'recall_c025': 0.4939, 'deblur_e2e_ms_mean': 18.36}
+=== v2_mobilenet__traj_24db+g10
+v2_mobilenet__traj_24db+g10:   0%|          | 0/20 [00:00<?, ?it/s]v2_mobilenet__traj_24db+g10:  10%|█         | 2/20 [00:00<00:01, 13.23it/s]v2_mobilenet__traj_24db+g10:  20%|██        | 4/20 [00:00<00:01, 12.18it/s]v2_mobilenet__traj_24db+g10:  30%|███       | 6/20 [00:00<00:01, 12.35it/s]v2_mobilenet__traj_24db+g10:  40%|████      | 8/20 [00:00<00:01, 11.94it/s]v2_mobilenet__traj_24db+g10:  50%|█████     | 10/20 [00:00<00:00, 12.71it/s]v2_mobilenet__traj_24db+g10:  60%|██████    | 12/20 [00:00<00:00, 12.69it/s]v2_mobilenet__traj_24db+g10:  70%|███████   | 14/20 [00:01<00:00, 11.73it/s]v2_mobilenet__traj_24db+g10:  80%|████████  | 16/20 [00:01<00:00, 11.43it/s]v2_mobilenet__traj_24db+g10:  90%|█████████ | 18/20 [00:01<00:00, 11.54it/s]v2_mobilenet__traj_24db+g10: 100%|██████████| 20/20 [00:01<00:00, 11.97it/s]v2_mobilenet__traj_24db+g10: 100%|██████████| 20/20 [00:01<00:00, 12.04it/s]
+{'model_tag': 'v2_mobilenet', 'condition': 'traj_24db+g10', 'psnr': 22.9459, 'ssim': 0.4106, 'lpips': 0.435, 'map50_95': 0.2757, 'map50': 0.3965, 'precision_c025': 0.6105, 'recall_c025': 0.3537, 'deblur_e2e_ms_mean': 19.42}

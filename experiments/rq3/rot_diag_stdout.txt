@@ -1,0 +1,9 @@
+scripts/evaluate.py --model_tag v2_mobilenet_rot90 --g_name fpn_mobilenet --weights weights/fpn_mobilenet.h5 --rot_restore 90 --conditions dir_a000_l21 dir_a090_l21 dir_a045_l21 dir_a135_l21 --out experiments/rq3/diagnostic_rot90 --no_save_restored --jobs 6
+scripts/evaluate.py --model_tag v2_inception_rot90 --g_name fpn_inception --weights weights/fpn_inception.h5 --rot_restore 90 --conditions dir_a000_l21 dir_a090_l21 dir_a045_l21 dir_a135_l21 --out experiments/rq3/diagnostic_rot90 --no_save_restored --jobs 6
+population group  n_objects     restorer               variant    R_0   R_45   R_90  R_135      dR  dR_ci_lo  dR_ci_hi  dR_p_boot
+    all_gt   all       7574 v2_mobilenet                normal 0.3284 0.3175 0.2402 0.3295  0.0882    0.0777    0.0992      0.001
+    all_gt   all       7574 v2_mobilenet               rotated 0.2386 0.3195 0.3186 0.3099 -0.0800   -0.0922   -0.0685      0.001
+    all_gt   all       7574 v2_mobilenet R90rot_minus_R0normal    NaN    NaN    NaN    NaN -0.0098   -0.0201    0.0007      0.070
+    all_gt   all       7574 v2_inception                normal 0.3710 0.3837 0.3321 0.3830  0.0389    0.0299    0.0482      0.001
+    all_gt   all       7574 v2_inception               rotated 0.3276 0.3729 0.3624 0.3766 -0.0349   -0.0454   -0.0250      0.001
+    all_gt   all       7574 v2_inception R90rot_minus_R0normal    NaN    NaN    NaN    NaN -0.0086   -0.0180    0.0010      0.075

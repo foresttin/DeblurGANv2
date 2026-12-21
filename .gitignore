@@ -14,3 +14,12 @@ experiments/eval/restored/
 experiments/eval/detections/
 # TensorBoard event files (same values are in train_*_log.csv)
 events.out.tfevents.*
+
+# raw YOLO detections of RQ3/RQ4 (about 3.6 GB; regenerate with the run scripts)
+detections/
+# holdout images (COCO val2017 copies; list and annotations stay in experiments/rq4/data)
+experiments/rq4/data/holdout791/
+# presentation bundle (rebuild with scripts/build_presentation_assets.py)
+presentation_assets/
+presentation_assets.zip
+__pycache__/

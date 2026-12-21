@@ -1,0 +1,12 @@
+step,seconds,exit_code
+scripts/rq3_config.py,2.1,0
+scripts/rq3_object_level.py,8.8,0
+scripts/rq3_metrics.py,11.1,0
+scripts/rq3_stats.py,55.6,0
+scripts/rq3_flip.py,4.0,0
+scripts/rq3_figures.py,7.9,0
+scripts/rq3_examples.py,23.8,0
+scripts/rq3_ai_candidates.py,1.2,0
+scripts/rq3_ai_run.py,46.7,0
+scripts/make_rq3_results_md.py,4.8,0
+scripts/rq3_numcheck.py,4.3,0

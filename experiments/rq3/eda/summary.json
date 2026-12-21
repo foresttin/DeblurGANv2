@@ -1,0 +1,16 @@
+{
+ "n_annotations": 7662,
+ "n_crowd": 88,
+ "n_valid": 7574,
+ "n_images": 1000,
+ "n_images_with_valid": 1000,
+ "n_zero_size_bbox": 0,
+ "n_bbox_side_below_2px": 5,
+ "n_classes": 79,
+ "sharp_detected": 3740,
+ "sharp_recall": 0.4937945603379984,
+ "log2_ar_mean": -0.22249708013364214,
+ "log2_ar_median": -0.24819499007617363,
+ "log2_ar_q05": -1.8781229940039696,
+ "log2_ar_q95": 1.587906039897442
+}

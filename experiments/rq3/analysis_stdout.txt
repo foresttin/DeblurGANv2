@@ -1,0 +1,560 @@
+{
+ "research_question": "RQ3: object aspect ratio x motion-blur direction -> detection and deblurring",
+ "data": {
+  "images": "experiments/data/eval1000/sharp (1000 COCO val2017 images, PNG, original resolution)",
+  "annotations": "experiments/data/annotations/instances_eval1000.json",
+  "n_images": 1000,
+  "objects": "non-crowd GT boxes (crowd = ignore region, as COCOeval)"
+ },
+ "blur": {
+  "kin
+   model_tag    condition  sum_detected  results_tp  per_image_tp  n_objects  results_n_gt   ok
+        none        sharp          3740        3740           NaN       7574          7574 True
+        none dir_a000_l11          2038        2038        2038.0       7574          7574 True
+v2_mobilenet dir_a000_l11          3217        3217        3217.0       7574          7574 True
+v2_inception dir_a000_l11          3267        3267        3267.0       7574          7574 True
+        none dir_a045_l11          2122        2122        2122.0       7574          7574 True
+v2_mobilenet dir_a045_l11          3255        3255        3255.0       7574          7574 True
+v2_inception dir_a045_l11          3348        3348        3348.0       7574          7574 True
+        none dir_a090_l11          2029        2029        2029.0       7574          7574 True
+v2_mobilenet dir_a090_l11          2867        2867        2867.0       7574          7574 True
+v2_inception dir_a090_l11          3088        3088        3088.0       7574          7574 True
+        none dir_a135_l11          2123        2123        2123.0       7574          7574 True
+v2_mobilenet dir_a135_l11          3246        3246        3246.0       7574          7574 True
+v2_inception dir_a135_l11          3326        3326        3326.0       7574          7574 True
+        none dir_a000_l21           956         956         956.0       7574          7574 True
+v2_mobilenet dir_a000_l21          2487        2487        2487.0       7574          7574 True
+v2_inception dir_a000_l21          2810        2810        2810.0       7574          7574 True
+        none dir_a045_l21          1049        1049        1049.0       7574          7574 True
+v2_mobilenet dir_a045_l21          2405        2405        2405.0       7574          7574 True
+v2_inception dir_a045_l21          2906        2906        2906.0       7574          7574 True
+        none dir_a090_l21           923         923         923.0       7574          7574 True
+v2_mobilenet dir_a090_l21          1819        1819        1819.0       7574          7574 True
+v2_inception dir_a090_l21          2515        2515        2515.0       7574          7574 True
+        none dir_a135_l21           983         983         983.0       7574          7574 True
+v2_mobilenet dir_a135_l21          2496        2496        2496.0       7574          7574 True
+v2_inception dir_a135_l21          2901        2901        2901.0       7574          7574 True
+        none dir_a000_l31           518         518         518.0       7574          7574 True
+v2_mobilenet dir_a000_l31          1654        1654        1654.0       7574          7574 True
+v2_inception dir_a000_l31          2327        2327        2327.0       7574          7574 True
+        none dir_a045_l31           537         537         537.0       7574          7574 True
+v2_mobilenet dir_a045_l31          1354        1354        1354.0       7574          7574 True
+v2_inception dir_a045_l31          2378        2378        2378.0       7574          7574 True
+        none dir_a090_l31           454         454         454.0       7574          7574 True
+v2_mobilenet dir_a090_l31           991         991         991.0       7574          7574 True
+v2_inception dir_a090_l31          1883        1883        1883.0       7574          7574 True
+        none dir_a135_l31           496         496         496.0       7574          7574 True
+v2_mobilenet dir_a135_l31          1468        1468        1468.0       7574          7574 True
+v2_inception dir_a135_l31          2359        2359        2359.0       7574          7574 True
+object_level.csv: 272664 rows, 7574 objects, 36 runs; all checks ok = True
+/root/envs/deblurgan/lib/python3.10/site-packages/numpy/lib/_nanfunctions_impl.py:1620: RuntimeWarning: All-NaN slice encountered
+  return fnb._ureduce(a,
+runs used: 36; groups: 5772 recall cells; B = 2000
+             id hypothesis                                                                                                               description  estimate     ci_lo     ci_hi            p         p_kind predicted_sign      verdict     n       p_holm
+             P1         H1                                                                           I = dR(H+EH) - dR(EV+V), blurred, 21 px, all GT  0.048381  0.032600  0.065701 9.995002e-04      bootstrap              +   consistent  5824 3.998001e-03
+             P2      H1/H2 GLM v90:log2AR coefficient (log-odds per log2 AR unit), blurred, 21 px, all GT, + log2 area + category, cluster-robust SE -0.362839 -0.485233 -0.240444 6.235410e-09 Wald (cluster)              -   consistent 15148 3.117705e-08
+P3_v2_mobilenet         H3                                                                                |I_blur| - |I_v2_mobilenet|, 21 px, all GT -0.050369 -0.077891 -0.025016 9.995002e-04      bootstrap              +     opposite  5824 3.998001e-03
+P3_v2_inception         H3                                                                                |I_blur| - |I_v2_inception|, 21 px, all GT -0.023051 -0.049312  0.002608 8.395802e-02      bootstrap              + inconclusive  5824 8.395802e-02
+             P4         H5                                           OOF log loss B(RBL) - B_iso(L/sqrt(WH)), sharp-detected, blurred, 12 conditions  0.010677  0.008707  0.012690 9.995002e-04      bootstrap              -     opposite 44880 3.998001e-03
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+/root/DeblurGANv2/scripts/rq3_flip.py:105: RuntimeWarning: invalid value encountered in divide
+  res[side] = (d.mean(), (W @ (s0 - s9)) / (W @ cnt), s0.sum() / cnt.sum(),
+    population      category       method  n_pairs      dR_V      dR_H      flip  flip_ci_lo  flip_ci_hi      verdict
+sharp_detected        person         none       58  0.051724  0.103448  0.051724   -0.118542    0.214289 inconclusive
+sharp_detected        person v2_mobilenet       58  0.103448  0.206897  0.103448   -0.042876    0.255045 inconclusive
+sharp_detected        person v2_inception       58 -0.017241  0.172414  0.189655    0.038974    0.337262   consistent
+sharp_detected         chair         none       24 -0.208333 -0.041667  0.166667   -0.069572    0.408339 inconclusive
+sharp_detected         chair v2_mobilenet       24 -0.083333  0.083333  0.166667   -0.145476    0.493500 inconclusive
+sharp_detected         chair v2_inception       24 -0.125000  0.000000  0.125000   -0.181868    0.409091 inconclusive
+sharp_detected           car         none       25 -0.040000  0.240000  0.280000    0.059498    0.515185   consistent
+sharp_detected           car v2_mobilenet       25  0.240000  0.280000  0.040000   -0.232034    0.330878 inconclusive
+sharp_detected           car v2_inception       25  0.240000  0.160000 -0.080000   -0.329995    0.195188 inconclusive
+sharp_detected      suitcase         none       14 -0.071429  0.000000  0.071429    0.000000    0.222222 inconclusive
+sharp_detected      suitcase v2_mobilenet       14  0.357143  0.071429 -0.285714   -0.600000    0.246272 inconclusive
+sharp_detected      suitcase v2_inception       14  0.428571  0.071429 -0.357143   -0.832343    0.189375 inconclusive
+sharp_detected      elephant         none       10 -0.100000 -0.100000  0.000000   -0.375000    0.285714 inconclusive
+sharp_detected      elephant v2_mobilenet       10  0.300000  0.200000 -0.100000   -0.500000    0.190747 inconclusive
+sharp_detected      elephant v2_inception       10 -0.100000 -0.200000 -0.100000   -0.500000    0.274725 inconclusive
+        all_gt        person         none      107  0.037383  0.056075  0.018692   -0.081250    0.108913 inconclusive
+        all_gt        person v2_mobilenet      107  0.046729  0.130841  0.084112   -0.009944    0.179551 inconclusive
+        all_gt        person v2_inception      107  0.000000  0.074766  0.074766   -0.027283    0.183283 inconclusive
+        all_gt         chair         none       85 -0.094118 -0.011765  0.082353    0.006389    0.173128   consistent
+        all_gt         chair v2_mobilenet       85 -0.023529  0.023529  0.047059   -0.049412    0.159137 inconclusive
+        all_gt         chair v2_inception       85 -0.035294  0.000000  0.035294   -0.048262    0.127612 inconclusive
+        all_gt           car         none       51 -0.019608  0.117647  0.137255    0.008152    0.281108   consistent
+        all_gt           car v2_mobilenet       51  0.137255  0.196078  0.058824   -0.095240    0.227468 inconclusive
+        all_gt           car v2_inception       51  0.156863  0.176471  0.019608   -0.132005    0.187213 inconclusive
+        all_gt      suitcase         none       31 -0.032258  0.000000  0.032258    0.000000    0.090909 inconclusive
+        all_gt      suitcase v2_mobilenet       31  0.129032  0.032258 -0.096774   -0.333333    0.094555 inconclusive
+        all_gt      suitcase v2_inception       31  0.193548  0.000000 -0.193548   -0.398066    0.137269 inconclusive
+        all_gt      elephant         none       12 -0.083333 -0.083333  0.000000   -0.333333    0.233529 inconclusive
+        all_gt      elephant v2_mobilenet       12  0.250000  0.166667 -0.083333   -0.416667    0.147679 inconclusive
+        all_gt      elephant v2_inception       12 -0.083333 -0.166667 -0.083333   -0.444444    0.188894 inconclusive
+        all_gt    motorcycle         none       21  0.000000  0.095238  0.095238    0.000000    0.266818 inconclusive
+        all_gt    motorcycle v2_mobilenet       21  0.238095  0.333333  0.095238   -0.173162    0.359642 inconclusive
+        all_gt    motorcycle v2_inception       21  0.190476  0.285714  0.095238   -0.238115    0.333333 inconclusive
+        all_gt           cow         none       20  0.000000 -0.100000 -0.100000   -0.315789    0.000000 inconclusive
+        all_gt           cow v2_mobilenet       20  0.250000  0.000000 -0.250000   -0.583333    0.000000 inconclusive
+        all_gt           cow v2_inception       20  0.050000  0.100000  0.050000   -0.157895    0.278393 inconclusive
+        all_gt         zebra         none       10  0.000000 -0.200000 -0.200000   -0.762976    0.222222 inconclusive
+        all_gt         zebra v2_mobilenet       10 -0.200000 -0.100000  0.100000   -0.333333    0.500000 inconclusive
+        all_gt         zebra v2_inception       10 -0.100000 -0.200000 -0.100000   -0.401071    0.313778 inconclusive
+        all_gt          bird         none       11  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt          bird v2_mobilenet       11  0.090909  0.272727  0.181818   -0.228788    0.561458 inconclusive
+        all_gt          bird v2_inception       11  0.000000  0.181818  0.181818    0.000000    0.500000 inconclusive
+        all_gt          book         none       81  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt          book v2_mobilenet       81  0.000000  0.012346  0.012346    0.000000    0.041667 inconclusive
+        all_gt          book v2_inception       81  0.000000  0.049383  0.049383   -0.004558    0.109037 inconclusive
+        all_gt       bicycle         none       11  0.000000  0.090909  0.090909    0.000000    0.333333 inconclusive
+        all_gt       bicycle v2_mobilenet       11  0.000000  0.000000  0.000000   -0.300000    0.294412 inconclusive
+        all_gt       bicycle v2_inception       11 -0.090909  0.000000  0.090909    0.000000    0.272727 inconclusive
+        all_gt        banana         none       21 -0.047619  0.000000  0.047619    0.000000    0.222222 inconclusive
+        all_gt        banana v2_mobilenet       21  0.142857  0.142857  0.000000   -0.315789    0.341043 inconclusive
+        all_gt        banana v2_inception       21 -0.047619 -0.047619  0.000000   -0.172414    0.277778 inconclusive
+        all_gt         horse         none       15 -0.066667 -0.066667  0.000000   -0.214286    0.230827 inconclusive
+        all_gt         horse v2_mobilenet       15 -0.200000  0.200000  0.400000    0.090810    0.649440   consistent
+        all_gt         horse v2_inception       15 -0.200000 -0.266667 -0.066667   -0.333333    0.174603 inconclusive
+        all_gt          kite         none       15 -0.066667  0.000000  0.066667   -0.236029    0.400000 inconclusive
+        all_gt          kite v2_mobilenet       15 -0.066667  0.066667  0.133333    0.000000    0.480769 inconclusive
+        all_gt          kite v2_inception       15 -0.066667  0.000000  0.066667   -0.250000    0.432205 inconclusive
+        all_gt          fork         none       13 -0.307692  0.000000  0.307692    0.076923    0.600000   consistent
+        all_gt          fork v2_mobilenet       13  0.000000  0.076923  0.076923   -0.166667    0.383571 inconclusive
+        all_gt          fork v2_inception       13 -0.076923  0.153846  0.230769    0.000000    0.485714 inconclusive
+        all_gt          bowl         none       11 -0.090909  0.000000  0.090909    0.000000    0.375000 inconclusive
+        all_gt          bowl v2_mobilenet       11  0.181818  0.272727  0.090909   -0.350057    0.384615 inconclusive
+        all_gt          bowl v2_inception       11  0.090909  0.181818  0.090909   -0.252760    0.375000 inconclusive
+        all_gt      backpack         none       23  0.043478  0.000000 -0.043478   -0.150000    0.000000 inconclusive
+        all_gt      backpack v2_mobilenet       23  0.000000  0.043478  0.043478    0.000000    0.150000 inconclusive
+        all_gt      backpack v2_inception       23  0.043478  0.086957  0.043478   -0.087055    0.207910 inconclusive
+        all_gt           cup         none       20 -0.200000  0.000000  0.200000   -0.017717    0.449474 inconclusive
+        all_gt           cup v2_mobilenet       20 -0.050000  0.000000  0.050000   -0.111111    0.233333 inconclusive
+        all_gt           cup v2_inception       20  0.000000  0.050000  0.050000   -0.111218    0.227273 inconclusive
+        all_gt          boat         none       10  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt          boat v2_mobilenet       10 -0.200000  0.500000  0.700000    0.291667    1.203526   consistent
+        all_gt          boat v2_inception       10  0.000000  0.200000  0.200000   -0.300052    0.628736 inconclusive
+        all_gt         truck         none       13  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt         truck v2_mobilenet       13  0.384615  0.076923 -0.307692   -0.666667    0.005925 inconclusive
+        all_gt         truck v2_inception       13  0.076923  0.076923  0.000000   -0.333333    0.291297 inconclusive
+        all_gt        remote         none       14  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt        remote v2_mobilenet       14  0.000000  0.142857  0.142857    0.000000    0.363756 inconclusive
+        all_gt        remote v2_inception       14  0.071429  0.071429  0.000000   -0.157895    0.200000 inconclusive
+        all_gt tennis racket         none       11 -0.090909  0.181818  0.272727    0.000000    0.630897 inconclusive
+        all_gt tennis racket v2_mobilenet       11  0.000000  0.181818  0.181818   -0.166667    0.555556 inconclusive
+        all_gt tennis racket v2_inception       11  0.000000  0.090909  0.090909    0.000000    0.333333 inconclusive
+        all_gt         knife         none       18 -0.111111  0.055556  0.166667    0.000000    0.375000 inconclusive
+        all_gt         knife v2_mobilenet       18 -0.055556  0.000000  0.055556   -0.153846    0.250000 inconclusive
+        all_gt         knife v2_inception       18  0.000000 -0.055556 -0.055556   -0.336642    0.191739 inconclusive
+        all_gt        carrot         none       21 -0.095238  0.000000  0.095238    0.000000    0.250272 inconclusive
+        all_gt        carrot v2_mobilenet       21  0.000000  0.047619  0.047619    0.000000    0.200000 inconclusive
+        all_gt        carrot v2_inception       21 -0.095238  0.000000  0.095238    0.000000    0.210526 inconclusive
+        all_gt  dining table         none       11  0.000000  0.090909  0.090909    0.000000    0.333333 inconclusive
+        all_gt  dining table v2_mobilenet       11  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt  dining table v2_inception       11  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt  potted plant         none       13 -0.076923  0.000000  0.076923    0.000000    0.285714 inconclusive
+        all_gt  potted plant v2_mobilenet       13  0.153846  0.076923 -0.076923   -0.333333    0.202679 inconclusive
+        all_gt  potted plant v2_inception       13  0.230769 -0.076923 -0.307692   -0.601762   -0.071429     opposite
+        all_gt         spoon         none       13  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt         spoon v2_mobilenet       13  0.076923  0.000000 -0.076923   -0.250000    0.000000 inconclusive
+        all_gt         spoon v2_inception       13  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt       handbag         none       16 -0.062500  0.000000  0.062500    0.000000    0.214286 inconclusive
+        all_gt       handbag v2_mobilenet       16  0.000000  0.000000  0.000000   -0.176604    0.190476 inconclusive
+        all_gt       handbag v2_inception       16  0.000000 -0.062500 -0.062500   -0.222222    0.000000 inconclusive
+        all_gt traffic light         none       11  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt traffic light v2_mobilenet       11  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt traffic light v2_inception       11  0.090909 -0.090909 -0.181818   -0.481991    0.000000 inconclusive
+        all_gt      umbrella         none       10  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt      umbrella v2_mobilenet       10  0.100000  0.000000 -0.100000   -0.600000    0.000000 inconclusive
+        all_gt      umbrella v2_inception       10  0.100000  0.100000  0.000000   -0.500000    0.333333 inconclusive
+        all_gt        bottle         none       10  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt        bottle v2_mobilenet       10  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+        all_gt        bottle v2_inception       10  0.000000  0.000000  0.000000    0.000000    0.000000 inconclusive
+figures written to /root/DeblurGANv2/experiments/rq3/figures
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+                  rule  n_objects   n_eligible                                                   eligible
+   consistent_vertical         61         2436            sharp-detected, both box sides >= 48 px, L = 21
+ consistent_horizontal         32         2436            sharp-detected, both box sides >= 48 px, L = 21
+     contrary_vertical         49         2436            sharp-detected, both box sides >= 48 px, L = 21
+   contrary_horizontal         14         2436            sharp-detected, both box sides >= 48 px, L = 21
+        deblur_success        717         2436            sharp-detected, both box sides >= 48 px, L = 21
+        deblur_failure        250         2436            sharp-detected, both box sides >= 48 px, L = 21
+           deblur_lost         27         2436            sharp-detected, both box sides >= 48 px, L = 21
+same_class_person_pair       2141 651 V x 39 H person, sharp-detected, sides >= 48 px, |dlog2 area| < 0.3
+regeneration check: 54/54 images match the experiment PSNR within 0.01 dB
+class   prompt_key
+bottle  bottle         5
+bus     bus_front      5
+        bus_side       5
+person  person        10
+eligible per class: {'bottle': 5, 'bus': 20, 'person': 129}
+pipeline_test: 25 images, 189 objects, 7 runs -> /root/DeblurGANv2/experiments/rq3/ai_images/pipeline_test
+pipeline test vs main COCO experiment: {'rows_compared': 1134, 'rows_equal': 1134, 'sharp_rows': 189, 'sharp_equal': 189, 'all_equal': True}
+RQ3_RESULTS.md written; 1270 numbers registered
+checked 1262 data-derived numbers (1270 registered incl. constants); problems: 0
+step,seconds,exit_code
+scripts/rq3_config.py,2.1,0
+scripts/rq3_object_level.py,8.8,0
+scripts/rq3_metrics.py,11.1,0
+scripts/rq3_stats.py,55.6,0
+scripts/rq3_flip.py,4.0,0
+scripts/rq3_figures.py,7.9,0
+scripts/rq3_examples.py,23.8,0
+scripts/rq3_ai_candidates.py,1.2,0
+scripts/rq3_ai_run.py,46.7,0
+scripts/make_rq3_results_md.py,4.8,0
+scripts/rq3_numcheck.py,4.3,0

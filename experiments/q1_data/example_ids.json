@@ -1,0 +1,16 @@
+{
+ "rule": "seed 0, random among eval images with 3-12 non-crowd boxes and largest box area > 96^2",
+ "n_candidates": 407,
+ "image_ids": [
+  7818,
+  20571,
+  38210,
+  92124,
+  158956,
+  181816,
+  297085,
+  375430,
+  475484,
+  482100
+ ]
+}

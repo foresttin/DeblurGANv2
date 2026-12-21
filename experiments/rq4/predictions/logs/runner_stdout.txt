@@ -1,0 +1,152 @@
+75 jobs, 265 runs to do; 45 reused runs listed in reuse_map.csv
+[start 02:34:53] T1 eval mob_tta x4
+[start 02:34:53] T1 eval inc_tta x4
+[start 02:34:53] T1 eval mob_double x4
+[start 02:34:53] T1 eval inc_double x4
+[start 02:34:53] T1 eval mob_seq x4
+[start 02:34:53] T1 eval inc_seq x4
+[start 02:34:53] T1 eval mob_revseq x4
+[start 02:34:53] T1 eval inc_revseq x4
+[start 02:34:53] T2 holdout none x5
+[start 02:34:53] T2 holdout mob_standard x4
+[end   02:50:04] T2 holdout none: exit 0, 911 s (65 queued, 9 running)
+[start 02:50:04] T2 holdout inc_standard x4
+[end   02:50:59] T2 holdout mob_standard: exit 0, 966 s (64 queued, 9 running)
+[start 02:50:59] T2 holdout mob_tta x4
+[end   02:57:34] T1 eval mob_double: exit 0, 1361 s (63 queued, 9 running)
+[start 02:57:34] T2 holdout inc_tta x4
+[end   02:57:54] T1 eval mob_seq: exit 0, 1381 s (62 queued, 9 running)
+[start 02:57:54] T2 holdout mob_double x4
+[end   02:58:04] T1 eval mob_tta: exit 0, 1391 s (61 queued, 9 running)
+[end   02:58:04] T1 eval mob_revseq: exit 0, 1391 s (61 queued, 8 running)
+[start 02:58:04] T2 holdout inc_double x4
+[start 02:58:04] T2 holdout mob_seq x4
+[end   03:03:09] T1 eval inc_double: exit 0, 1697 s (59 queued, 9 running)
+[start 03:03:09] T2 holdout inc_seq x4
+[end   03:03:24] T1 eval inc_seq: exit 0, 1712 s (58 queued, 9 running)
+[start 03:03:24] T3 eval none x4
+[end   03:03:44] T1 eval inc_tta: exit 0, 1732 s (57 queued, 9 running)
+[start 03:03:44] T3 eval mob_standard x4
+[end   03:03:55] T1 eval inc_revseq: exit 0, 1742 s (56 queued, 9 running)
+[start 03:03:55] T3 eval inc_standard x4
+[end   03:09:00] T2 holdout inc_standard: exit 0, 1136 s (55 queued, 9 running)
+[start 03:09:00] T3 eval mob_rot90 x4
+[end   03:09:20] T2 holdout mob_tta: exit 0, 1101 s (54 queued, 9 running)
+[start 03:09:20] T3 eval inc_rot90 x4
+[end   03:15:40] T2 holdout mob_double: exit 0, 1066 s (53 queued, 9 running)
+[start 03:15:40] T3 eval mob_tta x4
+[end   03:16:15] T2 holdout mob_seq: exit 0, 1091 s (52 queued, 9 running)
+[start 03:16:15] T3 eval inc_tta x4
+[end   03:19:30] T2 holdout inc_double: exit 0, 1286 s (51 queued, 9 running)
+[start 03:19:30] T3 eval mob_double x4
+[end   03:20:01] T2 holdout inc_tta: exit 0, 1346 s (50 queued, 9 running)
+[start 03:20:01] T3 eval inc_double x4
+[end   03:22:21] T3 eval none: exit 0, 1136 s (49 queued, 9 running)
+[start 03:22:21] T3 eval mob_seq x4
+[end   03:24:46] T2 holdout inc_seq: exit 0, 1296 s (48 queued, 9 running)
+[start 03:24:46] T3 eval inc_seq x4
+[end   03:25:51] T3 eval mob_standard: exit 0, 1326 s (47 queued, 9 running)
+[start 03:25:51] T3 eval mob_revseq x4
+[end   03:28:36] T3 eval inc_standard: exit 0, 1482 s (46 queued, 9 running)
+[start 03:28:36] T3 eval inc_revseq x4
+[end   03:31:21] T3 eval mob_rot90: exit 0, 1341 s (45 queued, 9 running)
+[start 03:31:21] T4 eval mob_rot90 x4
+[end   03:34:11] T3 eval inc_rot90: exit 0, 1492 s (44 queued, 9 running)
+[start 03:34:11] T4 eval inc_rot90 x4
+[end   03:39:42] T3 eval mob_tta: exit 0, 1442 s (43 queued, 9 running)
+[start 03:39:42] T4 eval mob_tta x4
+[end   03:41:57] T3 eval mob_double: exit 0, 1346 s (42 queued, 9 running)
+[start 03:41:57] T4 eval inc_tta x4
+[end   03:45:42] T3 eval inc_tta: exit 0, 1767 s (41 queued, 9 running)
+[start 03:45:42] T4 eval mob_double x4
+[end   03:45:57] T3 eval mob_seq: exit 0, 1416 s (40 queued, 9 running)
+[start 03:45:57] T4 eval inc_double x4
+[end   03:48:07] T3 eval inc_double: exit 0, 1687 s (39 queued, 9 running)
+[start 03:48:07] T4 eval mob_seq x4
+[end   03:49:37] T3 eval mob_revseq: exit 0, 1426 s (38 queued, 9 running)
+[start 03:49:37] T4 eval inc_seq x4
+[end   03:51:13] T4 eval mob_rot90: exit 0, 1191 s (37 queued, 9 running)
+[start 03:51:13] T4 eval mob_revseq x4
+[end   03:53:23] T3 eval inc_seq: exit 0, 1717 s (36 queued, 9 running)
+[start 03:53:23] T4 eval inc_revseq x4
+[end   03:56:53] T4 eval inc_rot90: exit 0, 1361 s (35 queued, 9 running)
+[start 03:56:53] T4 eval mob_rot90 x4
+[end   03:57:28] T3 eval inc_revseq: exit 0, 1732 s (34 queued, 9 running)
+[start 03:57:28] T4 eval inc_rot90 x4
+[end   04:01:43] T4 eval mob_tta: exit 0, 1321 s (33 queued, 9 running)
+[start 04:01:43] T4 eval mob_tta x4
+[end   04:06:38] T4 eval mob_double: exit 0, 1256 s (32 queued, 9 running)
+[start 04:06:38] T4 eval inc_tta x4
+[end   04:09:09] T4 eval inc_tta: exit 0, 1632 s (31 queued, 9 running)
+[start 04:09:09] T4 eval mob_double x4
+[end   04:09:59] T4 eval mob_seq: exit 0, 1311 s (30 queued, 9 running)
+[start 04:09:59] T4 eval inc_double x4
+[end   04:12:29] T4 eval inc_double: exit 0, 1592 s (29 queued, 9 running)
+[start 04:12:29] T4 eval mob_seq x4
+[end   04:13:09] T4 eval mob_revseq: exit 0, 1316 s (28 queued, 9 running)
+[start 04:13:09] T4 eval inc_seq x4
+[end   04:16:24] T4 eval inc_seq: exit 0, 1607 s (27 queued, 9 running)
+[start 04:16:24] T4 eval mob_revseq x4
+[end   04:17:34] T4 eval mob_rot90: exit 0, 1241 s (26 queued, 9 running)
+[start 04:17:34] T4 eval inc_revseq x4
+[end   04:20:29] T4 eval inc_revseq: exit 0, 1627 s (25 queued, 9 running)
+[start 04:20:29] T5 eval mob_standard x1
+[end   04:21:14] T4 eval inc_rot90: exit 0, 1427 s (24 queued, 9 running)
+[start 04:21:14] T5 eval inc_standard x1
+[end   04:24:15] T4 eval mob_tta: exit 0, 1351 s (23 queued, 9 running)
+[start 04:24:15] T5 eval mob_rot90 x1
+[end   04:25:10] T5 eval mob_standard: exit 0, 280 s (22 queued, 9 running)
+[start 04:25:10] T5 eval inc_rot90 x1
+[end   04:26:55] T5 eval inc_standard: exit 0, 340 s (21 queued, 9 running)
+[start 04:26:55] T5 eval mob_tta x1
+[end   04:29:05] T5 eval mob_rot90: exit 0, 290 s (20 queued, 9 running)
+[start 04:29:05] T5 eval inc_tta x1
+[end   04:30:25] T4 eval mob_double: exit 0, 1276 s (19 queued, 9 running)
+[start 04:30:25] T5 eval mob_double x1
+[end   04:30:45] T5 eval inc_rot90: exit 0, 335 s (18 queued, 9 running)
+[start 04:30:45] T5 eval inc_double x1
+[end   04:32:05] T5 eval mob_tta: exit 0, 310 s (17 queued, 9 running)
+[start 04:32:05] T5 eval mob_seq x1
+[end   04:34:05] T4 eval mob_seq: exit 0, 1296 s (16 queued, 9 running)
+[start 04:34:05] T5 eval inc_seq x1
+[end   04:34:20] T4 eval inc_tta: exit 0, 1662 s (15 queued, 9 running)
+[start 04:34:20] T5 eval mob_revseq x1
+[end   04:35:25] T5 eval mob_double: exit 0, 300 s (14 queued, 9 running)
+[start 04:35:25] T5 eval inc_revseq x1
+[end   04:35:35] T5 eval inc_tta: exit 0, 390 s (13 queued, 9 running)
+[start 04:35:35] T6 eval none x4
+[end   04:36:50] T4 eval inc_double: exit 0, 1612 s (12 queued, 9 running)
+[start 04:36:50] T6 eval mob_standard x4
+[end   04:37:00] T5 eval inc_double: exit 0, 375 s (11 queued, 9 running)
+[start 04:37:00] T6 eval inc_standard x4
+[end   04:37:15] T5 eval mob_seq: exit 0, 310 s (10 queued, 9 running)
+[start 04:37:15] T6 eval mob_rot90 x4
+[end   04:38:16] T4 eval mob_revseq: exit 0, 1311 s (9 queued, 9 running)
+[start 04:38:16] T6 eval inc_rot90 x4
+[end   04:39:31] T5 eval mob_revseq: exit 0, 310 s (8 queued, 9 running)
+[start 04:39:31] T6 eval mob_tta x4
+[end   04:40:26] T4 eval inc_seq: exit 0, 1637 s (7 queued, 9 running)
+[start 04:40:26] T6 eval inc_tta x4
+[end   04:40:36] T5 eval inc_seq: exit 0, 390 s (6 queued, 9 running)
+[start 04:40:36] T6 eval mob_double x4
+[end   04:41:51] T5 eval inc_revseq: exit 0, 385 s (5 queued, 9 running)
+[start 04:41:51] T6 eval inc_double x4
+[end   04:45:11] T4 eval inc_revseq: exit 0, 1657 s (4 queued, 9 running)
+[start 04:45:11] T6 eval mob_seq x4
+[end   04:54:52] T6 eval none: exit 0, 1156 s (3 queued, 9 running)
+[start 04:54:52] T6 eval inc_seq x4
+[end   04:58:52] T6 eval mob_standard: exit 0, 1321 s (2 queued, 9 running)
+[start 04:58:52] T6 eval mob_revseq x4
+[end   04:59:52] T6 eval mob_rot90: exit 0, 1356 s (1 queued, 9 running)
+[start 04:59:52] T6 eval inc_revseq x4
+[end   05:02:02] T6 eval inc_standard: exit 0, 1502 s (0 queued, 9 running)
+[end   05:04:12] T6 eval inc_rot90: exit 0, 1557 s (0 queued, 8 running)
+[end   05:04:22] T6 eval mob_tta: exit 0, 1492 s (0 queued, 7 running)
+[end   05:04:27] T6 eval mob_double: exit 0, 1431 s (0 queued, 6 running)
+[end   05:08:07] T6 eval mob_seq: exit 0, 1376 s (0 queued, 5 running)
+[end   05:08:37] T6 eval inc_tta: exit 0, 1692 s (0 queued, 4 running)
+[end   05:08:52] T6 eval inc_double: exit 0, 1622 s (0 queued, 3 running)
+[end   05:15:13] T6 eval mob_revseq: exit 0, 981 s (0 queued, 2 running)
+[end   05:16:03] T6 eval inc_seq: exit 0, 1271 s (0 queued, 1 running)
+[end   05:18:23] T6 eval inc_revseq: exit 0, 1111 s (0 queued, 0 running)
+total wall 9811 s; failed jobs: 0; incomplete runs: none

@@ -1,0 +1,25 @@
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/envs/deblurgan/lib/python3.10/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/root/envs/deblurgan/lib/python3.10/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+=== mob_seq__cdir_a045+135_l13.81+13.81
+mob_seq__cdir_a045+135_l13.81+13.81:   0%|          | 0/20 [00:00<?, ?it/s]mob_seq__cdir_a045+135_l13.81+13.81:   5%|▌         | 1/20 [00:00<00:02,  6.85it/s]mob_seq__cdir_a045+135_l13.81+13.81:  10%|█         | 2/20 [00:00<00:02,  8.34it/s]mob_seq__cdir_a045+135_l13.81+13.81:  20%|██        | 4/20 [00:00<00:01,  9.42it/s]mob_seq__cdir_a045+135_l13.81+13.81:  25%|██▌       | 5/20 [00:00<00:01,  9.50it/s]mob_seq__cdir_a045+135_l13.81+13.81:  35%|███▌      | 7/20 [00:00<00:01, 10.13it/s]mob_seq__cdir_a045+135_l13.81+13.81:  45%|████▌     | 9/20 [00:00<00:01, 10.77it/s]mob_seq__cdir_a045+135_l13.81+13.81:  55%|█████▌    | 11/20 [00:01<00:00, 10.84it/s]mob_seq__cdir_a045+135_l13.81+13.81:  65%|██████▌   | 13/20 [00:01<00:00, 11.09it/s]mob_seq__cdir_a045+135_l13.81+13.81:  75%|███████▌  | 15/20 [00:01<00:00, 10.45it/s]mob_seq__cdir_a045+135_l13.81+13.81:  85%|████████▌ | 17/20 [00:01<00:00, 10.80it/s]mob_seq__cdir_a045+135_l13.81+13.81:  95%|█████████▌| 19/20 [00:01<00:00, 11.21it/s]mob_seq__cdir_a045+135_l13.81+13.81: 100%|██████████| 20/20 [00:01<00:00, 10.61it/s]
+{'model_tag': 'mob_seq', 'condition': 'cdir_a045+135_l13.81+13.81', 'psnr': 23.0964, 'ssim': 0.6113, 'lpips': 0.4329, 'map50_95': 0.242, 'map50': 0.4251, 'precision_c025': 0.6125, 'recall_c025': 0.2988, 'deblur_e2e_ms_mean': 32.14}

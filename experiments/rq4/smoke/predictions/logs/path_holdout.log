@@ -1,0 +1,10 @@
+=== none__sharp
+none__sharp:   0%|          | 0/20 [00:00<?, ?it/s]none__sharp:  25%|██▌       | 5/20 [00:00<00:00, 41.44it/s]none__sharp:  50%|█████     | 10/20 [00:00<00:00, 42.71it/s]none__sharp:  75%|███████▌  | 15/20 [00:00<00:00, 40.93it/s]none__sharp: 100%|██████████| 20/20 [00:00<00:00, 43.33it/s]none__sharp: 100%|██████████| 20/20 [00:00<00:00, 42.68it/s]
+/root/envs/deblurgan/lib/python3.10/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/root/envs/deblurgan/lib/python3.10/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+{'model_tag': 'none', 'condition': 'sharp', 'psnr': '', 'ssim': '', 'lpips': '', 'map50_95': 0.5636, 'map50': 0.7454, 'precision_c025': 0.7257, 'recall_c025': 0.5395, 'deblur_e2e_ms_mean': ''}
+=== none__dir_a090_l21
+none__dir_a090_l21:   0%|          | 0/20 [00:00<?, ?it/s]none__dir_a090_l21:   5%|▌         | 1/20 [00:00<00:01,  9.92it/s]none__dir_a090_l21:  20%|██        | 4/20 [00:00<00:00, 19.74it/s]none__dir_a090_l21:  35%|███▌      | 7/20 [00:00<00:00, 21.27it/s]none__dir_a090_l21:  50%|█████     | 10/20 [00:00<00:00, 22.04it/s]none__dir_a090_l21:  65%|██████▌   | 13/20 [00:00<00:00, 20.79it/s]none__dir_a090_l21:  80%|████████  | 16/20 [00:00<00:00, 20.89it/s]none__dir_a090_l21:  95%|█████████▌| 19/20 [00:00<00:00, 21.59it/s]none__dir_a090_l21: 100%|██████████| 20/20 [00:00<00:00, 21.00it/s]
+{'model_tag': 'none', 'condition': 'dir_a090_l21', 'psnr': 21.7821, 'ssim': 0.584, 'lpips': 0.5009, 'map50_95': 0.1124, 'map50': 0.1788, 'precision_c025': 0.6957, 'recall_c025': 0.1053, 'deblur_e2e_ms_mean': ''}

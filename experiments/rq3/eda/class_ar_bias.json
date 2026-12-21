@@ -1,0 +1,11 @@
+{
+ "classes": 62,
+ "n_objects": 7336,
+ "chi2": 4291.2076056624155,
+ "dof": 244,
+ "p": 0.0,
+ "cramers_v": 0.38241076203947255,
+ "min_expected": 3.623227917121047,
+ "share_cells_expected_below_5": 0.02903225806451613,
+ "note": "Objects are clustered in images (not independent), so the p value is only indicative; Cram\u00e9r's V is the effect size."
+}

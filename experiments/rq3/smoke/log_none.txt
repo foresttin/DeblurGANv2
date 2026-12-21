@@ -1,0 +1,8 @@
+/root/envs/deblurgan/lib/python3.10/site-packages/torchvision/models/_utils.py:207: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/root/envs/deblurgan/lib/python3.10/site-packages/torchvision/models/_utils.py:222: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=AlexNet_Weights.IMAGENET1K_V1`. You can also use `weights=AlexNet_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+=== none__dir_a000_l21
+{'model_tag': 'none', 'condition': 'dir_a000_l21', 'psnr': 22.6956, 'ssim': 0.6521, 'lpips': 0.4811, 'map50_95': 0.0685, 'map50': 0.1241, 'precision_c025': 0.5568, 'recall_c025': 0.1253, 'deblur_e2e_ms_mean': ''}
+=== none__dir_a090_l21
+{'model_tag': 'none', 'condition': 'dir_a090_l21', 'psnr': 22.0643, 'ssim': 0.6068, 'lpips': 0.4808, 'map50_95': 0.1306, 'map50': 0.185, 'precision_c025': 0.5426, 'recall_c025': 0.1304, 'deblur_e2e_ms_mean': ''}

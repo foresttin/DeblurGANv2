@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>흔들린 사진과 물체 탐지</title>
+<meta name="claude:search" content="흔들린(블러) 사진을 디블러링 AI로 고친 뒤 물체 탐지 AI가 물체를 얼마나 다시 찾는지 쉽게 설명하는 페이지. 흔들림 세기와 종류, 노이즈를 버튼으로 바꾸면 같은 장면의 복원 결과와 1000장 평균 탐지 점수가 막대로 바뀐다. 모든 조건의 결과를 지표별로 바꿔 보는 전체 표와 실험 방법, 작업 과정, 주의할 점을 정리한 프로젝트 설명서이자 발표 보조 자료.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text&family=Inter:wght@400;600&family=Noto+Sans+KR:wght@400;600;700&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#e6ecee);--mut:light-dark(#4d565d,#9db0b5);--teal:light-dark(#0b5d63,#5cc3c9);--field:#0b5d63;--rule:light-dark(#dde2e5,#24363c);--tint:light-dark(#eef5f5,#111f23);--card:light-dark(#fff,#132126)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3{font-family:"Libre Caslon Text","Noto Serif KR",Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.08}
+h2{font-size:clamp(26px,3vw,36px)}
+h3{font-size:19px;font-family:inherit;font-weight:700}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--teal)}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin-inline:auto}
+.tint{background:var(--tint)}
+.field{background:var(--field);color:#f2f7f7}
+.field a{color:#bfeaec}
+.small{font-size:14px;color:var(--mut)}
+.field .small{color:#c6dcdd}.field .card .small{color:var(--mut)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:start}
+.kicker{font-size:15px;color:var(--teal);font-weight:600;margin-bottom:12px}
+.lead{font-size:18px}
+.finds{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
+.finds li{border-top:1px solid var(--rule);padding-top:12px}
+.finds b{display:block;font-size:24px;font-family:Inter,"Noto Sans KR",sans-serif;color:var(--teal);line-height:1.2;margin-bottom:2px}
+nav.scroll{display:flex;gap:6px 18px;flex-wrap:nowrap;border-block:1px solid var(--rule);padding-block:10px;font-size:15px;white-space:nowrap}
+nav a{text-decoration:none;color:var(--ink)}nav a:hover{color:var(--teal)}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+.card{background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:10px;padding:clamp(14px,2vw,22px)}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.seg button{font:inherit;font-size:14.5px;min-height:44px;padding:6px 12px;border-radius:999px;border:1px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--field);border-color:var(--field);color:#fff}
+.seg button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.note{font-size:14px;color:var(--mut);margin:2px 0 12px}
+.badge{display:inline-block;background:#b3261e;color:#fff;border-radius:4px;padding:0 6px;font-size:13px;margin-left:6px}
+.crops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.crops figure{margin:0}
+.crops img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.crops figcaption{font-size:13px;line-height:1.35;margin-top:4px}
+.crops figcaption span{color:var(--mut)}
+.bars{display:grid;gap:7px}
+.bar{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr) 9.6em;gap:10px;align-items:center;font-size:14px}
+.bar .t{position:relative;height:22px;background:light-dark(#f0f2f3,#1b2b30);border-radius:4px}
+.bar .f{position:absolute;inset:0 auto 0 0;border-radius:0 4px 4px 0}
+.bar .t::after{content:"";position:absolute;top:-3px;bottom:-3px;left:var(--s,0);border-left:2px dashed var(--ink);opacity:.55}
+.bar .v{white-space:nowrap;font-size:13.5px;font-variant-numeric:tabular-nums}
+.gloss{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px 32px}
+.gloss div{border-top:2px solid var(--teal);padding-top:10px}
+.gloss p{margin:0;font-size:15.5px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin:8px 0 28px;counter-reset:s}
+.steps div{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:14px}
+.steps h3{margin:0 0 4px;font-size:17px}
+.steps p{font-size:15px;margin:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+ul.facts{padding-left:1.1em;margin:0}
+ul.facts li{margin-bottom:10px}
+.big{font-size:clamp(34px,5vw,56px);font-weight:700;line-height:1;font-family:Inter,"Noto Sans KR",sans-serif}
+.pair{display:flex;flex-wrap:wrap;gap:18px 40px;margin:8px 0 24px}
+.pair div{min-width:180px}
+.time{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.time li{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:16px;border-top:1px solid var(--rule);padding:14px 0}
+.time b{color:var(--teal)}
+.time .stop b{color:#b3261e}
+svg text{fill:var(--ink);font-size:12px;font-family:Inter,"Noto Sans KR",sans-serif}
+#sc{width:100%;height:340px;display:block}
+table{border-collapse:collapse;width:100%;font-size:14.5px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 8px;border-bottom:1px solid var(--rule);text-align:right}
+th:first-child,td:first-child{text-align:left}
+thead th{font-weight:600;font-size:13.5px;vertical-align:bottom;line-height:1.3}
+td.b{font-weight:700;color:var(--teal)}
+footer{border-top:1px solid var(--rule)}
+code{font-size:14px;overflow-wrap:anywhere}
+@media(max-width:900px){.hero,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.crops{gap:6px}.bar{grid-template-columns:minmax(0,1fr) auto;gap:2px 10px}.bar .lab{grid-column:1/-1}.time li{grid-template-columns:minmax(0,1fr);gap:2px}}
+@media(prefers-reduced-motion:no-preference){.bar .f{transition:width .25s}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <div class="kicker">딥러닝 응용 개인 프로젝트 · 2026년 12월</div>
+   <h1>흔들린 사진을 고치면, AI가 물체를 다시 찾을까</h1>
+   <p class="lead">사진이 흔들리면 물체를 찾는 AI의 점수가 크게 떨어집니다. 이 프로젝트는 공개된 ‘흔들림 제거 AI’로 사진을 먼저 고친 뒤 탐지 점수가 얼마나 돌아오는지를, 흔들림의 세기와 종류와 노이즈를 바꿔 가며 쟀습니다. AI는 새로 학습시키지 않고 공개된 그대로 썼습니다.</p>
+   <ul class="finds">
+    <li><b>0.229 → 0.355</b>중간 세기의 직선 흔들림에서, 고친 뒤 탐지 점수(1000장 평균)가 이만큼 올랐습니다. 선명한 사진의 점수는 0.393입니다.</li>
+    <li><b>12.6% 대 67.3%</b>가장 심한 손떨림에서 AI 복원은 잃은 점수의 12.6%만 되찾았습니다. 흔들림 모양을 정답으로 알려 준 고전 계산법(Wiener)은 67.3%를 되찾았습니다.</li>
+    <li><b>최대 13.7% → 79~85%</b>점 모양 노이즈(소금·후추)가 섞이면 AI 복원만으로는 거의 회복되지 않았습니다. 노이즈 제거 필터를 먼저 쓰면 크게 회복됐습니다.</li>
+   </ul>
+  </div>
+  <div class="card" id="v1">
+   <h3>직접 바꿔 보기: 흔들림 세기와 종류</h3>
+   <div class="seg" id="v1b"></div>
+   <div class="seg" id="v1l"></div>
+   <div class="note" id="v1n"></div>
+   <div class="crops" id="v1c"></div>
+   <div class="bars" id="v1r"></div>
+   <p class="small" style="margin:10px 0 0">사진: 고정 예시 10장 중 한 장의 일부(가장 큰 물체 주변). ‘맞힌 물체’는 이 사진 전체에서 YOLO가 맞힌 물체 수 / 정답 물체 수. 막대: 평가 사진 1000장 평균 탐지 점수(mAP50-95), 점선은 선명한 사진의 점수 0.393.</p>
+  </div>
+ </div>
+</header>
+
+<div class="band" style="padding-block:0">
+ <nav class="wrap scroll" aria-label="목차">
+  <a href="#terms">용어</a><a href="#method">실험 방법</a><a href="#q1">질문 1 결과</a><a href="#q2">질문 2 결과</a><a href="#tables">전체 표</a><a href="#quality">화질과 탐지</a><a href="#history">지금까지 한 일</a><a href="#caveats">주의할 점</a><a href="#ai">AI 활용</a>
+ </nav>
+</div>
+
+<section class="band" id="terms">
+ <div class="wrap">
+  <h2>먼저 알아 둘 용어 여섯 개</h2>
+  <div class="gloss">
+   <div><h3>블러(흔들림)</h3><p>찍는 순간 카메라나 물체가 움직여서 번진 사진입니다. 두 종류를 컴퓨터로 만들었습니다. <b>선형</b>은 한 방향으로 쭉 끌린 흔들림이고, <b>궤적</b>은 손떨림처럼 구불구불한 흔들림입니다.</p></div>
+   <div><h3>디블러링과 DeblurGAN-v2</h3><p>번진 사진을 다시 선명하게 되돌리는 일이 디블러링입니다. DeblurGAN-v2는 이 일을 하는 공개 AI 모델로, 가벼운 <b>MobileNet</b> 버전과 무거운 <b>Inception</b> 버전이 있습니다. 둘 다 어떻게 흔들렸는지 모르는 채로 고칩니다.</p></div>
+   <div><h3>Wiener와 RL</h3><p>수학 공식으로 고치는 고전 방법입니다. 단, ‘어떻게 흔들렸는지(커널)’를 정확히 알려 줘야 합니다. 이 실험에서는 정답을 알려 줬기 때문에, 현실 성능이 아니라 <b>흔들림을 안다면 어디까지 가능한지 보여 주는 비교 기준</b>입니다.</p></div>
+   <div><h3>YOLO와 mAP</h3><p>YOLO11n은 사진 속 사람, 차, 컵 같은 물체를 찾아 상자를 치는 AI입니다. <b>mAP50-95</b>는 상자를 얼마나 정확히 쳤는지를 0~1로 매긴 점수입니다. 선명한 사진에서는 0.393이 나왔습니다.</p></div>
+   <div><h3>PSNR</h3><p>고친 사진이 원래 사진과 픽셀 단위로 얼마나 같은지 나타내는 값(dB)으로, 높을수록 비슷합니다. 흔들림 세기를 이 값으로 맞췄습니다. 28dB가 가장 약하고 20dB가 가장 강합니다.</p></div>
+   <div><h3>메운 비율</h3><p>흔들림 때문에 잃은 탐지 점수 중 복원으로 되찾은 비율입니다. 100%면 선명한 사진만큼 회복한 것이고, 0%면 효과가 없는 것, 음수면 오히려 나빠진 것입니다.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band tint" id="method">
+ <div class="wrap">
+  <h2>실험은 이렇게 했습니다</h2>
+  <p>모든 실험은 이미 공개된 AI를 그대로 쓰는 ‘추론’만 했습니다. 같은 사진, 같은 흔들림, 같은 채점 방식으로 방법만 바꿔 비교했습니다.</p>
+  <div class="steps">
+   <div><h3>사진 준비</h3><p>공개 데이터셋 COCO에서 사진 1000장을 골랐습니다. 정답 물체 상자가 7,574개 들어 있습니다.</p></div>
+   <div><h3>흔들림 만들기</h3><p>선형과 궤적, 두 종류를 5단계 세기로 만들었습니다. 세기는 평가에 쓰지 않는 사진 200장에서 평균 PSNR이 28·26·24·22·20dB가 되도록 맞췄습니다.</p></div>
+   <div><h3>고치기</h3><p>네 가지 방법으로 고쳤습니다: AI 2개(MobileNet, Inception)와 흔들림을 아는 고전법 2개(Wiener, RL). 고치지 않은 사진도 함께 평가했습니다.</p></div>
+   <div><h3>탐지하기</h3><p>고친 사진을 YOLO11n에 넣어 물체를 찾게 했습니다.</p></div>
+   <div><h3>채점하기</h3><p>탐지 점수(mAP), 화질 점수(PSNR·SSIM·LPIPS), 처리 시간, 메운 비율을 계산했습니다.</p></div>
+  </div>
+  <div class="two">
+   <div>
+    <h3>질문 1. 흔들림 세기·종류·복원 방법에 따라 탐지가 얼마나 돌아오나?</h3>
+    <p>흔들림 2종류 × 5단계 = 10개 조건에서 5가지 처리(고치지 않음 + 4가지 방법)를 비교했습니다. 50개 조합을 평가하는 데 약 70분이 걸렸습니다.</p>
+   </div>
+   <div>
+    <h3>질문 2. 흔들린 사진에 노이즈까지 섞이면?</h3>
+    <p>중간 세기(24dB) 흔들림 위에 노이즈를 더했습니다. <b>소금·후추</b>는 픽셀 1·3·5%를 검은 점이나 흰 점으로 바꾼 것이고, <b>가우시안</b>은 σ 5·10·15 세기로 사진 전체를 자글자글하게 만든 것입니다. 처리는 그대로 두기, AI 복원, <b>median 필터</b>(각 픽셀을 주변 9칸의 중간값으로 바꿔 점을 지우는 필터) 후 AI 복원으로 나눴습니다. 64개 조합에 약 103분이 걸렸습니다.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="q1">
+ <div class="wrap two">
+  <div>
+   <h2>질문 1: 고치면 회복되지만, 흔들림이 심할수록 AI의 한계가 보였습니다</h2>
+   <ul class="facts">
+    <li><b>흔들림이 세질수록 점수가 급격히 떨어졌습니다.</b> 고치지 않은 사진의 점수는 28dB에서 20dB로 가면서 선형은 0.359 → 0.029, 궤적은 0.374 → 0.096이 됐습니다.</li>
+    <li><b>고치면 상당 부분 돌아왔습니다.</b> 28~22dB에서 무거운 AI(Inception)의 메운 비율은 30.8~76.4%였습니다.</li>
+    <li><b>무거운 AI가 대체로 나았지만 느렸습니다.</b> Inception이 10개 조건 중 8개에서 MobileNet보다 점수가 높았습니다. 한 장을 고치는 시간은 약 36~37ms로, MobileNet(약 14~15ms)의 2.5배쯤입니다.</li>
+    <li><b>흔들림 모양을 알면 궤적 흔들림에 특히 강했습니다.</b> 궤적 흔들림에서는 5단계 모두 고전법(Wiener 또는 RL)이 두 AI보다 높았습니다. 선형 흔들림에서는 약한 두 단계(28·26dB)만 고전법이 높았고, 24~20dB에서는 Inception이 가장 높았습니다.</li>
+    <li><b>가장 심한 궤적 흔들림(20dB)은 ‘극한 조건’으로 따로 표시했습니다.</b> 흔들림 폭이 최대 157픽셀에 이릅니다. 여기서 AI 복원의 메운 비율은 8.8%(MobileNet)와 12.6%(Inception)였습니다.</li>
+   </ul>
+  </div>
+  <div class="card">
+   <h3>가장 강한 흔들림(20dB)에서의 메운 비율</h3>
+   <div id="g20"></div>
+   <p class="small" style="margin:10px 0 0">1000장 평균. Wiener와 RL은 정답 흔들림 모양을 알려 준 경우입니다.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band field" id="q2">
+ <div class="wrap two">
+  <div>
+   <h2>질문 2: 점 노이즈 앞에서는 AI 복원만으로 부족했고, 필터 하나가 차이를 만들었습니다</h2>
+   <div class="pair">
+    <div><div class="big">0.4~13.7%</div><div class="small">소금·후추 노이즈에서 AI 복원만 썼을 때 메운 비율</div></div>
+    <div><div class="big">79.4~85.0%</div><div class="small">median 필터를 먼저 쓴 뒤 AI 복원</div></div>
+   </div>
+   <ul class="facts">
+    <li>소금·후추 노이즈가 있으면 AI 복원 후에도 사진 화질(PSNR)이 거의 그대로였습니다(+0.01~+0.28dB).</li>
+    <li>median 필터를 먼저 쓰면 노이즈가 5%까지 늘어도 점수가 노이즈 없을 때와 비슷했습니다. 예를 들어 선형 흔들림에서 median → Inception은 0.348에서 0.338로만 내려갔습니다.</li>
+    <li>가우시안 노이즈는 세질수록 모든 방법의 점수가 내려갔습니다. σ10과 σ15에서는 median → Inception이 가장 높았습니다.</li>
+    <li>궤적 흔들림 + 가우시안 σ15에서는 MobileNet으로 고친 사진(0.183)이 고치지 않은 사진(0.187)보다 오히려 점수가 낮았습니다.</li>
+    <li>노이즈가 없을 때 median 필터를 쓰면 점수가 조금 내려갔습니다(−0.009~−0.003).</li>
+    <li>median 필터를 넣으면 한 장 처리 시간이 평균 0.37ms(Inception)~0.65ms(MobileNet) 늘었습니다.</li>
+   </ul>
+  </div>
+  <div class="card" id="v2">
+   <h3>직접 바꿔 보기: 24dB 흔들림 + 노이즈</h3>
+   <div class="seg" id="v2b"></div>
+   <div class="seg" id="v2l"></div>
+   <div class="crops" id="v2c"></div>
+   <div class="bars" id="v2r"></div>
+   <p class="small" style="margin:10px 0 0">줄무늬 막대는 median 필터를 먼저 쓴 경우입니다. 점선은 선명한 사진의 점수 0.393입니다.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="tables">
+ <div class="wrap">
+  <h2>전체 결과 표</h2>
+  <p>모든 조건의 평가 사진 1000장 평균입니다. 위의 버튼으로 지표를 바꿀 수 있습니다. 각 줄에서 가장 좋은 처리 방법의 값을 굵게 표시했습니다(고치지 않음은 비교에서 제외).</p>
+  <div class="seg" id="tm"></div>
+  <div class="two">
+   <div><h3>질문 1: 흔들림만</h3><div class="scroll"><table id="t1"></table></div><p class="small" style="margin-top:8px">Wiener와 RL은 정답 흔들림 모양을 알려 준 경우입니다.</p></div>
+   <div><h3>질문 2: 24dB 흔들림 + 노이즈</h3><div class="scroll"><table id="t2"></table></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band tint" id="quality">
+ <div class="wrap two">
+  <div>
+   <h2>화질 점수가 높으면 탐지도 잘 될까요? 대체로 그렇지만, 1등은 다를 때가 있었습니다</h2>
+   <p>질문 1·2의 결과 114개를 한 그래프에 놓으면, 화질(PSNR)이 높을수록 탐지 점수도 높은 경향이 뚜렷했습니다. 두 값의 순위가 얼마나 같이 움직이는지를 나타내는 순위 상관계수(Spearman ρ)는 <b id="rho">0.969</b>였습니다. SSIM은 0.907, LPIPS는 −0.952입니다(LPIPS는 낮을수록 좋은 점수라 음수가 나옵니다).</p>
+   <p>그래도 조건마다 화질 1등과 탐지 1등이 다른 경우가 있었습니다. 질문 1에서는 10개 조건 중 2개, 질문 2의 노이즈 조건에서는 12개 중 3개였습니다. 예를 들어 선형 24dB에서 화질 1등은 RL(27.73dB)이었지만 탐지 1등은 Inception(0.355)이었습니다.</p>
+  </div>
+  <div class="card">
+   <h3>화질(PSNR)과 탐지 점수, 결과 114개</h3>
+   <svg id="sc" role="img" aria-label="PSNR과 탐지 점수 산점도"></svg>
+   <p class="small" style="margin:6px 0 0">채운 점: 질문 1(흔들림만), 빈 점: 질문 2(흔들림 + 노이즈). 점에 마우스를 올리면 조건과 방법이 보입니다.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="history">
+ <div class="wrap">
+  <h2>지금까지 한 일</h2>
+  <p>12월 14일부터 15일까지 진행했습니다. 처음 계획은 AI를 다시 학습시키는 것이었는데, 교수님 피드백으로 중간에 방향을 바꿨습니다.</p>
+  <ol class="time">
+   <li><b>환경 준비</b><div>RTX 4090에 최신 PyTorch 환경을 만들었습니다. 2019년에 공개된 원본 코드가 최신 라이브러리에서 깨지는 곳 5군데를 고쳤습니다. 그중 하나는 에러 없이 학습용 JPEG 손상이 조용히 꺼지던 문제였습니다. 공개 가중치로 복원이 되는지와 속도도 확인했습니다.</div></li>
+   <li><b>데이터와 채점 도구</b><div>COCO 사진을 평가용 1000장, 학습용 3000장, 보정용 200장으로 나눴습니다. 흔들림을 만드는 코드와 채점 스크립트를 만들었습니다. 선명한 사진의 점수 0.393이 YOLO11n 공개 수치(0.395)와 거의 같아서 채점이 맞게 동작함을 확인했습니다.</div></li>
+   <li class="stop"><b>원래 계획: 재학습 (중단)</b><div>흔들림 제거 AI를 다시 학습시키면서, 학습 방식의 한 설정(적대적 손실 가중치 0, 0.01, 0.1)이 탐지에 어떤 영향을 주는지 보려 했습니다. 이 과정에서 AI 도우미가 제안한 배치 크기 때문에 모델 내부 통계(BatchNorm)가 평가 때와 어긋난 오류를 찾아 고쳤습니다.</div></li>
+   <li><b>방향 전환</b><div>교수님 피드백에 따라 학습은 하지 않고, 테스트 조건을 바꿔 가며 분석하는 쪽으로 바꿨습니다. 이전 작업은 지우지 않고 git에 보관했습니다.</div></li>
+   <li><b>새 실험 준비</b><div>흔들림 5단계의 세기를 보정했습니다. 1편 모델(DeblurGAN v1)도 비교하려 했지만 공식 가중치 링크가 모두 사라져서 제외했습니다. 대신 흔들림을 아는 고전 복원법 두 가지를 비교 기준으로 넣었습니다.</div></li>
+   <li><b>실험 실행</b><div>질문 1은 50개 조합을 약 70분, 질문 2는 64개 조합을 약 103분 동안 평가했습니다.</div></li>
+   <li><b>정리</b><div>표, 그래프, 예시 그림 62장을 만들었습니다. 결과 문서(RESULTS.md)의 숫자는 CSV에서 자동으로 가져오고, 문서의 숫자를 표와 자동으로 대조해 검산했습니다.</div></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band tint" id="caveats">
+ <div class="wrap two">
+  <div>
+   <h2>주의할 점</h2>
+   <ul class="facts">
+    <li>흔들림과 노이즈는 컴퓨터로 합성했습니다. 실제 카메라로 찍은 흔들린 사진이 아닙니다.</li>
+    <li>탐지 AI는 YOLO11n 하나, 사진은 COCO 1000장으로만 평가했습니다.</li>
+    <li>Wiener와 RL은 정답 흔들림 모양을 알려 준 경우라서 현실 성능이 아닙니다.</li>
+    <li>점수 차이가 우연인지 따지는 통계 검정(신뢰구간)은 하지 않았습니다. 0.01 안팎의 작은 차이는 조심해서 읽어야 합니다.</li>
+    <li>궤적 20dB는 흔들림 폭이 최대 157픽셀인 극단적인 조건입니다.</li>
+    <li>처음 계획에서 다시 학습시킨 모델은 평가하지 않았습니다.</li>
+   </ul>
+  </div>
+  <div id="ai">
+   <h2>AI 도우미와 일한 방식</h2>
+   <ul class="facts">
+    <li><b>사람이 정한 것:</b> 연구 질문, 비교할 조건, ‘같은 PSNR로 세기를 맞춘다’는 공정성 기준, 질문 2의 흔들림 세기(24dB), 극한 조건 표시, v1 제외 같은 판단.</li>
+    <li><b>AI(Claude Code)가 한 것:</b> 코드 작성과 수정, 실험 실행, 그래프와 문서 작성. 모든 코드 변경은 이유와 함께 CHANGES.md에 기록했습니다.</li>
+    <li><b>AI의 실수도 기록했습니다:</b> 배치 크기를 잘못 제안한 일, 그래프 글자가 겹친 일 등을 결과를 직접 확인하다 찾아서 고쳤습니다.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap small">
+  <p>자세한 숫자는 저장소의 <code>RESULTS.md</code>, 코드 변경과 결정 기록은 <code>CHANGES.md</code>에 있습니다. 이 페이지의 막대, 예시 사진, 산점도는 <code>docs/explainer/build.py</code>가 평가 결과 CSV에서 만든 <code>data.js</code>를 읽어 그립니다.</p>
+ </div>
+</footer>
+
+<script src="data.js"></script>
+<script>
+{
+const D = window.DATA;
+const M = {
+ none:{n:'고치지 않음',c:'#8c8c8c'},
+ v2_mobilenet:{n:'AI · MobileNet',c:'#257de0'},
+ v2_inception:{n:'AI · Inception',c:'#f47230'},
+ wiener_known:{n:'Wiener (흔들림 앎)',c:'#00b894'},
+ rl_known:{n:'RL (흔들림 앎)',c:'#f2a600'},
+ median3_v2_mobilenet:{n:'median → MobileNet',c:'#257de0',st:1},
+ median3_v2_inception:{n:'median → Inception',c:'#f47230',st:1}
+};
+const BL = [['linear','선형 흔들림'],['traj','궤적(손떨림) 흔들림']];
+const SH = D.sharp.map50_95, MAX = 0.40;
+const pct = x => (100 * x).toFixed(1) + '%';
+const src = f => (window.IMG && window.IMG[f]) || 'img/' + f;
+const fill = m => M[m].st ? `repeating-linear-gradient(135deg,${M[m].c} 0 6px,color-mix(in srgb,${M[m].c} 55%,#fff) 6px 9px)` : M[m].c;
+
+function seg(el, opts, cur, on) {
+ el.innerHTML = opts.map(([k, t]) => `<button type="button" data-k="${k}" aria-pressed="${k === cur}">${t}</button>`).join('');
+ el.onclick = e => { const b = e.target.closest('button'); if (b) on(b.dataset.k); };
+}
+function bars(el, rows) {
+ el.innerHTML = rows.map(r => {
+  const w = Math.max(0, r.v / MAX * 100);
+  return `<div class="bar"><div class="lab">${M[r.m].n}</div><div class="t" style="--s:${SH / MAX * 100}%">` +
+   `<div class="f" style="width:${w}%;background:${fill(r.m)}"></div></div>` +
+   `<div class="v">${r.v.toFixed(3)}${r.g != null ? ' · 메운 ' + pct(r.g) : ''}</div></div>`;
+ }).join('');
+}
+function crops(el, items) {
+ el.innerHTML = items.map(([f, cap]) => {
+  const t = D.tp[f];
+  return `<figure><img src="${src(f)}" alt="${cap}" loading="lazy" width="256" height="256"><figcaption>${cap}<br><span>맞힌 물체 ${t[0]}/${t[1]}</span></figcaption></figure>`;
+ }).join('');
+}
+
+// viewer 1: blur only
+const s1 = {b:'linear', l:'24'};
+function draw1() {
+ seg(document.getElementById('v1b'), BL, s1.b, k => { s1.b = k; draw1(); });
+ seg(document.getElementById('v1l'), [['28','28dB 약함'],['26','26dB'],['24','24dB'],['22','22dB'],['20','20dB 가장 강함']], s1.l, k => { s1.l = k; draw1(); });
+ const k = D.kernel[s1.b][s1.l], ext = s1.b === 'traj' && s1.l === '20';
+ document.getElementById('v1n').innerHTML = `흔들림 폭 평균 ${k.extent_mean.toFixed(1)}px, 최대 ${k.extent_max}px · 흔들린 사진의 평균 PSNR ${k.blurred_psnr.toFixed(1)}dB` + (ext ? '<span class="badge">극한 조건</span>' : '');
+ const p = `q1_${s1.b}_${s1.l}_`;
+ crops(document.getElementById('v1c'), [['sharp.jpg','선명한 원본'],[p + 'none.jpg','흔들린 사진'],[p + 'v2_mobilenet.jpg','AI · MobileNet'],[p + 'v2_inception.jpg','AI · Inception'],[p + 'wiener_known.jpg','Wiener (흔들림 앎)'],[p + 'rl_known.jpg','RL (흔들림 앎)']]);
+ const c = D.q1[s1.b][s1.l];
+ bars(document.getElementById('v1r'), Object.keys(M).filter(m => c[m]).map(m => ({m, v:c[m].map50_95, g:c[m].gap_closed})));
+}
+
+// viewer 2: blur 24 dB + noise
+const s2 = {b:'linear', n:'sp3'};
+function draw2() {
+ seg(document.getElementById('v2b'), BL, s2.b, k => { s2.b = k; draw2(); });
+ seg(document.getElementById('v2l'), [['0','노이즈 없음'],['sp1','소금·후추 1%'],['sp3','3%'],['sp5','5%'],['g5','가우시안 σ5'],['g10','σ10'],['g15','σ15']], s2.n, k => { s2.n = k; draw2(); });
+ const p = `q2_${s2.b}_${s2.n}_`;
+ crops(document.getElementById('v2c'), [['sharp.jpg','선명한 원본'],[p + 'none.jpg', s2.n === '0' ? '흔들린 사진' : '흔들림 + 노이즈'],[p + 'v2_mobilenet.jpg','AI · MobileNet'],[p + 'median3_v2_mobilenet.jpg','median → MobileNet'],[p + 'v2_inception.jpg','AI · Inception'],[p + 'median3_v2_inception.jpg','median → Inception']]);
+ const c = D.q2[s2.b][s2.n];
+ bars(document.getElementById('v2r'), ['none','v2_mobilenet','median3_v2_mobilenet','v2_inception','median3_v2_inception'].map(m => ({m, v:c[m].map50_95, g:c[m].gap_closed})));
+}
+
+// gap closed at 20 dB
+function drawGap() {
+ const ms = ['v2_mobilenet','v2_inception','wiener_known','rl_known'];
+ document.getElementById('g20').innerHTML = BL.map(([b, t]) => `<h3 style="margin:14px 0 8px">${t} 20dB${b === 'traj' ? '<span class="badge">극한 조건</span>' : ''}</h3><div class="bars">` +
+  ms.map(m => { const g = D.q1[b]['20'][m].gap_closed, w = Math.max(0, g * 100);
+   return `<div class="bar"><div class="lab">${M[m].n}</div><div class="t"><div class="f" style="width:${w}%;background:${fill(m)}"></div></div><div class="v">${pct(g)}</div></div>`; }).join('') + '</div>').join('');
+}
+
+// scatter: PSNR vs mAP50-95
+const sc = document.getElementById('sc');
+function drawSc() {
+ const W = sc.clientWidth, H = sc.clientHeight, L = 46, R = 12, T = 12, B = 40;
+ const x0 = 16, x1 = 38, y1 = 0.42;
+ const X = v => L + (v - x0) / (x1 - x0) * (W - L - R), Y = v => T + (1 - v / y1) * (H - T - B);
+ let s = '';
+ for (let v = 0; v <= 0.4001; v += 0.1) s += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="currentColor" opacity=".12"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end">${v.toFixed(1)}</text>`;
+ for (let v = 18; v <= 38; v += 4) s += `<text x="${X(v)}" y="${H - B + 18}" text-anchor="middle">${v}</text>`;
+ s += `<line x1="${L}" x2="${W - R}" y1="${Y(SH)}" y2="${Y(SH)}" stroke="currentColor" stroke-dasharray="4 4" opacity=".5"/><text x="${W - R}" y="${Y(SH) - 5}" text-anchor="end">선명한 사진 ${SH.toFixed(3)}</text>`;
+ s += `<text x="${(L + W - R) / 2}" y="${H - 4}" text-anchor="middle">PSNR (dB, 높을수록 원본에 가까움)</text><text transform="translate(12 ${(T + H - B) / 2}) rotate(-90)" text-anchor="middle">탐지 점수 mAP50-95</text>`;
+ s += D.scatter.map(p => `<circle cx="${X(p.psnr)}" cy="${Y(p.map)}" r="4.5" fill="${p.q === 1 ? 'var(--teal)' : 'var(--card)'}" stroke="var(--teal)" stroke-width="1.6"><title>${p.cond} · ${M[p.tag].n} · PSNR ${p.psnr.toFixed(2)} · mAP ${p.map.toFixed(3)}</title></circle>`).join('');
+ sc.innerHTML = s;
+}
+const ro = new ResizeObserver(drawSc);
+ro.observe(sc);
+document.getElementById('rho').textContent = D.corr.psnr.spearman_rho.toFixed(3);
+// full tables
+const MT = [['map50_95','탐지 점수 (mAP50-95)', v => v.toFixed(3)], ['gap_closed','메운 비율', pct], ['psnr','화질 (PSNR, dB)', v => v.toFixed(2)]];
+const st = {k:'map50_95'};
+function table(el, heads, rows) {
+ const [k, , f] = MT.find(x => x[0] === st.k);
+ el.innerHTML = `<thead><tr><th>조건</th>${heads.map(h => `<th>${h[1]}</th>`).join('')}</tr></thead><tbody>` + rows.map(([lab, c]) => {
+  const vals = heads.map(h => c[h[0]] ? c[h[0]][k] : null);
+  const best = Math.max(...vals.filter((v, i) => v != null && heads[i][0] !== 'none'));
+  return `<tr><td>${lab}</td>${vals.map((v, i) => `<td class="${v === best && heads[i][0] !== 'none' ? 'b' : ''}">${v == null ? '–' : f(v)}</td>`).join('')}</tr>`;
+ }).join('') + '</tbody>';
+}
+function drawT() {
+ seg(document.getElementById('tm'), MT.map(x => [x[0], x[1]]), st.k, k => { st.k = k; drawT(); });
+ const bn = {linear:'선형', traj:'궤적'};
+ table(document.getElementById('t1'), [['none','고치지 않음'],['v2_mobilenet','MobileNet'],['v2_inception','Inception'],['wiener_known','Wiener'],['rl_known','RL']],
+  BL.flatMap(([b]) => ['28','26','24','22','20'].map(l => [`${bn[b]} ${l}dB` + (b === 'traj' && l === '20' ? '<span class="badge">극한</span>' : ''), D.q1[b][l]])));
+ const nn = {'0':'노이즈 없음', sp1:'소금·후추 1%', sp3:'소금·후추 3%', sp5:'소금·후추 5%', g5:'가우시안 σ5', g10:'가우시안 σ10', g15:'가우시안 σ15'};
+ table(document.getElementById('t2'), [['none','처리 안 함'],['v2_mobilenet','MobileNet'],['median3_v2_mobilenet','median → MobileNet'],['v2_inception','Inception'],['median3_v2_inception','median → Inception']],
+  BL.flatMap(([b]) => Object.keys(nn).map(n => [`${bn[b]} · ${nn[n]}`, D.q2[b][n]])));
+}
+draw1(); draw2(); drawGap(); drawT();
+}
+</script>
+</body>
+</html>

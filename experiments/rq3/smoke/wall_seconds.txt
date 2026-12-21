@@ -1,0 +1,5 @@
+none 16.1
+v2_mobilenet 21.3
+v2_inception 24.0
+v2_mobilenet_evalmode 19.4
+v2_inception_evalmode 22.7

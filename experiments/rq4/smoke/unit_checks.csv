@@ -1,0 +1,30 @@
+check,name,backbone,ok,detail
+1,"np.rot90(np.rot90(x, 1), -1) == x (float32, odd / non-square shapes)",,True,
+0,determinism: G(x0) twice -> identical float output,mob,True,max |diff| = 0
+1,g_rot with identity G returns the input exactly (R then R^-1),mob,True,
+11,"pipeline standard == Predictor path (uint8, all test images/conditions)",mob,True,
+12,pipeline rot90 == RQ3 --rot_restore 90 path (uint8),mob,True,
+2,"output shape == input shape (H, W, 3), uint8, forward count per pipeline",mob,True,54 outputs
+10,"YOLO input upright: PSNR(out, sharp) > PSNR(rot180(out), sharp) + 3 dB",mob,True,min margin 9.49 dB
+3,TTA: 2nd branch input = R(x0) (not the 1st output); x0 unchanged; = separate average,mob,True,output == separately computed: True
+4,"Sequential: 1st input = x0, 2nd input = R(1st output) exactly",mob,True,
+5,"Reverse: 1st input = R(x0), 2nd input = R^-1(1st output) exactly",mob,True,
+6,Double: 2nd input = 1st output (unrotated); Double output != Sequential output,mob,True,pixels differing D vs E: 54.1%
+7,"1st output passed on as float32, not quantised (share of values off the uint8 grid)",mob,True,98.5% off-grid
+8,"2nd input within [-1, 1]",mob,True,"[-1.0000, 1.0000]"
+9,single normalisation: x0 = img/127.5 - 1; 2nd input is the raw output (wide range kept),mob,True,max |x0 - ref| 6e-08; 2nd input span 2.000
+15,no contamination: parameters identical; G(x0) identical after all other pipelines,mob,True,"buffers (BN/IN running stats, unused in train mode) changed: True"
+0,determinism: G(x0) twice -> identical float output,inc,True,max |diff| = 0
+1,g_rot with identity G returns the input exactly (R then R^-1),inc,True,
+11,"pipeline standard == Predictor path (uint8, all test images/conditions)",inc,True,
+12,pipeline rot90 == RQ3 --rot_restore 90 path (uint8),inc,True,
+2,"output shape == input shape (H, W, 3), uint8, forward count per pipeline",inc,True,54 outputs
+10,"YOLO input upright: PSNR(out, sharp) > PSNR(rot180(out), sharp) + 3 dB",inc,True,min margin 9.72 dB
+3,TTA: 2nd branch input = R(x0) (not the 1st output); x0 unchanged; = separate average,inc,True,output == separately computed: True
+4,"Sequential: 1st input = x0, 2nd input = R(1st output) exactly",inc,True,
+5,"Reverse: 1st input = R(x0), 2nd input = R^-1(1st output) exactly",inc,True,
+6,Double: 2nd input = 1st output (unrotated); Double output != Sequential output,inc,True,pixels differing D vs E: 32.8%
+7,"1st output passed on as float32, not quantised (share of values off the uint8 grid)",inc,True,99.2% off-grid
+8,"2nd input within [-1, 1]",inc,True,"[-1.0000, 1.0000]"
+9,single normalisation: x0 = img/127.5 - 1; 2nd input is the raw output (wide range kept),inc,True,max |x0 - ref| 6e-08; 2nd input span 2.000
+15,no contamination: parameters identical; G(x0) identical after all other pipelines,inc,True,"buffers (BN/IN running stats, unused in train mode) changed: True"

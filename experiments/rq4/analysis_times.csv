@@ -1,0 +1,8 @@
+step,seconds,exit_code
+scripts/rq4_latency.py,236.3,0
+scripts/rq4_object_level.py,2.5,0
+scripts/rq4_analysis.py,3.0,0
+scripts/rq4_figures.py,12.5,0
+scripts/rq4_examples.py,82.5,0
+scripts/make_rq4_results_md.py,10.5,0
+scripts/rq4_numcheck.py,8.4,0

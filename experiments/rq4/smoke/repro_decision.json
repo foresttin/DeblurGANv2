@@ -1,0 +1,6 @@
+{
+ "all_identical": true,
+ "n_compared": 21,
+ "decision": "reuse RQ3 0 / A (12 directional conditions) and B (21 px) and RQ1 none__sharp",
+ "rule": "RQ4_EXPERIMENT_PLAN.md section 4: reuse only if per-image PSNR and detections are identical"
+}

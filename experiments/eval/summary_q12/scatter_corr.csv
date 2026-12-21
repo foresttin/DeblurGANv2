@@ -1,0 +1,4 @@
+metric,n_points,pearson_r,spearman_rho
+psnr,114,0.8731,0.9693
+ssim,114,0.8544,0.9069
+lpips,114,-0.9324,-0.9521

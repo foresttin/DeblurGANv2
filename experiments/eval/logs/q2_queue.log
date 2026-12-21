@@ -1,0 +1,10 @@
+start none 22:41:17
+done  none 22:55:57
+start v2_mobilenet 22:55:57
+done  v2_mobilenet 23:14:02
+start median3_v2_mobilenet 23:14:02
+done  median3_v2_mobilenet 23:35:28
+start v2_inception 23:35:28
+done  v2_inception 23:58:08
+start median3_v2_inception 23:58:08
+done  median3_v2_inception 00:24:39

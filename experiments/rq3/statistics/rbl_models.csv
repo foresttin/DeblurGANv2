@@ -1,0 +1,67 @@
+population,method,model,features,cv,auc_mean,auc_sd,logloss_mean,logloss_sd,oof_auc,oof_logloss,n_rows,n_objects,n_images,n_failures
+sharp_detected,none,M0_intercept,,GroupKFold(5) by image_id,0.5,0,0.617338,0.0174399,0.5,0.617338,44880,3740,960,31092
+sharp_detected,none,A_abs_length,log2_L,GroupKFold(5) by image_id,0.711679,0.00652734,0.549523,0.0171443,0.702832,0.549523,44880,3740,960,31092
+sharp_detected,none,A2_abs_length_plus_area,log2_L + log2_area,GroupKFold(5) by image_id,0.829882,0.00668741,0.46217,0.0148366,0.829307,0.46217,44880,3740,960,31092
+sharp_detected,none,S_area_only,log2_area,GroupKFold(5) by image_id,0.736455,0.0109062,0.543384,0.0164656,0.736024,0.543384,44880,3740,960,31092
+sharp_detected,none,B_iso_rel_length_no_direction,log2_rbl_iso,GroupKFold(5) by image_id,0.816633,0.00950372,0.475013,0.0164482,0.815935,0.475013,44880,3740,960,31092
+sharp_detected,none,B_rbl,log2_rbl,GroupKFold(5) by image_id,0.804664,0.00806436,0.48569,0.0172671,0.804092,0.48569,44880,3740,960,31092
+sharp_detected,none,B2_rbl_plus_area,log2_rbl + log2_area,GroupKFold(5) by image_id,0.808093,0.00675845,0.482156,0.0172926,0.807498,0.482156,44880,3740,960,31092
+sharp_detected,none,B3_rbl_plus_iso,log2_rbl + log2_rbl_iso,GroupKFold(5) by image_id,0.816578,0.00952214,0.475072,0.0164263,0.81588,0.475072,44880,3740,960,31092
+sharp_detected,none,C_noint_full_without_direction_x_AR,log2_L + log2_area + log2ar + C(angle) + C(cat),GroupKFold(5) by image_id,0.88147,0.00427995,0.394625,0.0138849,0.881138,0.394625,44880,3740,960,31092
+sharp_detected,none,C_full,log2_L + log2_area + log2ar + C(angle) + C(cat) + log2AR x C(angle),GroupKFold(5) by image_id,0.881895,0.00419489,0.394048,0.0139282,0.881546,0.394048,44880,3740,960,31092
+sharp_detected,none,C_full_plus_rbl,log2_L + log2_area + log2ar + log2_rbl + C(angle) + C(cat) + log2AR x C(angle),GroupKFold(5) by image_id,0.881949,0.00432114,0.393942,0.0142403,0.881608,0.393942,44880,3740,960,31092
+sharp_detected,v2_mobilenet,M0_intercept,,GroupKFold(5) by image_id,0.5,0,0.679287,0.00568762,0.5,0.679287,44880,3740,960,18678
+sharp_detected,v2_mobilenet,A_abs_length,log2_L,GroupKFold(5) by image_id,0.705764,0.00643265,0.608341,0.00736532,0.69956,0.608341,44880,3740,960,18678
+sharp_detected,v2_mobilenet,A2_abs_length_plus_area,log2_L + log2_area,GroupKFold(5) by image_id,0.813154,0.00569393,0.51793,0.00774158,0.812864,0.51793,44880,3740,960,18678
+sharp_detected,v2_mobilenet,S_area_only,log2_area,GroupKFold(5) by image_id,0.724783,0.00453532,0.602644,0.00592389,0.724359,0.602644,44880,3740,960,18678
+sharp_detected,v2_mobilenet,B_iso_rel_length_no_direction,log2_rbl_iso,GroupKFold(5) by image_id,0.795641,0.00629432,0.53695,0.00756367,0.795118,0.53695,44880,3740,960,18678
+sharp_detected,v2_mobilenet,B_rbl,log2_rbl,GroupKFold(5) by image_id,0.785029,0.00632256,0.547222,0.00770204,0.784634,0.547222,44880,3740,960,18678
+sharp_detected,v2_mobilenet,B2_rbl_plus_area,log2_rbl + log2_area,GroupKFold(5) by image_id,0.788542,0.00735383,0.543339,0.00826388,0.788218,0.543339,44880,3740,960,18678
+sharp_detected,v2_mobilenet,B3_rbl_plus_iso,log2_rbl + log2_rbl_iso,GroupKFold(5) by image_id,0.7956,0.00630467,0.536981,0.00760816,0.79508,0.536981,44880,3740,960,18678
+sharp_detected,v2_mobilenet,C_noint_full_without_direction_x_AR,log2_L + log2_area + log2ar + C(angle) + C(cat),GroupKFold(5) by image_id,0.841243,0.00782535,0.484884,0.0112808,0.841079,0.484884,44880,3740,960,18678
+sharp_detected,v2_mobilenet,C_full,log2_L + log2_area + log2ar + C(angle) + C(cat) + log2AR x C(angle),GroupKFold(5) by image_id,0.843273,0.00732048,0.482175,0.0106957,0.843093,0.482175,44880,3740,960,18678
+sharp_detected,v2_mobilenet,C_full_plus_rbl,log2_L + log2_area + log2ar + log2_rbl + C(angle) + C(cat) + log2AR x C(angle),GroupKFold(5) by image_id,0.843269,0.00727473,0.482108,0.0106405,0.843089,0.482108,44880,3740,960,18678
+sharp_detected,v2_inception,M0_intercept,,GroupKFold(5) by image_id,0.5,0,0.607716,0.0156258,0.5,0.607716,44880,3740,960,13281
+sharp_detected,v2_inception,A_abs_length,log2_L,GroupKFold(5) by image_id,0.638233,0.00662191,0.5806,0.0127168,0.630869,0.5806,44880,3740,960,13281
+sharp_detected,v2_inception,A2_abs_length_plus_area,log2_L + log2_area,GroupKFold(5) by image_id,0.776336,0.011626,0.502322,0.00907866,0.775862,0.502322,44880,3740,960,13281
+sharp_detected,v2_inception,S_area_only,log2_area,GroupKFold(5) by image_id,0.737372,0.0096384,0.534132,0.0110938,0.736698,0.534132,44880,3740,960,13281
+sharp_detected,v2_inception,B_iso_rel_length_no_direction,log2_rbl_iso,GroupKFold(5) by image_id,0.774763,0.0114821,0.503803,0.0096862,0.774333,0.503803,44880,3740,960,13281
+sharp_detected,v2_inception,B_rbl,log2_rbl,GroupKFold(5) by image_id,0.764988,0.0104858,0.511237,0.010078,0.76459,0.511237,44880,3740,960,13281
+sharp_detected,v2_inception,B2_rbl_plus_area,log2_rbl + log2_area,GroupKFold(5) by image_id,0.765276,0.0104519,0.511152,0.0101336,0.764849,0.511152,44880,3740,960,13281
+sharp_detected,v2_inception,B3_rbl_plus_iso,log2_rbl + log2_rbl_iso,GroupKFold(5) by image_id,0.774756,0.0114405,0.503812,0.00970159,0.774316,0.503812,44880,3740,960,13281
+sharp_detected,v2_inception,C_noint_full_without_direction_x_AR,log2_L + log2_area + log2ar + C(angle) + C(cat),GroupKFold(5) by image_id,0.800406,0.0135119,0.483822,0.0142454,0.800452,0.483822,44880,3740,960,13281
+sharp_detected,v2_inception,C_full,log2_L + log2_area + log2ar + C(angle) + C(cat) + log2AR x C(angle),GroupKFold(5) by image_id,0.801649,0.0130428,0.482654,0.0139563,0.801658,0.482654,44880,3740,960,13281
+sharp_detected,v2_inception,C_full_plus_rbl,log2_L + log2_area + log2ar + log2_rbl + C(angle) + C(cat) + log2AR x C(angle),GroupKFold(5) by image_id,0.801572,0.0129666,0.482698,0.0139276,0.801569,0.482698,44880,3740,960,13281
+all_gt,none,M0_intercept,,GroupKFold(5) by image_id,0.5,0,0.434035,0.0154179,0.5,0.434037,90888,7574,1000,76660
+all_gt,none,A_abs_length,log2_L,GroupKFold(5) by image_id,0.67492,0.0101333,0.405607,0.0110978,0.669259,0.405608,90888,7574,1000,76660
+all_gt,none,A2_abs_length_plus_area,log2_L + log2_area,GroupKFold(5) by image_id,0.880491,0.00836193,0.299212,0.00975734,0.879963,0.299213,90888,7574,1000,76660
+all_gt,none,S_area_only,log2_area,GroupKFold(5) by image_id,0.836214,0.00730686,0.336351,0.0130631,0.835353,0.336353,90888,7574,1000,76660
+all_gt,none,B_iso_rel_length_no_direction,log2_rbl_iso,GroupKFold(5) by image_id,0.87652,0.00568935,0.301988,0.00840832,0.876018,0.301989,90888,7574,1000,76660
+all_gt,none,B_rbl,log2_rbl,GroupKFold(5) by image_id,0.866884,0.00642007,0.30981,0.00811789,0.866446,0.309811,90888,7574,1000,76660
+all_gt,none,B2_rbl_plus_area,log2_rbl + log2_area,GroupKFold(5) by image_id,0.867212,0.00627866,0.30966,0.00844186,0.866752,0.309662,90888,7574,1000,76660
+all_gt,none,B3_rbl_plus_iso,log2_rbl + log2_rbl_iso,GroupKFold(5) by image_id,0.876522,0.00569917,0.302008,0.00838163,0.87601,0.302009,90888,7574,1000,76660
+all_gt,none,C_noint_full_without_direction_x_AR,log2_L + log2_area + log2ar + C(angle) + C(cat),GroupKFold(5) by image_id,0.920843,0.00265097,0.247286,0.00895729,0.920541,0.247287,90888,7574,1000,76660
+all_gt,none,C_full,log2_L + log2_area + log2ar + C(angle) + C(cat) + log2AR x C(angle),GroupKFold(5) by image_id,0.921028,0.00270531,0.247082,0.00886466,0.920722,0.247084,90888,7574,1000,76660
+all_gt,none,C_full_plus_rbl,log2_L + log2_area + log2ar + log2_rbl + C(angle) + C(cat) + log2AR x C(angle),GroupKFold(5) by image_id,0.920723,0.00292915,0.247584,0.00943634,0.920395,0.247585,90888,7574,1000,76660
+all_gt,v2_mobilenet,M0_intercept,,GroupKFold(5) by image_id,0.5,0,0.611121,0.0147279,0.5,0.611121,90888,7574,1000,63629
+all_gt,v2_mobilenet,A_abs_length,log2_L,GroupKFold(5) by image_id,0.624332,0.00566612,0.589931,0.0122979,0.617615,0.589932,90888,7574,1000,63629
+all_gt,v2_mobilenet,A2_abs_length_plus_area,log2_L + log2_area,GroupKFold(5) by image_id,0.849312,0.00648997,0.438596,0.00842804,0.848417,0.438597,90888,7574,1000,63629
+all_gt,v2_mobilenet,S_area_only,log2_area,GroupKFold(5) by image_id,0.822535,0.00592595,0.468274,0.0108299,0.821517,0.468275,90888,7574,1000,63629
+all_gt,v2_mobilenet,B_iso_rel_length_no_direction,log2_rbl_iso,GroupKFold(5) by image_id,0.844493,0.0045578,0.443174,0.00811378,0.843567,0.443175,90888,7574,1000,63629
+all_gt,v2_mobilenet,B_rbl,log2_rbl,GroupKFold(5) by image_id,0.834903,0.0041336,0.452936,0.00796598,0.834062,0.452936,90888,7574,1000,63629
+all_gt,v2_mobilenet,B2_rbl_plus_area,log2_rbl + log2_area,GroupKFold(5) by image_id,0.839119,0.00464099,0.448815,0.00844177,0.838221,0.448816,90888,7574,1000,63629
+all_gt,v2_mobilenet,B3_rbl_plus_iso,log2_rbl + log2_rbl_iso,GroupKFold(5) by image_id,0.84452,0.00453615,0.443126,0.00807607,0.843597,0.443127,90888,7574,1000,63629
+all_gt,v2_mobilenet,C_noint_full_without_direction_x_AR,log2_L + log2_area + log2ar + C(angle) + C(cat),GroupKFold(5) by image_id,0.883235,0.00360218,0.391134,0.00727545,0.882567,0.391135,90888,7574,1000,63629
+all_gt,v2_mobilenet,C_full,log2_L + log2_area + log2ar + C(angle) + C(cat) + log2AR x C(angle),GroupKFold(5) by image_id,0.883906,0.00368373,0.390164,0.00708822,0.883239,0.390165,90888,7574,1000,63629
+all_gt,v2_mobilenet,C_full_plus_rbl,log2_L + log2_area + log2ar + log2_rbl + C(angle) + C(cat) + log2AR x C(angle),GroupKFold(5) by image_id,0.88385,0.00385266,0.390234,0.00718691,0.883195,0.390235,90888,7574,1000,63629
+all_gt,v2_inception,M0_intercept,,GroupKFold(5) by image_id,0.5,0,0.656266,0.0116097,0.5,0.656266,90888,7574,1000,57780
+all_gt,v2_inception,A_abs_length,log2_L,GroupKFold(5) by image_id,0.564709,0.00277082,0.649965,0.0111755,0.557284,0.649966,90888,7574,1000,57780
+all_gt,v2_inception,A2_abs_length_plus_area,log2_L + log2_area,GroupKFold(5) by image_id,0.831103,0.00979341,0.488947,0.00861723,0.829945,0.488948,90888,7574,1000,57780
+all_gt,v2_inception,S_area_only,log2_area,GroupKFold(5) by image_id,0.823288,0.00974702,0.497885,0.00851954,0.822137,0.497886,90888,7574,1000,57780
+all_gt,v2_inception,B_iso_rel_length_no_direction,log2_rbl_iso,GroupKFold(5) by image_id,0.820878,0.0086805,0.499259,0.00842009,0.819756,0.499259,90888,7574,1000,57780
+all_gt,v2_inception,B_rbl,log2_rbl,GroupKFold(5) by image_id,0.81216,0.00866575,0.508114,0.00867795,0.811092,0.508114,90888,7574,1000,57780
+all_gt,v2_inception,B2_rbl_plus_area,log2_rbl + log2_area,GroupKFold(5) by image_id,0.827882,0.00947681,0.492003,0.00857776,0.826718,0.492004,90888,7574,1000,57780
+all_gt,v2_inception,B3_rbl_plus_iso,log2_rbl + log2_rbl_iso,GroupKFold(5) by image_id,0.820923,0.00868964,0.499202,0.00845493,0.819807,0.499201,90888,7574,1000,57780
+all_gt,v2_inception,C_noint_full_without_direction_x_AR,log2_L + log2_area + log2ar + C(angle) + C(cat),GroupKFold(5) by image_id,0.868093,0.00328935,0.438118,0.00219891,0.867433,0.438118,90888,7574,1000,57780
+all_gt,v2_inception,C_full,log2_L + log2_area + log2ar + C(angle) + C(cat) + log2AR x C(angle),GroupKFold(5) by image_id,0.868412,0.00331991,0.437643,0.00208092,0.867748,0.437643,90888,7574,1000,57780
+all_gt,v2_inception,C_full_plus_rbl,log2_L + log2_area + log2ar + log2_rbl + C(angle) + C(cat) + log2AR x C(angle),GroupKFold(5) by image_id,0.868417,0.0034021,0.437688,0.00216909,0.86777,0.437688,90888,7574,1000,57780

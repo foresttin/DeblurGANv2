@@ -1,0 +1,8 @@
+case,rule,n_candidates,n_images
+1,Standard 실패 → TTA 성공 (21 px),1093,482
+2,Standard 실패 → Sequential 성공 (21 px),488,324
+3,"TTA 실패, Sequential 성공 (21 px)",1105,481
+4,"TTA 성공, Sequential 실패 (21 px)",1138,485
+5,"Standard 성공 → 반복 복원(D, E) 모두 놓침 (21 px)",249,185
+6,복합 블러(PSNR 맞춤): Standard 실패 → Sequential 성공,1295,498
+7,"선명 원본·11 px: Standard 성공 → 반복 복원(D, E) 모두 놓침",231,160

@@ -1,0 +1,1334 @@
+eval: 7574 objects, 1000 images, 273 runs
+holdout: 5906 objects, 791 images, 37 runs
+consistency: 310/310 ok
+{'backbone': 'mob', 'method': 'A', 'n_images': 100, 'n_forward': 1, 'gen_ms_mean': np.float64(9.0), 'gen_ms_median': np.float64(8.26), 'gen_ms_p95': np.float64(14.98), 'pipeline_ms_mean': np.float64(19.8), 'pipeline_ms_median': np.float64(20.3), 'pipeline_ms_p95': np.float64(25.38), 'e2e_ms_mean': np.float64(26.67), 'e2e_ms_median': np.float64(25.95), 'e2e_ms_p95': np.float64(33.98), 'fps_pipeline': np.float64(50.52), 'fps_e2e': np.float64(37.49), 'peak_gen_mib': 156.27, 'peak_e2e_mib': 200.29, 'allocated_before_loop_mib': 12.85}
+{'backbone': 'mob', 'method': 'B', 'n_images': 100, 'n_forward': 1, 'gen_ms_mean': np.float64(9.72), 'gen_ms_median': np.float64(8.27), 'gen_ms_p95': np.float64(15.18), 'pipeline_ms_mean': np.float64(25.3), 'pipeline_ms_median': np.float64(24.85), 'pipeline_ms_p95': np.float64(35.1), 'e2e_ms_mean': np.float64(31.12), 'e2e_ms_median': np.float64(30.89), 'e2e_ms_p95': np.float64(38.11), 'fps_pipeline': np.float64(39.52), 'fps_e2e': np.float64(32.13), 'peak_gen_mib': 156.71, 'peak_e2e_mib': 200.29, 'allocated_before_loop_mib': 12.85}
+{'backbone': 'mob', 'method': 'C', 'n_images': 100, 'n_forward': 2, 'gen_ms_mean': np.float64(17.51), 'gen_ms_median': np.float64(16.35), 'gen_ms_p95': np.float64(29.31), 'pipeline_ms_mean': np.float64(37.75), 'pipeline_ms_median': np.float64(37.99), 'pipeline_ms_p95': np.float64(45.69), 'e2e_ms_mean': np.float64(47.11), 'e2e_ms_median': np.float64(46.63), 'e2e_ms_p95': np.float64(59.12), 'fps_pipeline': np.float64(26.49), 'fps_e2e': np.float64(21.23), 'peak_gen_mib': 156.27, 'peak_e2e_mib': 200.29, 'allocated_before_loop_mib': 12.85}
+{'backbone': 'mob', 'method': 'D', 'n_images': 100, 'n_forward': 2, 'gen_ms_mean': np.float64(16.62), 'gen_ms_median': np.float64(15.84), 'gen_ms_p95': np.float64(22.63), 'pipeline_ms_mean': np.float64(31.03), 'pipeline_ms_median': np.float64(31.08), 'pipeline_ms_p95': np.float64(40.88), 'e2e_ms_mean': np.float64(40.06), 'e2e_ms_median': np.float64(40.29), 'e2e_ms_p95': np.float64(47.09), 'fps_pipeline': np.float64(32.23), 'fps_e2e': np.float64(24.96), 'peak_gen_mib': 156.27, 'peak_e2e_mib': 200.29, 'allocated_before_loop_mib': 12.85}
+{'backbone': 'mob', 'method': 'E', 'n_images': 100, 'n_forward': 2, 'gen_ms_mean': np.float64(17.44), 'gen_ms_median': np.float64(16.21), 'gen_ms_p95': np.float64(29.68), 'pipeline_ms_mean': np.float64(34.91), 'pipeline_ms_median': np.float64(35.12), 'pipeline_ms_p95': np.float64(44.06), 'e2e_ms_mean': np.float64(43.91), 'e2e_ms_median': np.float64(43.42), 'e2e_ms_p95': np.float64(54.26), 'fps_pipeline': np.float64(28.64), 'fps_e2e': np.float64(22.77), 'peak_gen_mib': 156.27, 'peak_e2e_mib': 200.29, 'allocated_before_loop_mib': 12.85}
+{'backbone': 'mob', 'method': 'F', 'n_images': 100, 'n_forward': 2, 'gen_ms_mean': np.float64(16.66), 'gen_ms_median': np.float64(15.46), 'gen_ms_p95': np.float64(28.88), 'pipeline_ms_mean': np.float64(35.2), 'pipeline_ms_median': np.float64(34.67), 'pipeline_ms_p95': np.float64(42.04), 'e2e_ms_mean': np.float64(42.53), 'e2e_ms_median': np.float64(42.62), 'e2e_ms_p95': np.float64(53.8), 'fps_pipeline': np.float64(28.41), 'fps_e2e': np.float64(23.51), 'peak_gen_mib': 156.71, 'peak_e2e_mib': 200.29, 'allocated_before_loop_mib': 12.85}
+{'backbone': 'inc', 'method': 'A', 'n_images': 100, 'n_forward': 1, 'gen_ms_mean': np.float64(31.39), 'gen_ms_median': np.float64(30.5), 'gen_ms_p95': np.float64(39.5), 'pipeline_ms_mean': np.float64(38.95), 'pipeline_ms_median': np.float64(38.32), 'pipeline_ms_p95': np.float64(48.34), 'e2e_ms_mean': np.float64(47.61), 'e2e_ms_median': np.float64(46.95), 'e2e_ms_p95': np.float64(54.02), 'fps_pipeline': np.float64(25.67), 'fps_e2e': np.float64(21.01), 'peak_gen_mib': 544.64, 'peak_e2e_mib': 588.49, 'allocated_before_loop_mib': 236.01}
+{'backbone': 'inc', 'method': 'B', 'n_images': 100, 'n_forward': 1, 'gen_ms_mean': np.float64(30.76), 'gen_ms_median': np.float64(30.0), 'gen_ms_p95': np.float64(37.72), 'pipeline_ms_mean': np.float64(41.94), 'pipeline_ms_median': np.float64(41.06), 'pipeline_ms_p95': np.float64(49.41), 'e2e_ms_mean': np.float64(51.12), 'e2e_ms_median': np.float64(50.29), 'e2e_ms_p95': np.float64(60.35), 'fps_pipeline': np.float64(23.84), 'fps_e2e': np.float64(19.56), 'peak_gen_mib': 544.64, 'peak_e2e_mib': 589.15, 'allocated_before_loop_mib': 236.01}
+{'backbone': 'inc', 'method': 'C', 'n_images': 100, 'n_forward': 2, 'gen_ms_mean': np.float64(59.69), 'gen_ms_median': np.float64(58.44), 'gen_ms_p95': np.float64(72.8), 'pipeline_ms_mean': np.float64(73.75), 'pipeline_ms_median': np.float64(72.96), 'pipeline_ms_p95': np.float64(84.9), 'e2e_ms_mean': np.float64(83.74), 'e2e_ms_median': np.float64(82.53), 'e2e_ms_p95': np.float64(96.28), 'fps_pipeline': np.float64(13.56), 'fps_e2e': np.float64(11.94), 'peak_gen_mib': 544.64, 'peak_e2e_mib': 588.49, 'allocated_before_loop_mib': 236.01}
+{'backbone': 'inc', 'method': 'D', 'n_images': 100, 'n_forward': 2, 'gen_ms_mean': np.float64(58.69), 'gen_ms_median': np.float64(57.82), 'gen_ms_p95': np.float64(65.47), 'pipeline_ms_mean': np.float64(68.59), 'pipeline_ms_median': np.float64(67.81), 'pipeline_ms_p95': np.float64(76.71), 'e2e_ms_mean': np.float64(78.33), 'e2e_ms_median': np.float64(77.22), 'e2e_ms_p95': np.float64(88.55), 'fps_pipeline': np.float64(14.58), 'fps_e2e': np.float64(12.77), 'peak_gen_mib': 544.64, 'peak_e2e_mib': 588.49, 'allocated_before_loop_mib': 236.01}
+{'backbone': 'inc', 'method': 'E', 'n_images': 100, 'n_forward': 2, 'gen_ms_mean': np.float64(61.11), 'gen_ms_median': np.float64(59.98), 'gen_ms_p95': np.float64(73.34), 'pipeline_ms_mean': np.float64(73.51), 'pipeline_ms_median': np.float64(72.54), 'pipeline_ms_p95': np.float64(82.87), 'e2e_ms_mean': np.float64(82.58), 'e2e_ms_median': np.float64(81.68), 'e2e_ms_p95': np.float64(92.68), 'fps_pipeline': np.float64(13.6), 'fps_e2e': np.float64(12.11), 'peak_gen_mib': 544.64, 'peak_e2e_mib': 588.49, 'allocated_before_loop_mib': 236.01}
+{'backbone': 'inc', 'method': 'F', 'n_images': 100, 'n_forward': 2, 'gen_ms_mean': np.float64(59.64), 'gen_ms_median': np.float64(58.53), 'gen_ms_p95': np.float64(71.95), 'pipeline_ms_mean': np.float64(73.27), 'pipeline_ms_median': np.float64(71.79), 'pipeline_ms_p95': np.float64(87.17), 'e2e_ms_mean': np.float64(81.43), 'e2e_ms_median': np.float64(80.74), 'e2e_ms_p95': np.float64(90.79), 'fps_pipeline': np.float64(13.65), 'fps_e2e': np.float64(12.28), 'peak_gen_mib': 544.64, 'peak_e2e_mib': 589.15, 'allocated_before_loop_mib': 236.01}
+hypothesis kind  n_cells  n_cells_planned  n_match  n_opposite  n_hold verdict
+        H1 주 가설        4                4        3           0       1   부분 지지
+        H2 주 가설        4                4        2           0       2   부분 지지
+        H3 주 가설        4                4        0           0       4   판단 보류
+        H4  탐색적        2                2        2           0       0      지지
+        H5 주 가설        2                2        2           0       0      지지
+        H6  탐색적       12               12        1           0      11   부분 지지
+        H7  탐색적       90               90        8          40      82      지지
+                  family test backbone       est        lo        hi   p_holm verdict
+eval1000 주 검정 (Holm 10개)   P1      mob  0.074993  0.065986  0.084465 0.009995      일치
+eval1000 주 검정 (Holm 10개)   P2      mob  0.003499  0.001447  0.005548 0.009995      일치
+eval1000 주 검정 (Holm 10개)   P3      mob -0.000165 -0.001774  0.001440 1.000000   판단 보류
+eval1000 주 검정 (Holm 10개)   P4      mob -0.031291 -0.037665 -0.025475 0.009995    C 우위
+eval1000 주 검정 (Holm 10개)   P5      mob  0.008681  0.005494  0.011816 0.009995      일치
+eval1000 주 검정 (Holm 10개)   P1      inc  0.032480  0.025154  0.038390 0.009995      일치
+eval1000 주 검정 (Holm 10개)   P2      inc  0.002046  0.000822  0.003262 0.015992      일치
+eval1000 주 검정 (Holm 10개)   P3      inc  0.000165 -0.001102  0.001424 1.000000   판단 보류
+eval1000 주 검정 (Holm 10개)   P4      inc -0.006073 -0.010632 -0.000781 0.080960  차이 불분명
+eval1000 주 검정 (Holm 10개)   P5      inc  0.014886  0.011938  0.017908 0.009995      일치
+ holdout 반복 검정 (Holm 8개)   P1      mob  0.080257  0.066371  0.089407 0.007996      일치
+ holdout 반복 검정 (Holm 8개)   P2      mob  0.003005  0.000472  0.005501 0.107946   판단 보류
+ holdout 반복 검정 (Holm 8개)   P3      mob -0.001270 -0.003086  0.000565 0.735632   판단 보류
+ holdout 반복 검정 (Holm 8개)   P4      mob -0.036912 -0.043741 -0.027753 0.007996    C 우위
+ holdout 반복 검정 (Holm 8개)   P1      inc  0.014392 -0.006228  0.033838 0.735632   판단 보류
+ holdout 반복 검정 (Holm 8개)   P2      inc  0.001270 -0.000176  0.002668 0.439780   판단 보류
+ holdout 반복 검정 (Holm 8개)   P3      inc -0.000254 -0.001786  0.001280 1.000000   판단 보류
+ holdout 반복 검정 (Holm 8개)   P4      inc  0.002032 -0.008544  0.012884 1.000000  차이 불분명
+saved fig1_pipelines
+saved fig2_direction_recall_L21
+saved fig3_abs_gap_L21
+saved fig4_mean_vs_gap_L21
+saved fig5_mean_vs_worst_L21
+saved fig6_length_sensitivity
+saved fig7_ar_heatmap_L21
+saved fig8_single_vs_compound
+saved fig9_quality_vs_detection
+saved fig10_accuracy_vs_cost
+saved fig11_object_transitions
+saved figS1_holdout_direction_recall
+saved figS2_sharp_original
+saved figS3_compound_recall
+failed: none
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:164: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:165: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(F.pad(lateral2, pad, "reflect") + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:166: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_inception.py:68: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:69: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:70: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:71: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:74: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_inception.py:76: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:143: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = self.td1(lateral3 + nn.functional.upsample(map4, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:144: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = self.td2(lateral2 + nn.functional.upsample(map3, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:145: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = self.td3(lateral1 + nn.functional.upsample(map2, scale_factor=2, mode="nearest"))
+/root/DeblurGANv2/models/fpn_mobilenet.py:56: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map4 = nn.functional.upsample(self.head4(map4), scale_factor=8, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:57: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map3 = nn.functional.upsample(self.head3(map3), scale_factor=4, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:58: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map2 = nn.functional.upsample(self.head2(map2), scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:59: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  map1 = nn.functional.upsample(self.head1(map1), scale_factor=1, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:62: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+/root/DeblurGANv2/models/fpn_mobilenet.py:64: UserWarning: `nn.functional.upsample` is deprecated. Use `nn.functional.interpolate` instead.
+  smoothed = nn.functional.upsample(smoothed, scale_factor=2, mode="nearest")
+ case                                         rule  n_candidates  n_images
+    1                 Standard 실패 → TTA 성공 (21 px)          1093       482
+    2          Standard 실패 → Sequential 성공 (21 px)           488       324
+    3                TTA 실패, Sequential 성공 (21 px)          1105       481
+    4                TTA 성공, Sequential 실패 (21 px)          1138       485
+    5      Standard 성공 → 반복 복원(D, E) 모두 놓침 (21 px)           249       185
+    6  복합 블러(PSNR 맞춤): Standard 실패 → Sequential 성공          1295       498
+    7 선명 원본·11 px: Standard 성공 → 반복 복원(D, E) 모두 놓침           231       160
+saved case1_1_mob_dir_a090_l21_173799.png
+saved case1_2_mob_dir_a045_l21_516677.png
+saved case1_3_inc_dir_a090_l21_419379.png
+saved case2_1_mob_dir_a045_l21_135872.png
+saved case2_2_mob_dir_a090_l21_286660.png
+saved case2_3_inc_dir_a090_l21_84270.png
+saved case3_1_inc_dir_a135_l21_461405.png
+saved case3_2_mob_dir_a090_l21_314294.png
+saved case3_3_mob_dir_a000_l21_394677.png
+saved case4_1_mob_dir_a045_l21_89648.png
+saved case4_2_inc_dir_a090_l21_173302.png
+saved case4_3_mob_dir_a090_l21_455716.png
+saved case5_1_mob_dir_a090_l21_473219.png
+saved case5_2_mob_dir_a135_l21_196442.png
+saved case5_3_mob_dir_a090_l21_173799.png
+saved case6_1_mob_cdir_a000p045_l14.83p14.83_31296.png
+saved case6_2_mob_cdir_a000p045_l14.83p14.83_376625.png
+saved case6_3_inc_cdir_a090p045_l14.12p14.12_171611.png
+saved case7_1_mob_dir_a000_l11_121031.png
+saved case7_2_mob_dir_a135_l11_565776.png
+saved case7_3_mob_dir_a045_l11_526728.png
+regeneration: 147/147 within 0.01 dB
+wrote RQ4_RESULTS.md 74637 chars, 2848 numbers
+checked 2823 data-derived numbers (2848 registered incl. constants); problems: 2
+  - decimal number 13.2 in the document has no registered source
+  - decimal number 2.14 in the document has no registered source
+FAILED: scripts/rq4_numcheck.py

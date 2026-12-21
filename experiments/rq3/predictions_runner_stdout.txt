@@ -1,0 +1,7 @@
+[run] none: 12 conditions -> scripts/evaluate.py --model_tag none --conditions dir_a000_l21 dir_a090_l21 dir_a045_l21 dir_a135_l21 dir_a000_l11 dir_a045_l11 dir_a090_l11 dir_a135_l11 dir_a000_l31 dir_a045_l31 dir_a090_l31 dir_a135_l31 --out experiments/rq3/predictions --no_save_restored --jobs 4
+[run] v2_mobilenet: 12 conditions -> scripts/evaluate.py --model_tag v2_mobilenet --g_name fpn_mobilenet --weights weights/fpn_mobilenet.h5 --conditions dir_a000_l21 dir_a090_l21 dir_a045_l21 dir_a135_l21 dir_a000_l11 dir_a045_l11 dir_a090_l11 dir_a135_l11 dir_a000_l31 dir_a045_l31 dir_a090_l31 dir_a135_l31 --out experiments/rq3/predictions --no_save_restored --jobs 4
+[run] v2_inception: 12 conditions -> scripts/evaluate.py --model_tag v2_inception --g_name fpn_inception --weights weights/fpn_inception.h5 --conditions dir_a000_l21 dir_a090_l21 dir_a045_l21 dir_a135_l21 dir_a000_l11 dir_a045_l11 dir_a090_l11 dir_a135_l11 dir_a000_l31 dir_a045_l31 dir_a090_l31 dir_a135_l31 --out experiments/rq3/predictions --no_save_restored --jobs 4
+[end] none: exit 0, 1679 s
+[end] v2_mobilenet: exit 0, 1983 s
+[end] v2_inception: exit 0, 2238 s
+incomplete pairs: none

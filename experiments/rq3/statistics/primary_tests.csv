@@ -1,0 +1,6 @@
+id,hypothesis,description,estimate,ci_lo,ci_hi,p,p_kind,predicted_sign,verdict,n,p_holm
+P1,H1,"I = dR(H+EH) - dR(EV+V), blurred, 21 px, all GT",0.0483812,0.0325996,0.0657006,0.0009995,bootstrap,+,consistent,5824,0.003998
+P2,H1/H2,"GLM v90:log2AR coefficient (log-odds per log2 AR unit), blurred, 21 px, all GT, + log2 area + category, cluster-robust SE",-0.362839,-0.485233,-0.240444,6.23541e-09,Wald (cluster),-,consistent,15148,3.11771e-08
+P3_v2_mobilenet,H3,"|I_blur| - |I_v2_mobilenet|, 21 px, all GT",-0.0503687,-0.0778906,-0.0250162,0.0009995,bootstrap,+,opposite,5824,0.003998
+P3_v2_inception,H3,"|I_blur| - |I_v2_inception|, 21 px, all GT",-0.0230509,-0.0493117,0.00260841,0.083958,bootstrap,+,inconclusive,5824,0.083958
+P4,H5,"OOF log loss B(RBL) - B_iso(L/sqrt(WH)), sharp-detected, blurred, 12 conditions",0.0106766,0.00870685,0.0126899,0.0009995,bootstrap,-,opposite,44880,0.003998

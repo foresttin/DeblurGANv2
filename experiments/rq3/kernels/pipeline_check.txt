@@ -1,0 +1,2 @@
+apply_condition == apply_kernel(stored kernel) on 000000000776.png: True
+repeatable: True

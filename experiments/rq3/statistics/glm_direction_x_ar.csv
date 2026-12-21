@@ -1,0 +1,145 @@
+population,method,blur_length,spec,term,coef,se_cluster,ci_lo,ci_hi,p,odds_ratio,n_rows,n_images,n_events,formula,verdict
+all_gt,none,11,controlled,v90,-0.0817787,0.0481796,-0.176209,0.0126516,0.0896263,0.921476,15148,1000,4067,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,none,11,controlled,log2ar,-0.0713084,0.0480933,-0.16557,0.0229528,0.138152,0.931175,15148,1000,4067,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,none,11,controlled,v90:log2ar,-0.22875,0.0416013,-0.310287,-0.147212,3.82795e-08,0.795528,15148,1000,4067,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+all_gt,none,11,controlled,log2_area,0.648899,0.0198566,0.609981,0.687817,3.08511e-234,1.91343,15148,1000,4067,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,none,11,person_only,v90,-0.472818,0.125447,-0.71869,-0.226947,0.00016386,0.623243,4264,533,1916,detected ~ v90 * log2ar + log2_area,
+all_gt,none,11,person_only,log2ar,-0.403955,0.107561,-0.61477,-0.19314,0.000172929,0.667674,4264,533,1916,detected ~ v90 * log2ar + log2_area,
+all_gt,none,11,person_only,v90:log2ar,-0.32773,0.0901154,-0.504353,-0.151107,0.00027607,0.720558,4264,533,1916,detected ~ v90 * log2ar + log2_area,consistent
+all_gt,none,11,person_only,log2_area,0.860249,0.041071,0.779751,0.940747,2.06645e-97,2.36375,4264,533,1916,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_mobilenet,11,controlled,v90,-0.368109,0.0357389,-0.438156,-0.298062,7.04966e-25,0.692042,15148,1000,6084,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_mobilenet,11,controlled,log2ar,-0.0762458,0.0418662,-0.158302,0.00581042,0.0685797,0.926588,15148,1000,6084,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_mobilenet,11,controlled,v90:log2ar,-0.199247,0.0314618,-0.260911,-0.137583,2.4047e-10,0.819348,15148,1000,6084,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+all_gt,v2_mobilenet,11,controlled,log2_area,0.55513,0.0174337,0.52096,0.589299,1.68369e-222,1.74217,15148,1000,6084,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_mobilenet,11,person_only,v90,-0.213629,0.0886239,-0.387328,-0.0399289,0.0159303,0.807648,4264,533,2425,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_mobilenet,11,person_only,log2ar,-0.464355,0.1039,-0.667996,-0.260714,7.85004e-06,0.62854,4264,533,2425,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_mobilenet,11,person_only,v90:log2ar,-0.0652878,0.0765428,-0.215309,0.0847334,0.393683,0.936798,4264,533,2425,detected ~ v90 * log2ar + log2_area,inconclusive
+all_gt,v2_mobilenet,11,person_only,log2_area,0.652794,0.0343143,0.585539,0.720049,1.08033e-80,1.9209,4264,533,2425,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_inception,11,controlled,v90,-0.194379,0.0318573,-0.256818,-0.13194,1.05042e-09,0.823346,15148,1000,6355,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_inception,11,controlled,log2ar,-0.102513,0.0412898,-0.183439,-0.0215861,0.0130369,0.902567,15148,1000,6355,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_inception,11,controlled,v90:log2ar,-0.140791,0.0299587,-0.199509,-0.0820728,2.6081e-06,0.868671,15148,1000,6355,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+all_gt,v2_inception,11,controlled,log2_area,0.558079,0.0176632,0.52346,0.592699,4.25483e-219,1.74731,15148,1000,6355,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_inception,11,person_only,v90,-0.264124,0.0852545,-0.431219,-0.0970278,0.00194792,0.767879,4264,533,2478,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_inception,11,person_only,log2ar,-0.344466,0.0981235,-0.536784,-0.152147,0.000447209,0.708599,4264,533,2478,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_inception,11,person_only,v90:log2ar,-0.257357,0.077156,-0.40858,-0.106134,0.000851345,0.773092,4264,533,2478,detected ~ v90 * log2ar + log2_area,consistent
+all_gt,v2_inception,11,person_only,log2_area,0.63747,0.0347766,0.569309,0.705631,4.73341e-75,1.89169,4264,533,2478,detected ~ v90 * log2ar + log2_area,
+all_gt,none,21,controlled,v90,-0.220799,0.073144,-0.364158,-0.0774392,0.00253873,0.801878,15148,1000,1879,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,none,21,controlled,log2ar,-0.108171,0.0658949,-0.237323,0.0209808,0.10068,0.897474,15148,1000,1879,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,none,21,controlled,v90:log2ar,-0.362839,0.0624473,-0.485233,-0.240444,6.23541e-09,0.695699,15148,1000,1879,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+all_gt,none,21,controlled,log2_area,0.732217,0.0242041,0.684778,0.779656,4.9408e-201,2.07969,15148,1000,1879,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,none,21,person_only,v90,-0.57763,0.132287,-0.836907,-0.318353,1.2625e-05,0.561227,4264,533,1107,detected ~ v90 * log2ar + log2_area,
+all_gt,none,21,person_only,log2ar,-0.500652,0.121564,-0.738913,-0.26239,3.81492e-05,0.606136,4264,533,1107,detected ~ v90 * log2ar + log2_area,
+all_gt,none,21,person_only,v90:log2ar,-0.351273,0.103905,-0.554923,-0.147623,0.000722981,0.703791,4264,533,1107,detected ~ v90 * log2ar + log2_area,consistent
+all_gt,none,21,person_only,log2_area,0.957046,0.0453506,0.86816,1.04593,7.42129e-99,2.60399,4264,533,1107,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_mobilenet,21,controlled,v90,-0.873587,0.0464668,-0.96466,-0.782513,7.51934e-79,0.417452,15148,1000,4306,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_mobilenet,21,controlled,log2ar,-0.0409859,0.044722,-0.128639,0.0466677,0.359427,0.959843,15148,1000,4306,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_mobilenet,21,controlled,v90:log2ar,-0.450273,0.042232,-0.533047,-0.3675,1.53451e-26,0.637454,15148,1000,4306,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+all_gt,v2_mobilenet,21,controlled,log2_area,0.614366,0.0181878,0.578718,0.650013,4.01332e-250,1.84848,15148,1000,4306,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_mobilenet,21,person_only,v90,-0.838151,0.115793,-1.0651,-0.611199,4.5427e-13,0.43251,4264,533,1803,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_mobilenet,21,person_only,log2ar,-0.398452,0.102885,-0.600103,-0.196802,0.000107594,0.671358,4264,533,1803,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_mobilenet,21,person_only,v90:log2ar,-0.416013,0.100095,-0.612195,-0.219832,3.23582e-05,0.659671,4264,533,1803,detected ~ v90 * log2ar + log2_area,consistent
+all_gt,v2_mobilenet,21,person_only,log2_area,0.798802,0.0358004,0.728635,0.86897,2.78552e-110,2.22288,4264,533,1803,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_inception,21,controlled,v90,-0.351893,0.0370876,-0.424583,-0.279202,2.35186e-21,0.703356,15148,1000,5325,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_inception,21,controlled,log2ar,-0.0826499,0.042079,-0.165123,-0.000176669,0.0495113,0.920673,15148,1000,5325,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_inception,21,controlled,v90:log2ar,-0.251237,0.0323837,-0.314708,-0.187766,8.61905e-15,0.777838,15148,1000,5325,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+all_gt,v2_inception,21,controlled,log2_area,0.590275,0.0177762,0.555435,0.625116,8.83509e-242,1.80449,15148,1000,5325,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_inception,21,person_only,v90,-0.332823,0.0940103,-0.51708,-0.148566,0.000399698,0.716897,4264,533,2113,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_inception,21,person_only,log2ar,-0.371112,0.0965955,-0.560435,-0.181788,0.000122078,0.689967,4264,533,2113,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_inception,21,person_only,v90:log2ar,-0.330097,0.0748817,-0.476862,-0.183331,1.04214e-05,0.718854,4264,533,2113,detected ~ v90 * log2ar + log2_area,consistent
+all_gt,v2_inception,21,person_only,log2_area,0.715814,0.0341859,0.648811,0.782817,2.36962e-97,2.04585,4264,533,2113,detected ~ v90 * log2ar + log2_area,
+all_gt,none,31,controlled,v90,-0.402067,0.088983,-0.57647,-0.227663,6.2289e-06,0.668936,15148,1000,972,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,none,31,controlled,log2ar,-0.1667,0.0801443,-0.32378,-0.00962038,0.0375253,0.846453,15148,1000,972,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,none,31,controlled,v90:log2ar,-0.36045,0.0824217,-0.521993,-0.198906,1.22415e-05,0.697362,15148,1000,972,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+all_gt,none,31,controlled,log2_area,0.781461,0.0294921,0.723658,0.839265,1.04153e-154,2.18466,15148,1000,972,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,none,31,person_only,v90,-0.517279,0.145554,-0.80256,-0.231999,0.000379612,0.59614,4264,533,653,detected ~ v90 * log2ar + log2_area,
+all_gt,none,31,person_only,log2ar,-0.549401,0.123927,-0.792293,-0.30651,9.28084e-06,0.577295,4264,533,653,detected ~ v90 * log2ar + log2_area,
+all_gt,none,31,person_only,v90:log2ar,-0.258973,0.128925,-0.511661,-0.00628549,0.0445671,0.771844,4264,533,653,detected ~ v90 * log2ar + log2_area,consistent
+all_gt,none,31,person_only,log2_area,0.988883,0.0473065,0.896164,1.0816,4.95163e-97,2.68823,4264,533,653,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_mobilenet,31,controlled,v90,-1.23066,0.0621546,-1.35248,-1.10884,2.97676e-87,0.292099,15148,1000,2645,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_mobilenet,31,controlled,log2ar,-0.0184779,0.0532808,-0.122906,0.0859505,0.728739,0.981692,15148,1000,2645,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_mobilenet,31,controlled,v90:log2ar,-0.560335,0.0564137,-0.670903,-0.449766,3.00341e-23,0.571018,15148,1000,2645,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+all_gt,v2_mobilenet,31,controlled,log2_area,0.680523,0.0192049,0.642882,0.718164,4.96527e-275,1.97491,15148,1000,2645,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_mobilenet,31,person_only,v90,-1.10085,0.127726,-1.35119,-0.850512,6.76335e-18,0.332588,4264,533,1265,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_mobilenet,31,person_only,log2ar,-0.606384,0.122888,-0.847241,-0.365527,8.03857e-07,0.545319,4264,533,1265,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_mobilenet,31,person_only,v90:log2ar,-0.247624,0.106757,-0.456864,-0.0383849,0.0203669,0.780653,4264,533,1265,detected ~ v90 * log2ar + log2_area,consistent
+all_gt,v2_mobilenet,31,person_only,log2_area,0.878161,0.0385114,0.80268,0.953642,4.31877e-115,2.40647,4264,533,1265,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_inception,31,controlled,v90,-0.595887,0.0453601,-0.684791,-0.506983,2.02606e-39,0.551073,15148,1000,4210,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_inception,31,controlled,log2ar,-0.0852978,0.0473898,-0.17818,0.00758454,0.0718735,0.918239,15148,1000,4210,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_inception,31,controlled,v90:log2ar,-0.334613,0.0407223,-0.414427,-0.254798,2.08773e-16,0.715615,15148,1000,4210,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+all_gt,v2_inception,31,controlled,log2_area,0.630793,0.0182542,0.595016,0.666571,1.1541e-261,1.8791,15148,1000,4210,detected ~ v90 * log2ar + log2_area + C(cat),
+all_gt,v2_inception,31,person_only,v90,-0.461776,0.113672,-0.68457,-0.238983,4.85809e-05,0.630163,4264,533,1755,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_inception,31,person_only,log2ar,-0.494099,0.102186,-0.694381,-0.293818,1.32956e-06,0.61012,4264,533,1755,detected ~ v90 * log2ar + log2_area,
+all_gt,v2_inception,31,person_only,v90:log2ar,-0.274937,0.095054,-0.461239,-0.0886341,0.00382281,0.75962,4264,533,1755,detected ~ v90 * log2ar + log2_area,consistent
+all_gt,v2_inception,31,person_only,log2_area,0.766033,0.0342127,0.698977,0.833088,4.89224e-111,2.15122,4264,533,1755,detected ~ v90 * log2ar + log2_area,
+sharp_detected,none,11,controlled,v90,-0.0882481,0.0599787,-0.205804,0.0293079,0.141203,0.915534,7480,960,3920,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,none,11,controlled,log2ar,0.0049828,0.0559882,-0.104752,0.114718,0.929084,1.005,7480,960,3920,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,none,11,controlled,v90:log2ar,-0.243889,0.0546674,-0.351035,-0.136742,8.14582e-06,0.783575,7480,960,3920,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+sharp_detected,none,11,controlled,log2_area,0.567758,0.0247802,0.519189,0.616326,3.54683e-116,1.76431,7480,960,3920,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,none,11,person_only,v90,-0.650699,0.174378,-0.992474,-0.308924,0.000190314,0.521681,2824,492,1870,detected ~ v90 * log2ar + log2_area,
+sharp_detected,none,11,person_only,log2ar,-0.20353,0.119881,-0.438492,0.0314335,0.0895532,0.815846,2824,492,1870,detected ~ v90 * log2ar + log2_area,
+sharp_detected,none,11,person_only,v90:log2ar,-0.420542,0.129415,-0.674191,-0.166894,0.00115581,0.656691,2824,492,1870,detected ~ v90 * log2ar + log2_area,consistent
+sharp_detected,none,11,person_only,log2_area,0.84094,0.0514591,0.740082,0.941798,4.9662e-60,2.31855,2824,492,1870,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_mobilenet,11,controlled,v90,-0.788993,0.0652312,-0.916844,-0.661142,1.1178e-33,0.454302,7480,960,5817,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_mobilenet,11,controlled,log2ar,0.119086,0.064684,-0.00769209,0.245865,0.0656148,1.12647,7480,960,5817,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_mobilenet,11,controlled,v90:log2ar,-0.402366,0.0579768,-0.515998,-0.288734,3.91769e-12,0.668736,7480,960,5817,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+sharp_detected,v2_mobilenet,11,controlled,log2_area,0.432909,0.0252426,0.383434,0.482383,6.29089e-66,1.54174,7480,960,5817,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_mobilenet,11,person_only,v90,-0.618233,0.161965,-0.935679,-0.300787,0.000135043,0.538896,2824,492,2353,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_mobilenet,11,person_only,log2ar,-0.0830473,0.151859,-0.380686,0.214592,0.584468,0.920308,2824,492,2353,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_mobilenet,11,person_only,v90:log2ar,-0.257895,0.143891,-0.539915,0.0241254,0.0730851,0.772677,2824,492,2353,detected ~ v90 * log2ar + log2_area,inconclusive
+sharp_detected,v2_mobilenet,11,person_only,log2_area,0.557713,0.0444158,0.47066,0.644766,3.65566e-36,1.74667,2824,492,2353,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_inception,11,controlled,v90,-0.433234,0.0611625,-0.55311,-0.313357,1.40739e-12,0.648409,7480,960,6060,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_inception,11,controlled,log2ar,0.0224988,0.0643089,-0.103544,0.148542,0.726447,1.02275,7480,960,6060,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_inception,11,controlled,v90:log2ar,-0.26885,0.0609144,-0.38824,-0.14946,1.01682e-05,0.764258,7480,960,6060,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+sharp_detected,v2_inception,11,controlled,log2_area,0.442289,0.0265875,0.390179,0.4944,3.87234e-62,1.55627,7480,960,6060,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_inception,11,person_only,v90,-0.466404,0.159719,-0.779448,-0.15336,0.00349862,0.627254,2824,492,2412,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_inception,11,person_only,log2ar,-0.0181887,0.142683,-0.297842,0.261464,0.898563,0.981976,2824,492,2412,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_inception,11,person_only,v90:log2ar,-0.451382,0.147899,-0.741259,-0.161506,0.00227349,0.636747,2824,492,2412,detected ~ v90 * log2ar + log2_area,consistent
+sharp_detected,v2_inception,11,person_only,log2_area,0.554196,0.0474451,0.461205,0.647186,1.59854e-31,1.74054,2824,492,2412,detected ~ v90 * log2ar + log2_area,
+sharp_detected,none,21,controlled,v90,-0.261077,0.0774778,-0.412931,-0.109224,0.000752481,0.770221,7480,960,1835,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,none,21,controlled,log2ar,-0.0287213,0.0737904,-0.173348,0.115905,0.697107,0.971687,7480,960,1835,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,none,21,controlled,v90:log2ar,-0.395908,0.0688253,-0.530803,-0.261013,8.80043e-09,0.673068,7480,960,1835,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+sharp_detected,none,21,controlled,log2_area,0.678902,0.0274958,0.625011,0.732793,1.33093e-134,1.97171,7480,960,1835,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,none,21,person_only,v90,-0.695567,0.149212,-0.988018,-0.403117,3.1377e-06,0.498791,2824,492,1091,detected ~ v90 * log2ar + log2_area,
+sharp_detected,none,21,person_only,log2ar,-0.363438,0.13469,-0.627425,-0.0994514,0.00696864,0.695282,2824,492,1091,detected ~ v90 * log2ar + log2_area,
+sharp_detected,none,21,person_only,v90:log2ar,-0.429261,0.123006,-0.670348,-0.188173,0.000483472,0.65099,2824,492,1091,detected ~ v90 * log2ar + log2_area,consistent
+sharp_detected,none,21,person_only,log2_area,0.928139,0.0498145,0.830504,1.02577,1.77199e-77,2.5298,2824,492,1091,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_mobilenet,21,controlled,v90,-1.12832,0.0599935,-1.2459,-1.01073,6.57261e-79,0.323577,7480,960,4137,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_mobilenet,21,controlled,log2ar,0.0889477,0.0556854,-0.0201937,0.198089,0.110193,1.09302,7480,960,4137,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_mobilenet,21,controlled,v90:log2ar,-0.601873,0.0557237,-0.71109,-0.492657,3.40353e-27,0.547784,7480,960,4137,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+sharp_detected,v2_mobilenet,21,controlled,log2_area,0.53113,0.0227754,0.486491,0.575769,2.75434e-120,1.70085,7480,960,4137,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_mobilenet,21,person_only,v90,-1.12527,0.154165,-1.42742,-0.823109,2.89678e-13,0.324566,2824,492,1761,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_mobilenet,21,person_only,log2ar,-0.11433,0.117119,-0.343878,0.115218,0.328971,0.891964,2824,492,1761,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_mobilenet,21,person_only,v90:log2ar,-0.57551,0.128839,-0.82803,-0.322991,7.9362e-06,0.562418,2824,492,1761,detected ~ v90 * log2ar + log2_area,consistent
+sharp_detected,v2_mobilenet,21,person_only,log2_area,0.757988,0.0417771,0.676106,0.83987,1.44187e-73,2.13398,2824,492,1761,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_inception,21,controlled,v90,-0.521757,0.0559746,-0.631466,-0.412049,1.14905e-20,0.593477,7480,960,5081,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_inception,21,controlled,log2ar,0.0244852,0.0574456,-0.0881061,0.137077,0.669938,1.02479,7480,960,5081,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_inception,21,controlled,v90:log2ar,-0.370142,0.0503482,-0.468822,-0.271461,1.95779e-13,0.690636,7480,960,5081,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+sharp_detected,v2_inception,21,controlled,log2_area,0.492778,0.0243081,0.445135,0.540421,2.26275e-91,1.63686,7480,960,5081,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_inception,21,person_only,v90,-0.573014,0.149432,-0.865894,-0.280133,0.000125759,0.563824,2824,492,2054,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_inception,21,person_only,log2ar,-0.123254,0.115005,-0.348658,0.102151,0.283843,0.88404,2824,492,2054,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_inception,21,person_only,v90:log2ar,-0.495746,0.115376,-0.721878,-0.269614,1.73279e-05,0.609116,2824,492,2054,detected ~ v90 * log2ar + log2_area,consistent
+sharp_detected,v2_inception,21,person_only,log2_area,0.651178,0.0434947,0.56593,0.736425,1.12853e-50,1.9178,2824,492,2054,detected ~ v90 * log2ar + log2_area,
+sharp_detected,none,31,controlled,v90,-0.421298,0.0935235,-0.6046,-0.237995,6.64578e-06,0.656195,7480,960,955,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,none,31,controlled,log2ar,-0.110297,0.0902791,-0.287241,0.0666465,0.221807,0.895568,7480,960,955,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,none,31,controlled,v90:log2ar,-0.38872,0.0884833,-0.562144,-0.215296,1.11722e-05,0.677924,7480,960,955,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+sharp_detected,none,31,controlled,log2_area,0.742763,0.0332509,0.677593,0.807934,1.57507e-110,2.10174,7480,960,955,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,none,31,person_only,v90,-0.559445,0.15642,-0.866024,-0.252867,0.000348161,0.571526,2824,492,644,detected ~ v90 * log2ar + log2_area,
+sharp_detected,none,31,person_only,log2ar,-0.468251,0.133357,-0.729626,-0.206877,0.000445969,0.626096,2824,492,644,detected ~ v90 * log2ar + log2_area,
+sharp_detected,none,31,person_only,v90:log2ar,-0.29686,0.141474,-0.574145,-0.0195752,0.035876,0.743148,2824,492,644,detected ~ v90 * log2ar + log2_area,consistent
+sharp_detected,none,31,person_only,log2_area,0.949486,0.0508082,0.849904,1.04907,6.23909e-78,2.58438,2824,492,644,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_mobilenet,31,controlled,v90,-1.39599,0.0693612,-1.53194,-1.26004,4.33454e-90,0.247588,7480,960,2578,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_mobilenet,31,controlled,log2ar,0.0760192,0.062522,-0.0465216,0.19856,0.224031,1.07898,7480,960,2578,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_mobilenet,31,controlled,v90:log2ar,-0.647831,0.0642448,-0.773748,-0.521913,6.51634e-24,0.523179,7480,960,2578,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+sharp_detected,v2_mobilenet,31,controlled,log2_area,0.619788,0.0224152,0.575855,0.663721,2.76481e-168,1.85853,7480,960,2578,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_mobilenet,31,person_only,v90,-1.32041,0.153278,-1.62083,-1.01999,7.02593e-18,0.267026,2824,492,1253,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_mobilenet,31,person_only,log2ar,-0.445408,0.143749,-0.727151,-0.163665,0.00194493,0.640563,2824,492,1253,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_mobilenet,31,person_only,v90:log2ar,-0.338568,0.131714,-0.596722,-0.0804146,0.0101555,0.71279,2824,492,1253,detected ~ v90 * log2ar + log2_area,consistent
+sharp_detected,v2_mobilenet,31,person_only,log2_area,0.834681,0.0428725,0.750652,0.918709,2.01572e-84,2.30408,2824,492,1253,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_inception,31,controlled,v90,-0.75557,0.0583883,-0.870009,-0.641131,2.66104e-38,0.469743,7480,960,4034,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_inception,31,controlled,log2ar,0.0250487,0.0571083,-0.0868815,0.136979,0.660939,1.02537,7480,960,4034,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_inception,31,controlled,v90:log2ar,-0.413673,0.0539624,-0.519437,-0.307909,1.77519e-14,0.661217,7480,960,4034,detected ~ v90 * log2ar + log2_area + C(cat),consistent
+sharp_detected,v2_inception,31,controlled,log2_area,0.556354,0.0232069,0.51087,0.601839,5.23327e-127,1.7443,7480,960,4034,detected ~ v90 * log2ar + log2_area + C(cat),
+sharp_detected,v2_inception,31,person_only,v90,-0.652046,0.157583,-0.960902,-0.343189,3.50652e-05,0.520979,2824,492,1716,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_inception,31,person_only,log2ar,-0.278664,0.119874,-0.513614,-0.0437147,0.0200915,0.756794,2824,492,1716,detected ~ v90 * log2ar + log2_area,
+sharp_detected,v2_inception,31,person_only,v90:log2ar,-0.399655,0.131278,-0.656955,-0.142356,0.0023318,0.670551,2824,492,1716,detected ~ v90 * log2ar + log2_area,consistent
+sharp_detected,v2_inception,31,person_only,log2_area,0.722909,0.0419203,0.640746,0.805071,1.22411e-66,2.06042,2824,492,1716,detected ~ v90 * log2ar + log2_area,

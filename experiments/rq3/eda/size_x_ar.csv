@@ -1,0 +1,16 @@
+object_size_group,aspect_ratio_group,n_objects,sharp_recall
+large,extreme_horizontal,194,0.7061855670103093
+large,extreme_vertical,290,0.8827586206896552
+large,horizontal,376,0.7579787234042553
+large,square,468,0.8290598290598291
+large,vertical,402,0.8731343283582089
+medium,extreme_horizontal,306,0.49673202614379086
+medium,extreme_vertical,599,0.7328881469115192
+medium,horizontal,438,0.5159817351598174
+medium,square,600,0.5633333333333334
+medium,vertical,582,0.6615120274914089
+small,extreme_horizontal,431,0.15777262180974477
+small,extreme_vertical,976,0.2848360655737705
+small,horizontal,481,0.2390852390852391
+small,square,682,0.21994134897360704
+small,vertical,749,0.22963951935914553

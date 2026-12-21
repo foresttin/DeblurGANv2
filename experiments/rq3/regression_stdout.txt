@@ -1,0 +1,6 @@
+   model_tag     condition  n_images  max_abs_diff_psnr  max_abs_diff_ssim  max_abs_diff_lpips  equal_n_det_c25  equal_tp_c25  equal_fp_c25  n_dets_new  n_dets_old  dets_identical   ok
+        none   linear_24db        20                0.0                0.0                 0.0             True          True          True        3301        3301            True True
+        none traj_24db+g10        20                0.0                0.0                 0.0             True          True          True        3712        3712            True True
+v2_mobilenet   linear_24db        20                0.0                0.0                 0.0             True          True          True        3526        3526            True True
+v2_mobilenet traj_24db+g10        20                0.0                0.0                 0.0             True          True          True        3867        3867            True True
+ALL OK

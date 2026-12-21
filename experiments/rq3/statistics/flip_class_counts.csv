@@ -1,0 +1,80 @@
+category_name,n_V_all,n_H_all,n_V_sharp_detected,n_H_sharp_detected,min_side_sharp_detected
+person,1666,107,1128,58,58
+chair,181,90,64,27,27
+car,52,292,25,160,25
+suitcase,54,40,27,21,21
+elephant,16,22,15,17,15
+motorcycle,33,32,14,21,14
+cow,22,34,13,17,13
+zebra,17,15,15,11,11
+bird,23,27,15,10,10
+book,201,96,10,18,10
+bus,10,30,10,23,10
+bicycle,36,16,12,9,9
+banana,30,28,12,9,9
+surfboard,10,40,7,19,7
+horse,35,16,16,7,7
+kite,21,27,7,9,7
+fork,14,27,8,6,6
+bowl,12,103,6,48,6
+backpack,64,23,10,6,6
+couch,10,20,6,12,6
+cup,98,20,34,6,6
+cell phone,18,24,7,6,6
+cat,9,19,6,15,6
+boat,10,57,5,20,5
+truck,13,80,5,30,5
+remote,19,39,5,12,5
+tennis racket,24,14,17,5,5
+knife,24,42,5,9,5
+clock,17,7,8,5,5
+carrot,25,30,5,5,5
+dog,14,10,8,5,5
+tv,8,19,5,12,5
+laptop,5,25,4,10,4
+giraffe,39,5,32,4,4
+dining table,11,96,4,43,4
+frisbee,5,12,4,10,4
+oven,8,10,7,4,4
+broccoli,13,18,3,3,3
+orange,8,20,3,5,3
+hot dog,3,10,3,7,3
+potted plant,36,14,22,3,3
+sheep,18,7,13,3,3
+toilet,19,2,18,2,2
+teddy bear,21,3,12,2,2
+baseball bat,6,4,2,3,2
+bench,6,56,2,12,2
+apple,7,28,2,2,2
+spoon,17,24,1,3,1
+wine glass,58,5,18,1,1
+toothbrush,6,1,1,1,1
+bed,8,22,1,15,1
+bear,1,6,1,5,1
+microwave,1,7,1,3,1
+cake,7,23,1,8,1
+handbag,75,16,9,1,1
+traffic light,111,11,49,1,1
+umbrella,19,32,1,16,1
+snowboard,1,8,1,3,1
+train,1,28,1,21,1
+vase,32,2,17,1,1
+refrigerator,10,1,9,1,1
+sandwich,7,25,1,10,1
+airplane,1,26,0,21,0
+bottle,162,10,63,0,0
+baseball glove,7,2,4,0,0
+mouse,1,14,0,6,0
+hair drier,0,1,0,0,0
+donut,3,37,0,15,0
+keyboard,0,20,0,13,0
+fire hydrant,15,0,12,0,0
+pizza,1,42,0,34,0
+sports ball,7,4,0,1,0
+skis,0,38,0,16,0
+sink,2,40,0,22,0
+skateboard,7,20,0,14,0
+scissors,0,3,0,0,0
+parking meter,4,0,2,0,0
+tie,38,2,26,0,0
+stop sign,5,0,1,0,0

@@ -1,0 +1,367 @@
+test,hypothesis,population,method,blur_length,size_stratum,estimate,ci_lo,ci_hi,p_boot,predicted_sign,verdict,n_objects,note
+dR_vertical_type,H1,all_gt,none,11,all,-0.0216787,-0.0361973,-0.00809117,0.001999,-1,consistent,3598,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,none,11,all,0.0350404,0.0190452,0.050911,0.0009995,1,consistent,2226,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,none,11,all,0.0567191,0.0363047,0.0786016,0.0009995,1,consistent,5824,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,all_gt,none,11,all,-0.00508656,-0.0306234,0.0188419,0.678661,-1,inconclusive,3598,dR(EV) - dR(V)
+H2_horizontal_side,H2,all_gt,none,11,all,0.00438935,-0.0261628,0.0356966,0.781609,1,inconclusive,2226,dR(EH) - dR(H)
+diag_control_45_minus_135,control,all_gt,none,11,all,-0.000132031,-0.0074178,0.00677103,0.991504,0,inconclusive,7574,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+dR_vertical_type,H1,all_gt,v2_mobilenet,11,all,0.0194553,0.00787822,0.0315545,0.001999,-1,opposite,3598,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_mobilenet,11,all,0.0853549,0.0684297,0.102807,0.0009995,1,consistent,2226,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_mobilenet,11,all,0.0658996,0.045835,0.0858527,0.0009995,1,consistent,5824,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,all_gt,v2_mobilenet,11,all,-0.0203543,-0.0418031,0.00161106,0.0669665,-1,inconclusive,3598,dR(EV) - dR(V)
+H2_horizontal_side,H2,all_gt,v2_mobilenet,11,all,-0.00639823,-0.0402175,0.0288,0.686657,1,inconclusive,2226,dR(EH) - dR(H)
+diag_control_45_minus_135,control,all_gt,v2_mobilenet,11,all,0.00118828,-0.00460355,0.00705138,0.710645,0,inconclusive,7574,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+dR_vertical_type,H1,all_gt,v2_inception,11,all,0.00194553,-0.00959361,0.0134035,0.732634,-1,inconclusive,3598,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_inception,11,all,0.0453729,0.0297338,0.0605665,0.0009995,1,consistent,2226,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_inception,11,all,0.0434273,0.0249059,0.0625965,0.0009995,1,consistent,5824,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,all_gt,v2_inception,11,all,-0.0318699,-0.0539014,-0.00858299,0.005997,-1,consistent,3598,dR(EV) - dR(V)
+H2_horizontal_side,H2,all_gt,v2_inception,11,all,0.00139925,-0.0298214,0.0321613,0.929535,1,inconclusive,2226,dR(EH) - dR(H)
+diag_control_45_minus_135,control,all_gt,v2_inception,11,all,0.00290467,-0.00268483,0.00882353,0.321839,0,inconclusive,7574,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_mobilenet,11,all,-0.0091805,-0.0354534,0.0180438,0.544728,1,inconclusive,5824,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_mobilenet,11,all,-0.0450224,-0.0527199,-0.0315232,0.0009995,1,opposite,7574,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_inception,11,all,0.0132918,-0.0131569,0.0406755,0.328836,1,inconclusive,5824,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_inception,11,all,-0.0224452,-0.0294464,-0.00913072,0.0009995,1,opposite,7574,|dR| all objects: blurred - restored
+dR_vertical_type,H1,all_gt,none,11,small,-0.0144928,-0.0297875,-0.00157488,0.033983,-1,consistent,1725,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,none,11,small,0.0208333,0.00788112,0.0339212,0.001999,1,consistent,912,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,none,11,small,0.0353261,0.017186,0.0550058,0.0009995,1,consistent,2637,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_mobilenet,11,small,0.0127536,-0.00300957,0.0292073,0.14093,-1,inconclusive,1725,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_mobilenet,11,small,0.0657895,0.0424832,0.089571,0.0009995,1,consistent,912,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_mobilenet,11,small,0.0530359,0.0258524,0.0812744,0.0009995,1,consistent,2637,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_inception,11,small,-0.00695652,-0.0226486,0.00844446,0.415792,-1,inconclusive,1725,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_inception,11,small,0.0350877,0.0136978,0.0563273,0.0029985,1,consistent,912,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_inception,11,small,0.0420442,0.0137766,0.0683509,0.0029985,1,consistent,2637,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_mobilenet,11,small,-0.0177098,-0.0490501,0.0145761,0.310845,1,inconclusive,2637,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_mobilenet,11,small,-0.0310334,-0.0442012,-0.0148077,0.001999,1,opposite,3319,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_inception,11,small,-0.00671815,-0.0378205,0.0262082,0.701649,1,inconclusive,2637,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_inception,11,small,-0.00813498,-0.0205796,0.00590223,0.295852,1,inconclusive,3319,|dR| all objects: blurred - restored
+dR_vertical_type,H1,all_gt,none,11,medium,-0.0287892,-0.0597801,-0.000856788,0.047976,-1,consistent,1181,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,none,11,medium,0.0645161,0.0327805,0.094796,0.0009995,1,consistent,744,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,none,11,medium,0.0933053,0.0524613,0.139345,0.001999,1,consistent,1925,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_mobilenet,11,medium,0.0347163,0.0124767,0.059125,0.0069965,-1,opposite,1181,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_mobilenet,11,medium,0.104839,0.0723584,0.140111,0.0009995,1,consistent,744,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_mobilenet,11,medium,0.0701224,0.0310841,0.111758,0.001999,1,consistent,1925,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_inception,11,medium,0.0127011,-0.0104092,0.034904,0.290855,-1,inconclusive,1181,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_inception,11,medium,0.0564516,0.0274496,0.0864389,0.001999,1,consistent,744,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_inception,11,medium,0.0437505,0.00876187,0.0814634,0.011994,1,consistent,1925,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_mobilenet,11,medium,0.0231829,-0.0304117,0.0800116,0.393803,1,inconclusive,1925,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_mobilenet,11,medium,-0.049505,-0.0688498,-0.0272817,0.0009995,1,opposite,2525,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_inception,11,medium,0.0495548,-0.000131335,0.10197,0.051974,1,inconclusive,1925,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_inception,11,medium,-0.0241584,-0.0440622,-0.00150908,0.0429785,1,opposite,2525,|dR| all objects: blurred - restored
+dR_vertical_type,H1,all_gt,none,11,large,-0.0274566,-0.0567387,0.00433059,0.0989505,-1,inconclusive,692,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,none,11,large,0.0192982,-0.0204449,0.0596126,0.371814,1,inconclusive,570,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,none,11,large,0.0467549,-0.00297532,0.0965765,0.0709645,1,inconclusive,1262,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_mobilenet,11,large,0.0101156,-0.0146865,0.0354108,0.446777,-1,inconclusive,692,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_mobilenet,11,large,0.0912281,0.0579649,0.124049,0.0009995,1,consistent,570,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_mobilenet,11,large,0.0811125,0.0390106,0.120477,0.0009995,1,consistent,1262,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_inception,11,large,0.00578035,-0.0128048,0.027144,0.610695,-1,inconclusive,692,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_inception,11,large,0.0473684,0.0188356,0.0750011,0.001999,1,consistent,570,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_inception,11,large,0.0415881,0.00772795,0.0739341,0.0129935,1,consistent,1262,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_mobilenet,11,large,-0.0343576,-0.0876435,0.023823,0.275862,1,inconclusive,1262,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_mobilenet,11,large,-0.0468208,-0.0592644,-0.0149668,0.007996,1,opposite,1730,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_inception,11,large,0.00516682,-0.0444143,0.0594521,0.857571,1,inconclusive,1262,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_inception,11,large,-0.0289017,-0.0405653,0.00230677,0.069965,1,inconclusive,1730,|dR| all objects: blurred - restored
+dR_vertical_type,H1,all_gt,none,21,all,-0.0133407,-0.0244871,-0.00283812,0.017991,-1,consistent,3598,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,none,21,all,0.0350404,0.0225034,0.0482247,0.0009995,1,consistent,2226,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,none,21,all,0.0483812,0.0325996,0.0657006,0.0009995,1,consistent,5824,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,all_gt,none,21,all,-0.00569918,-0.0259339,0.0149968,0.583708,-1,inconclusive,3598,dR(EV) - dR(V)
+H2_horizontal_side,H2,all_gt,none,21,all,0.00808198,-0.0152784,0.0325351,0.516742,1,inconclusive,2226,dR(EH) - dR(H)
+diag_control_45_minus_135,control,all_gt,none,21,all,0.00871402,0.00273304,0.0146694,0.005997,0,opposite,7574,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+dR_vertical_type,H1,all_gt,v2_mobilenet,21,all,0.0414119,0.0283938,0.0552151,0.0009995,-1,opposite,3598,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_mobilenet,21,all,0.140162,0.121564,0.159562,0.0009995,1,consistent,2226,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_mobilenet,21,all,0.0987498,0.0754461,0.123056,0.0009995,1,consistent,5824,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,all_gt,v2_mobilenet,21,all,-0.0425622,-0.0683052,-0.0172869,0.0009995,-1,consistent,3598,dR(EV) - dR(V)
+H2_horizontal_side,H2,all_gt,v2_mobilenet,21,all,-0.0101373,-0.043234,0.0251423,0.576712,1,inconclusive,2226,dR(EH) - dR(H)
+diag_control_45_minus_135,control,all_gt,v2_mobilenet,21,all,-0.0120148,-0.0201802,-0.00431172,0.0029985,0,opposite,7574,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+dR_vertical_type,H1,all_gt,v2_inception,21,all,0.00583658,-0.00639158,0.0180613,0.369815,-1,inconclusive,3598,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_inception,21,all,0.0772686,0.0604441,0.0943398,0.0009995,1,consistent,2226,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_inception,21,all,0.0714321,0.0513944,0.0916996,0.0009995,1,consistent,5824,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,all_gt,v2_inception,21,all,-0.0343823,-0.0572493,-0.0113385,0.0029985,-1,consistent,3598,dR(EV) - dR(V)
+H2_horizontal_side,H2,all_gt,v2_inception,21,all,0.00196244,-0.0309902,0.0356252,0.912544,1,inconclusive,2226,dR(EH) - dR(H)
+diag_control_45_minus_135,control,all_gt,v2_inception,21,all,0.000660153,-0.00668836,0.00801358,0.853573,0,inconclusive,7574,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_mobilenet,21,all,-0.0503687,-0.0778906,-0.0250162,0.0009995,1,opposite,5824,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_mobilenet,21,all,-0.0838395,-0.0943403,-0.0722635,0.0009995,1,opposite,7574,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_inception,21,all,-0.0230509,-0.0493117,0.00260841,0.083958,1,inconclusive,5824,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_inception,21,all,-0.034592,-0.044576,-0.022981,0.0009995,1,opposite,7574,|dR| all objects: blurred - restored
+dR_vertical_type,H1,all_gt,none,21,small,-0.00347826,-0.00772497,0,0.071964,-1,inconclusive,1725,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,none,21,small,0.00767544,0.00297273,0.0139791,0.003998,1,consistent,912,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,none,21,small,0.0111537,0.00528149,0.0184446,0.001999,1,consistent,2637,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_mobilenet,21,small,0.0162319,0.00251908,0.0298167,0.0269865,-1,opposite,1725,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_mobilenet,21,small,0.0614035,0.0446947,0.0798186,0.0009995,1,consistent,912,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_mobilenet,21,small,0.0451716,0.0231643,0.0688596,0.0009995,1,consistent,2637,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_inception,21,small,0.00521739,-0.00934662,0.0195867,0.525737,-1,inconclusive,1725,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_inception,21,small,0.0537281,0.0357864,0.0734348,0.0009995,1,consistent,912,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_inception,21,small,0.0485107,0.0243055,0.0739622,0.0009995,1,consistent,2637,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_mobilenet,21,small,-0.0340179,-0.0570405,-0.0128049,0.0029985,1,opposite,2637,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_mobilenet,21,small,-0.0328412,-0.04256,-0.0220735,0.0009995,1,opposite,3319,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_inception,21,small,-0.037357,-0.0628237,-0.0128878,0.0029985,1,opposite,2637,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_inception,21,small,-0.0244049,-0.0348097,-0.0130025,0.0009995,1,opposite,3319,|dR| all objects: blurred - restored
+dR_vertical_type,H1,all_gt,none,21,medium,-0.0220152,-0.0442933,0.000971008,0.0769615,-1,inconclusive,1181,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,none,21,medium,0.0564516,0.0331023,0.0811174,0.0009995,1,consistent,744,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,none,21,medium,0.0784669,0.0449847,0.112216,0.0009995,1,consistent,1925,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_mobilenet,21,medium,0.0694327,0.038764,0.100274,0.0009995,-1,opposite,1181,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_mobilenet,21,medium,0.170699,0.137434,0.206627,0.0009995,1,consistent,744,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_mobilenet,21,medium,0.101266,0.0553272,0.147103,0.0009995,1,consistent,1925,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_inception,21,medium,0.0084674,-0.0155307,0.0325363,0.508746,-1,inconclusive,1181,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_inception,21,medium,0.0967742,0.0621582,0.131996,0.0009995,1,consistent,744,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_inception,21,medium,0.0883068,0.0482438,0.129731,0.0009995,1,consistent,1925,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_mobilenet,21,medium,-0.0227994,-0.0741623,0.0301374,0.382809,1,inconclusive,1925,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_mobilenet,21,medium,-0.110495,-0.131448,-0.0863539,0.0009995,1,opposite,2525,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_inception,21,medium,-0.00983994,-0.0610758,0.0407304,0.677661,1,inconclusive,1925,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_inception,21,medium,-0.0380198,-0.0574259,-0.0159382,0.001999,1,opposite,2525,|dR| all objects: blurred - restored
+dR_vertical_type,H1,all_gt,none,21,large,-0.0231214,-0.0607323,0.0152157,0.23988,-1,inconclusive,692,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,none,21,large,0.0508772,0.0154324,0.0887779,0.009995,1,consistent,570,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,none,21,large,0.0739986,0.0256593,0.125954,0.0029985,1,consistent,1262,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_mobilenet,21,large,0.0563584,0.0295221,0.0853325,0.0009995,-1,opposite,692,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_mobilenet,21,large,0.226316,0.182136,0.268995,0.0009995,1,consistent,570,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_mobilenet,21,large,0.169957,0.119898,0.220529,0.0009995,1,consistent,1262,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_inception,21,large,0.00289017,-0.0212774,0.0281712,0.829585,-1,inconclusive,692,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_inception,21,large,0.0894737,0.0550044,0.122258,0.0009995,1,consistent,570,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_inception,21,large,0.0865835,0.0414777,0.128357,0.0009995,1,consistent,1262,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_mobilenet,21,large,-0.0959588,-0.162602,-0.0304625,0.005997,1,opposite,1262,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_mobilenet,21,large,-0.142775,-0.160009,-0.105981,0.0009995,1,opposite,1730,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_inception,21,large,-0.0125849,-0.0764969,0.0534998,0.748626,1,inconclusive,1262,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_inception,21,large,-0.0491329,-0.0608301,-0.0158351,0.003998,1,opposite,1730,|dR| all objects: blurred - restored
+dR_vertical_type,H1,all_gt,none,31,all,0.00194553,-0.00680379,0.0111934,0.674663,-1,inconclusive,3598,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,none,31,all,0.0197664,0.0115043,0.0290161,0.0009995,1,consistent,2226,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,none,31,all,0.0178209,0.00537129,0.0306851,0.0049975,1,consistent,5824,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,all_gt,none,31,all,-0.0162847,-0.0326911,0.000283613,0.05997,-1,inconclusive,3598,dR(EV) - dR(V)
+H2_horizontal_side,H2,all_gt,none,31,all,0.00479577,-0.0109599,0.020891,0.591704,1,inconclusive,2226,dR(EH) - dR(H)
+diag_control_45_minus_135,control,all_gt,none,31,all,0.00541326,0.000650227,0.010362,0.0309845,0,opposite,7574,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+dR_vertical_type,H1,all_gt,v2_mobilenet,31,all,0.0525292,0.0402862,0.0652909,0.0009995,-1,opposite,3598,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_mobilenet,31,all,0.137916,0.119463,0.157098,0.0009995,1,consistent,2226,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_mobilenet,31,all,0.0853864,0.0640503,0.107201,0.0009995,1,consistent,5824,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,all_gt,v2_mobilenet,31,all,0.00448973,-0.0188026,0.0270571,0.713643,-1,inconclusive,3598,dR(EV) - dR(V)
+H2_horizontal_side,H2,all_gt,v2_mobilenet,31,all,-0.00996894,-0.0438037,0.0239083,0.567716,1,inconclusive,2226,dR(EH) - dR(H)
+diag_control_45_minus_135,control,all_gt,v2_mobilenet,31,all,-0.0150515,-0.0226946,-0.00767847,0.0009995,0,opposite,7574,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+dR_vertical_type,H1,all_gt,v2_inception,31,all,0.0250139,0.0123341,0.037903,0.0009995,-1,opposite,3598,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_inception,31,all,0.0952381,0.0778213,0.114626,0.0009995,1,consistent,2226,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_inception,31,all,0.0702242,0.0481398,0.0917769,0.0009995,1,consistent,5824,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,all_gt,v2_inception,31,all,-0.031895,-0.0569576,-0.0071863,0.007996,-1,consistent,3598,dR(EV) - dR(V)
+H2_horizontal_side,H2,all_gt,v2_inception,31,all,0.0190786,-0.0130501,0.0521083,0.270865,1,inconclusive,2226,dR(EH) - dR(H)
+diag_control_45_minus_135,control,all_gt,v2_inception,31,all,0.00250858,-0.00418833,0.00969125,0.484758,0,inconclusive,7574,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_mobilenet,31,all,-0.0675655,-0.0907028,-0.0450542,0.0009995,1,opposite,5824,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_mobilenet,31,all,-0.0790863,-0.0892673,-0.0689246,0.0009995,1,opposite,7574,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_inception,31,all,-0.0524033,-0.0770522,-0.0273448,0.0009995,1,opposite,5824,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_inception,31,all,-0.0501716,-0.0610787,-0.0391568,0.0009995,1,opposite,7574,|dR| all objects: blurred - restored
+dR_vertical_type,H1,all_gt,none,31,small,-0.00057971,-0.00195973,0,0.693653,-1,inconclusive,1725,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,none,31,small,0.00328947,0,0.00747315,0.09995,1,inconclusive,912,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,none,31,small,0.00386918,0.000578369,0.00831644,0.031984,1,consistent,2637,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_mobilenet,31,small,0.0150725,0.00798153,0.0231596,0.0009995,-1,opposite,1725,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_mobilenet,31,small,0.0263158,0.0153293,0.0387608,0.0009995,1,consistent,912,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_mobilenet,31,small,0.0112433,-0.00211792,0.0254469,0.113943,1,inconclusive,2637,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_inception,31,small,0.0133333,0.00161383,0.0253171,0.0309845,-1,opposite,1725,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_inception,31,small,0.0307018,0.0166826,0.0467191,0.0009995,1,consistent,912,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_inception,31,small,0.0173684,-0.00119613,0.0374714,0.065967,1,inconclusive,2637,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_mobilenet,31,small,-0.00737414,-0.0208876,0.00399926,0.286857,1,inconclusive,2637,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_mobilenet,31,small,-0.0174751,-0.0239212,-0.0112889,0.0009995,1,opposite,3319,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_inception,31,small,-0.0134992,-0.0329424,0.00256314,0.122939,1,inconclusive,2637,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_inception,31,small,-0.0238024,-0.0335843,-0.014678,0.0009995,1,opposite,3319,|dR| all objects: blurred - restored
+dR_vertical_type,H1,all_gt,none,31,medium,-0.00338696,-0.0192508,0.0123938,0.725637,-1,inconclusive,1181,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,none,31,medium,0.0268817,0.0126227,0.0423957,0.0009995,1,consistent,744,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,none,31,medium,0.0302687,0.00802655,0.0519618,0.009995,1,consistent,1925,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_mobilenet,31,medium,0.0906012,0.0659605,0.117253,0.0009995,-1,opposite,1181,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_mobilenet,31,medium,0.153226,0.121084,0.188206,0.0009995,1,consistent,744,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_mobilenet,31,medium,0.0626246,0.0219412,0.104189,0.0049975,1,consistent,1925,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_inception,31,medium,0.0406435,0.0128509,0.0690505,0.005997,-1,opposite,1181,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_inception,31,medium,0.138441,0.103266,0.175514,0.0009995,1,consistent,744,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_inception,31,medium,0.0977973,0.0506641,0.144563,0.001999,1,consistent,1925,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_mobilenet,31,medium,-0.0323559,-0.0765488,0.00994961,0.156922,1,inconclusive,1925,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_mobilenet,31,medium,-0.110495,-0.130619,-0.0899157,0.0009995,1,opposite,2525,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_inception,31,medium,-0.0675287,-0.120112,-0.0151943,0.011994,1,opposite,1925,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_inception,31,medium,-0.0724752,-0.0934857,-0.0510694,0.0009995,1,opposite,2525,|dR| all objects: blurred - restored
+dR_vertical_type,H1,all_gt,none,31,large,0.017341,-0.0173289,0.0533623,0.332834,-1,inconclusive,692,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,none,31,large,0.0368421,0.0106167,0.0637966,0.003998,1,consistent,570,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,none,31,large,0.0195011,-0.0255069,0.0626922,0.381809,1,inconclusive,1262,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_mobilenet,31,large,0.0809249,0.0456552,0.118321,0.0009995,-1,opposite,692,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_mobilenet,31,large,0.296491,0.250399,0.338739,0.0009995,1,consistent,570,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_mobilenet,31,large,0.215566,0.159056,0.274176,0.0009995,1,consistent,1262,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,all_gt,v2_inception,31,large,0.0274566,0,0.0557189,0.0589705,-1,inconclusive,692,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,all_gt,v2_inception,31,large,0.142105,0.104907,0.182146,0.0009995,1,consistent,570,R_0 - R_90 for H + EH
+I_interaction,H1,all_gt,v2_inception,31,large,0.114649,0.0696677,0.163927,0.0009995,1,consistent,1262,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_mobilenet,31,large,-0.196065,-0.253495,-0.12967,0.0009995,1,opposite,1262,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_mobilenet,31,large,-0.151445,-0.179575,-0.121367,0.0009995,1,opposite,1730,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,all_gt,v2_inception,31,large,-0.0951476,-0.145977,-0.0357743,0.0029985,1,opposite,1262,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,all_gt,v2_inception,31,large,-0.0682081,-0.095268,-0.0398855,0.0009995,1,opposite,1730,|dR| all objects: blurred - restored
+dR_vertical_type,H1,sharp_detected,none,11,all,-0.0308347,-0.057259,-0.00639242,0.013993,-1,consistent,1881,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,none,11,all,0.0579858,0.0238837,0.0915565,0.001999,1,consistent,983,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,none,11,all,0.0888204,0.0484406,0.133724,0.0009995,1,consistent,2864,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,sharp_detected,none,11,all,-0.017028,-0.0635209,0.0292046,0.462769,-1,inconclusive,1881,dR(EV) - dR(V)
+H2_horizontal_side,H2,sharp_detected,none,11,all,0.0145112,-0.0553574,0.0825794,0.708646,1,inconclusive,983,dR(EH) - dR(H)
+diag_control_45_minus_135,control,sharp_detected,none,11,all,-0.000802139,-0.0152105,0.0116118,0.957521,0,inconclusive,3740,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+dR_vertical_type,H1,sharp_detected,v2_mobilenet,11,all,0.0446571,0.0247563,0.0648152,0.0009995,-1,opposite,1881,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_mobilenet,11,all,0.188199,0.154238,0.222118,0.0009995,1,consistent,983,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_mobilenet,11,all,0.143542,0.106226,0.181843,0.0009995,1,consistent,2864,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,sharp_detected,v2_mobilenet,11,all,-0.0350261,-0.0700054,-0.000232691,0.0509745,-1,consistent,1881,dR(EV) - dR(V)
+H2_horizontal_side,H2,sharp_detected,v2_mobilenet,11,all,0.0299666,-0.0470149,0.10238,0.471764,1,inconclusive,983,dR(EH) - dR(H)
+diag_control_45_minus_135,control,sharp_detected,v2_mobilenet,11,all,-0.000802139,-0.0111483,0.00979447,0.912544,0,inconclusive,3740,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+dR_vertical_type,H1,sharp_detected,v2_inception,11,all,0.00797448,-0.010424,0.0258103,0.425787,-1,inconclusive,1881,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_inception,11,all,0.0824008,0.0527299,0.110888,0.0009995,1,consistent,983,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_inception,11,all,0.0744263,0.039851,0.109743,0.0009995,1,consistent,2864,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,sharp_detected,v2_inception,11,all,-0.050585,-0.0856296,-0.0145895,0.005997,-1,consistent,1881,dR(EV) - dR(V)
+H2_horizontal_side,H2,sharp_detected,v2_inception,11,all,0.0113611,-0.0529411,0.0758926,0.701649,1,inconclusive,983,dR(EH) - dR(H)
+diag_control_45_minus_135,control,sharp_detected,v2_inception,11,all,0.00240642,-0.00750495,0.0121145,0.642679,0,inconclusive,3740,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_mobilenet,11,all,-0.0547219,-0.107217,-0.000847212,0.047976,1,opposite,2864,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_mobilenet,11,all,-0.0933155,-0.107146,-0.067766,0.0009995,1,opposite,3740,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_inception,11,all,0.0143941,-0.0363568,0.0668004,0.566717,1,inconclusive,2864,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_inception,11,all,-0.044385,-0.0560063,-0.0204589,0.0009995,1,opposite,3740,|dR| all objects: blurred - restored
+dR_vertical_type,H1,sharp_detected,none,11,small,-0.0422222,-0.0945107,0.00521345,0.0889555,-1,inconclusive,450,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,none,11,small,0.0874317,0.025,0.148666,0.005997,1,consistent,183,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,none,11,small,0.129654,0.0520536,0.20659,0.001999,1,consistent,633,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_mobilenet,11,small,0.0622222,0.00227184,0.122018,0.041979,-1,opposite,450,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_mobilenet,11,small,0.322404,0.222222,0.412382,0.0009995,1,consistent,183,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_mobilenet,11,small,0.260182,0.151316,0.366054,0.0009995,1,consistent,633,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_inception,11,small,-0.0288889,-0.0794728,0.0223329,0.268866,-1,inconclusive,450,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_inception,11,small,0.169399,0.08,0.256987,0.0009995,1,consistent,183,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_inception,11,small,0.198288,0.0992604,0.299889,0.0009995,1,consistent,633,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_mobilenet,11,small,-0.130528,-0.257725,0.00398806,0.051974,1,inconclusive,633,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_mobilenet,11,small,-0.141762,-0.189444,-0.0779529,0.0009995,1,opposite,783,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_inception,11,small,-0.0686339,-0.189587,0.0574533,0.291854,1,inconclusive,633,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_inception,11,small,-0.0383142,-0.0801544,0.0186648,0.210895,1,inconclusive,783,|dR| all objects: blurred - restored
+dR_vertical_type,H1,sharp_detected,none,11,medium,-0.0254854,-0.0687815,0.0122575,0.223888,-1,inconclusive,824,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,none,11,medium,0.0925926,0.0346492,0.146747,0.0029985,1,consistent,378,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,none,11,medium,0.118078,0.0486959,0.18799,0.0029985,1,consistent,1202,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_mobilenet,11,medium,0.0570388,0.0286921,0.0859609,0.0009995,-1,opposite,824,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_mobilenet,11,medium,0.203704,0.146862,0.263593,0.0009995,1,consistent,378,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_mobilenet,11,medium,0.146665,0.083766,0.217128,0.0009995,1,consistent,1202,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_inception,11,medium,0.0291262,0.00236062,0.0564356,0.0449775,-1,opposite,824,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_inception,11,medium,0.0820106,0.0326268,0.132089,0.003998,1,consistent,378,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_inception,11,medium,0.0528844,-0.00388988,0.109602,0.067966,1,inconclusive,1202,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_mobilenet,11,medium,-0.0285868,-0.116551,0.0621514,0.483758,1,inconclusive,1202,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_mobilenet,11,medium,-0.0876623,-0.114943,-0.0529684,0.0009995,1,opposite,1540,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_inception,11,medium,0.0651937,-0.0165535,0.146301,0.122939,1,inconclusive,1202,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_inception,11,medium,-0.0422078,-0.0685472,-0.00756014,0.013993,1,opposite,1540,|dR| all objects: blurred - restored
+dR_vertical_type,H1,sharp_detected,none,11,large,-0.029654,-0.0621853,0.0050854,0.108946,-1,inconclusive,607,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,none,11,large,0.014218,-0.0377018,0.0644502,0.634683,1,inconclusive,422,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,none,11,large,0.043872,-0.0181549,0.105713,0.162919,1,inconclusive,1029,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_mobilenet,11,large,0.014827,-0.00938024,0.0403361,0.288856,-1,inconclusive,607,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_mobilenet,11,large,0.116114,0.0771083,0.154222,0.0009995,1,consistent,422,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_mobilenet,11,large,0.101287,0.0547954,0.147188,0.0009995,1,consistent,1029,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_inception,11,large,0.00658979,-0.0119658,0.0274216,0.555722,-1,inconclusive,607,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_inception,11,large,0.0450237,0.0143432,0.0744444,0.005997,1,consistent,422,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_inception,11,large,0.0384339,0.000884496,0.0729126,0.0449775,1,consistent,1029,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_mobilenet,11,large,-0.0574147,-0.118901,0.0138764,0.112944,1,inconclusive,1029,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_mobilenet,11,large,-0.0557516,-0.070818,-0.019442,0.0049975,1,opposite,1417,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_inception,11,large,0.00543813,-0.0461805,0.0703061,0.837581,1,inconclusive,1029,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_inception,11,large,-0.0331687,-0.0465308,0.00135015,0.061969,1,inconclusive,1417,|dR| all objects: blurred - restored
+dR_vertical_type,H1,sharp_detected,none,21,all,-0.0217969,-0.0424956,-0.002165,0.0349825,-1,consistent,1881,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,none,21,all,0.076297,0.0495476,0.102794,0.0009995,1,consistent,983,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,none,21,all,0.098094,0.0670901,0.132144,0.0009995,1,consistent,2864,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,sharp_detected,none,21,all,-0.0123307,-0.0513128,0.0253656,0.535732,-1,inconclusive,1881,dR(EV) - dR(V)
+H2_horizontal_side,H2,sharp_detected,none,21,all,0.03854,-0.0146771,0.0909186,0.157921,1,inconclusive,983,dR(EH) - dR(H)
+diag_control_45_minus_135,control,sharp_detected,none,21,all,0.0139037,0.0022877,0.0251437,0.017991,0,opposite,3740,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+dR_vertical_type,H1,sharp_detected,v2_mobilenet,21,all,0.0754918,0.0517529,0.100427,0.0009995,-1,opposite,1881,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_mobilenet,21,all,0.289929,0.255127,0.323973,0.0009995,1,consistent,983,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_mobilenet,21,all,0.214437,0.172016,0.257596,0.0009995,1,consistent,2864,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,sharp_detected,v2_mobilenet,21,all,-0.0839993,-0.130193,-0.0356109,0.0009995,-1,consistent,1881,dR(EV) - dR(V)
+H2_horizontal_side,H2,sharp_detected,v2_mobilenet,21,all,0.0417662,-0.0305206,0.116091,0.277861,1,inconclusive,983,dR(EH) - dR(H)
+diag_control_45_minus_135,control,sharp_detected,v2_mobilenet,21,all,-0.0245989,-0.0388964,-0.0110218,0.001999,0,opposite,3740,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+dR_vertical_type,H1,sharp_detected,v2_inception,21,all,0.0132908,-0.00648307,0.0337838,0.214893,-1,inconclusive,1881,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_inception,21,all,0.143438,0.111893,0.176243,0.0009995,1,consistent,983,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_inception,21,all,0.130148,0.0922747,0.167181,0.0009995,1,consistent,2864,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,sharp_detected,v2_inception,21,all,-0.0530819,-0.0924993,-0.0144653,0.0049975,-1,consistent,1881,dR(EV) - dR(V)
+H2_horizontal_side,H2,sharp_detected,v2_inception,21,all,0.0474714,-0.0193175,0.117138,0.17991,1,inconclusive,983,dR(EH) - dR(H)
+diag_control_45_minus_135,control,sharp_detected,v2_inception,21,all,-0.00026738,-0.0141228,0.0129479,0.981509,0,inconclusive,3740,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_mobilenet,21,all,-0.116343,-0.167607,-0.0688101,0.0009995,1,opposite,2864,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_mobilenet,21,all,-0.154011,-0.17417,-0.132436,0.0009995,1,opposite,3740,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_inception,21,all,-0.0320537,-0.0812908,0.0162876,0.207896,1,inconclusive,2864,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_inception,21,all,-0.057754,-0.0767024,-0.0364812,0.0009995,1,opposite,3740,|dR| all objects: blurred - restored
+dR_vertical_type,H1,sharp_detected,none,21,small,-0.0133333,-0.0297246,0,0.071964,-1,inconclusive,450,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,none,21,small,0.0382514,0.0142147,0.0702703,0.003998,1,consistent,183,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,none,21,small,0.0515847,0.0247433,0.0863084,0.001999,1,consistent,633,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_mobilenet,21,small,0.0577778,0.00491049,0.106644,0.0309845,-1,opposite,450,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_mobilenet,21,small,0.273224,0.199074,0.351199,0.0009995,1,consistent,183,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_mobilenet,21,small,0.215446,0.127039,0.308275,0.0009995,1,consistent,633,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_inception,21,small,0.0333333,-0.0137042,0.082158,0.17991,-1,inconclusive,450,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_inception,21,small,0.218579,0.145511,0.296791,0.0009995,1,consistent,183,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_inception,21,small,0.185246,0.0922916,0.277914,0.0009995,1,consistent,633,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_mobilenet,21,small,-0.163862,-0.255626,-0.0768712,0.0009995,1,opposite,633,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_mobilenet,21,small,-0.12516,-0.163794,-0.0827974,0.0009995,1,opposite,783,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_inception,21,small,-0.133661,-0.230385,-0.0373954,0.0069965,1,opposite,633,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_inception,21,small,-0.0893997,-0.128304,-0.0478023,0.0009995,1,opposite,783,|dR| all objects: blurred - restored
+dR_vertical_type,H1,sharp_detected,none,21,medium,-0.026699,-0.0582104,0.00630657,0.122939,-1,inconclusive,824,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,none,21,medium,0.10582,0.0655728,0.147945,0.0009995,1,consistent,378,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,none,21,medium,0.132519,0.0819138,0.185575,0.0009995,1,consistent,1202,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_mobilenet,21,medium,0.0910194,0.050868,0.131206,0.0009995,-1,opposite,824,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_mobilenet,21,medium,0.304233,0.248718,0.35946,0.0009995,1,consistent,378,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_mobilenet,21,medium,0.213213,0.145752,0.277524,0.0009995,1,consistent,1202,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_inception,21,medium,0.0133495,-0.017936,0.0448502,0.446777,-1,inconclusive,824,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_inception,21,medium,0.156085,0.0984043,0.215225,0.0009995,1,consistent,378,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_inception,21,medium,0.142735,0.0789627,0.206155,0.0009995,1,consistent,1202,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_mobilenet,21,medium,-0.0806943,-0.15908,-0.000652056,0.049975,1,opposite,1202,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_mobilenet,21,medium,-0.158442,-0.190302,-0.122939,0.0009995,1,opposite,1540,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_inception,21,medium,-0.010216,-0.0899068,0.0680432,0.769615,1,inconclusive,1202,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_inception,21,medium,-0.0512987,-0.0828455,-0.0175153,0.0089955,1,opposite,1540,|dR| all objects: blurred - restored
+dR_vertical_type,H1,sharp_detected,none,21,large,-0.0214168,-0.0633379,0.0200027,0.330835,-1,inconclusive,607,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,none,21,large,0.0663507,0.0182617,0.11584,0.011994,1,consistent,422,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,none,21,large,0.0877675,0.0282138,0.150904,0.005997,1,consistent,1029,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_mobilenet,21,large,0.0675453,0.0383197,0.0986197,0.0009995,-1,opposite,607,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_mobilenet,21,large,0.28436,0.229075,0.33937,0.0009995,1,consistent,422,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_mobilenet,21,large,0.216815,0.156849,0.278606,0.0009995,1,consistent,1029,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_inception,21,large,-0.00164745,-0.0263602,0.0230909,0.937531,-1,inconclusive,607,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_inception,21,large,0.0995261,0.0588235,0.139381,0.0009995,1,consistent,422,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_inception,21,large,0.101174,0.0524578,0.14722,0.0009995,1,consistent,1029,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_mobilenet,21,large,-0.129047,-0.212057,-0.0470337,0.003998,1,opposite,1029,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_mobilenet,21,large,-0.165138,-0.1875,-0.122386,0.0009995,1,opposite,1417,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_inception,21,large,-0.013406,-0.0914427,0.0652343,0.746627,1,inconclusive,1029,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_inception,21,large,-0.047283,-0.0617463,-0.0110856,0.0069965,1,opposite,1417,|dR| all objects: blurred - restored
+dR_vertical_type,H1,sharp_detected,none,31,all,0.00372142,-0.0127605,0.0210632,0.677661,-1,inconclusive,1881,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,none,31,all,0.0447609,0.026865,0.0654011,0.0009995,1,consistent,983,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,none,31,all,0.0410395,0.0158114,0.0671602,0.0009995,1,consistent,2864,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,sharp_detected,none,31,all,-0.0332581,-0.0641211,-0.00162651,0.041979,-1,consistent,1881,dR(EV) - dR(V)
+H2_horizontal_side,H2,sharp_detected,none,31,all,0.0176838,-0.0195621,0.0558175,0.392804,1,inconclusive,983,dR(EH) - dR(H)
+diag_control_45_minus_135,control,sharp_detected,none,31,all,0.0104278,0.000535792,0.0201079,0.043978,0,opposite,3740,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+dR_vertical_type,H1,sharp_detected,v2_mobilenet,31,all,0.0994152,0.0772659,0.122981,0.0009995,-1,opposite,1881,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_mobilenet,31,all,0.29705,0.260722,0.33166,0.0009995,1,consistent,983,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_mobilenet,31,all,0.197635,0.157488,0.238293,0.0009995,1,consistent,2864,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,sharp_detected,v2_mobilenet,31,all,0.00908902,-0.0335391,0.0521119,0.693653,-1,inconclusive,1881,dR(EV) - dR(V)
+H2_horizontal_side,H2,sharp_detected,v2_mobilenet,31,all,0.0393812,-0.0308618,0.108297,0.270865,1,inconclusive,983,dR(EH) - dR(H)
+diag_control_45_minus_135,control,sharp_detected,v2_mobilenet,31,all,-0.0307487,-0.0450652,-0.0165217,0.0009995,0,opposite,3740,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+dR_vertical_type,H1,sharp_detected,v2_inception,31,all,0.0515683,0.0294543,0.0735589,0.0009995,-1,opposite,1881,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_inception,31,all,0.189217,0.153276,0.22458,0.0009995,1,consistent,983,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_inception,31,all,0.137648,0.0951113,0.179152,0.0009995,1,consistent,2864,dR(H+EH) - dR(EV+V)
+H2_vertical_side,H2,sharp_detected,v2_inception,31,all,-0.0663758,-0.109227,-0.022915,0.003998,-1,consistent,1881,dR(EV) - dR(V)
+H2_horizontal_side,H2,sharp_detected,v2_inception,31,all,0.0635577,-0.00603016,0.134533,0.0789605,1,inconclusive,983,dR(EH) - dR(H)
+diag_control_45_minus_135,control,sharp_detected,v2_inception,31,all,0.000534759,-0.0118362,0.0135652,0.954523,0,inconclusive,3740,expected 0: 45 and 135 deg have identical RBL for axis-aligned boxes
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_mobilenet,31,all,-0.156595,-0.201497,-0.111628,0.0009995,1,opposite,2864,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_mobilenet,31,all,-0.155348,-0.173763,-0.13506,0.0009995,1,opposite,3740,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_inception,31,all,-0.0966089,-0.146003,-0.0472745,0.0009995,1,opposite,2864,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_inception,31,all,-0.0927807,-0.11261,-0.0728161,0.0009995,1,opposite,3740,|dR| all objects: blurred - restored
+dR_vertical_type,H1,sharp_detected,none,31,small,-0.00222222,-0.0078329,0,0.693653,-1,inconclusive,450,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,none,31,small,0.010929,0,0.0287356,0.27986,1,inconclusive,183,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,none,31,small,0.0131512,0,0.0323081,0.0969515,1,inconclusive,633,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_mobilenet,31,small,0.0577778,0.0309495,0.0884527,0.0009995,-1,opposite,450,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_mobilenet,31,small,0.125683,0.073393,0.18355,0.0009995,1,consistent,183,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_mobilenet,31,small,0.0679053,0.00640892,0.130042,0.0329835,1,consistent,633,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_inception,31,small,0.0444444,0.00557351,0.0862256,0.031984,-1,opposite,450,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_inception,31,small,0.10929,0.0489097,0.174723,0.001999,1,consistent,183,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_inception,31,small,0.0648452,-0.00579279,0.143224,0.083958,1,inconclusive,633,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_mobilenet,31,small,-0.0547541,-0.115835,0.00161175,0.063968,1,inconclusive,633,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_mobilenet,31,small,-0.0740741,-0.0997674,-0.0485713,0.0009995,1,opposite,783,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_inception,31,small,-0.051694,-0.127263,0.00703689,0.133933,1,inconclusive,633,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_inception,31,small,-0.0817369,-0.118598,-0.047058,0.0009995,1,opposite,783,|dR| all objects: blurred - restored
+dR_vertical_type,H1,sharp_detected,none,31,medium,-0.00485437,-0.0275717,0.0180307,0.725637,-1,inconclusive,824,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,none,31,medium,0.0555556,0.0276053,0.0846583,0.0009995,1,consistent,378,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,none,31,medium,0.0604099,0.0231112,0.0967287,0.0029985,1,consistent,1202,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_mobilenet,31,medium,0.127427,0.093379,0.164021,0.0009995,-1,opposite,824,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_mobilenet,31,medium,0.280423,0.224134,0.337088,0.0009995,1,consistent,378,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_mobilenet,31,medium,0.152996,0.0890689,0.218552,0.0009995,1,consistent,1202,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_inception,31,medium,0.0643204,0.0294353,0.0997345,0.001999,-1,opposite,824,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_inception,31,medium,0.243386,0.178885,0.307029,0.0009995,1,consistent,378,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_inception,31,medium,0.179066,0.104117,0.251802,0.0009995,1,consistent,1202,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_mobilenet,31,medium,-0.0925862,-0.165093,-0.0234377,0.0109945,1,opposite,1202,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_mobilenet,31,medium,-0.173377,-0.202616,-0.141652,0.0009995,1,opposite,1540,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_inception,31,medium,-0.118656,-0.20435,-0.0341624,0.007996,1,opposite,1202,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_inception,31,medium,-0.111039,-0.141598,-0.0775965,0.0009995,1,opposite,1540,|dR| all objects: blurred - restored
+dR_vertical_type,H1,sharp_detected,none,31,large,0.0197694,-0.0195219,0.0611604,0.329835,-1,inconclusive,607,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,none,31,large,0.049763,0.0152668,0.0857176,0.003998,1,consistent,422,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,none,31,large,0.0299937,-0.0221117,0.0825699,0.258871,1,inconclusive,1029,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_mobilenet,31,large,0.092257,0.0544866,0.133556,0.0009995,-1,opposite,607,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_mobilenet,31,large,0.386256,0.330878,0.437206,0.0009995,1,consistent,422,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_mobilenet,31,large,0.293999,0.22653,0.357989,0.0009995,1,consistent,1029,dR(H+EH) - dR(EV+V)
+dR_vertical_type,H1,sharp_detected,v2_inception,31,large,0.0395387,0.0109545,0.0675309,0.0089955,-1,opposite,607,R_0 - R_90 for EV + V
+dR_horizontal_type,H1,sharp_detected,v2_inception,31,large,0.175355,0.128089,0.225566,0.0009995,1,consistent,422,R_0 - R_90 for H + EH
+I_interaction,H1,sharp_detected,v2_inception,31,large,0.135817,0.0825267,0.191583,0.0009995,1,consistent,1029,dR(H+EH) - dR(EV+V)
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_mobilenet,31,large,-0.264005,-0.33495,-0.185712,0.0009995,1,opposite,1029,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_mobilenet,31,large,-0.180663,-0.213382,-0.145093,0.0009995,1,opposite,1417,|dR| all objects: blurred - restored
+H3_absI_blur_minus_absI_restored,H3,sharp_detected,v2_inception,31,large,-0.105823,-0.169547,-0.0329957,0.0069965,1,opposite,1029,|I| blurred - |I| restored (same objects)
+H3_overall_G_reduction,H3,sharp_detected,v2_inception,31,large,-0.0790402,-0.110738,-0.0455174,0.0009995,1,opposite,1417,|dR| all objects: blurred - restored

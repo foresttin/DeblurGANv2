@@ -1,0 +1,9 @@
+rule,n_objects,n_eligible,eligible
+consistent_vertical,61,2436,"sharp-detected, both box sides >= 48 px, L = 21"
+consistent_horizontal,32,2436,"sharp-detected, both box sides >= 48 px, L = 21"
+contrary_vertical,49,2436,"sharp-detected, both box sides >= 48 px, L = 21"
+contrary_horizontal,14,2436,"sharp-detected, both box sides >= 48 px, L = 21"
+deblur_success,717,2436,"sharp-detected, both box sides >= 48 px, L = 21"
+deblur_failure,250,2436,"sharp-detected, both box sides >= 48 px, L = 21"
+deblur_lost,27,2436,"sharp-detected, both box sides >= 48 px, L = 21"
+same_class_person_pair,2141,651 V x 39 H,"person, sharp-detected, sides >= 48 px, |dlog2 area| < 0.3"

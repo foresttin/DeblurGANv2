@@ -1,0 +1,10 @@
+rule,annotation_id,image_id,category,aspect_ratio,bbox_w,bbox_h
+consistent_vertical,1715703,448076,person,0.270783,50.26,185.61
+consistent_horizontal,366014,436738,bus,2.22165,233.54,105.12
+contrary_vertical,564968,57150,person,0.440691,55.84,126.71
+contrary_horizontal,174658,180188,train,2.44674,621.62,254.06
+deblur_success,333104,30213,refrigerator,0.604156,145.65,241.08
+deblur_failure,42003,374551,bird,2.59082,366.16,141.33
+deblur_lost,79957,470121,bottle,0.593165,130.52,220.04
+same_class_person_V,187457,23126,person,0.336087,112.29,334.11
+same_class_person_H,483564,468577,person,2.02225,376.3,186.08

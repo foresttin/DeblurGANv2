@@ -1,0 +1,66 @@
+{
+ "description": "current evaluate.py vs stored RQ1/RQ2 results, first 20 images",
+ "all_ok": true,
+ "runs": [
+  {
+   "model_tag": "none",
+   "condition": "linear_24db",
+   "n_images": 20,
+   "max_abs_diff_psnr": 0.0,
+   "max_abs_diff_ssim": 0.0,
+   "max_abs_diff_lpips": 0.0,
+   "equal_n_det_c25": true,
+   "equal_tp_c25": true,
+   "equal_fp_c25": true,
+   "n_dets_new": 3301,
+   "n_dets_old": 3301,
+   "dets_identical": true,
+   "ok": true
+  },
+  {
+   "model_tag": "none",
+   "condition": "traj_24db+g10",
+   "n_images": 20,
+   "max_abs_diff_psnr": 0.0,
+   "max_abs_diff_ssim": 0.0,
+   "max_abs_diff_lpips": 0.0,
+   "equal_n_det_c25": true,
+   "equal_tp_c25": true,
+   "equal_fp_c25": true,
+   "n_dets_new": 3712,
+   "n_dets_old": 3712,
+   "dets_identical": true,
+   "ok": true
+  },
+  {
+   "model_tag": "v2_mobilenet",
+   "condition": "linear_24db",
+   "n_images": 20,
+   "max_abs_diff_psnr": 0.0,
+   "max_abs_diff_ssim": 0.0,
+   "max_abs_diff_lpips": 0.0,
+   "equal_n_det_c25": true,
+   "equal_tp_c25": true,
+   "equal_fp_c25": true,
+   "n_dets_new": 3526,
+   "n_dets_old": 3526,
+   "dets_identical": true,
+   "ok": true
+  },
+  {
+   "model_tag": "v2_mobilenet",
+   "condition": "traj_24db+g10",
+   "n_images": 20,
+   "max_abs_diff_psnr": 0.0,
+   "max_abs_diff_ssim": 0.0,
+   "max_abs_diff_lpips": 0.0,
+   "equal_n_det_c25": true,
+   "equal_tp_c25": true,
+   "equal_fp_c25": true,
+   "n_dets_new": 3867,
+   "n_dets_old": 3867,
+   "dets_identical": true,
+   "ok": true
+  }
+ ]
+}
